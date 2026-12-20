@@ -21,3 +21,14 @@ test('Separate projects and translations, exclude other forks, preserve manual e
  assert.deepEqual(data.programs.map(i=>i.id),['gh-1','manual']);
  assert.deepEqual(data.localization.map(i=>i.id),['loc-gh-3']);
 });
+
+test('Uses the bilingual description and tracks renames by repository ID',async()=>{
+  const repo={name:'Sketch',size:2,id:36,created_at:'2026-06-05',description:'أداة رسم | Drawing tool'};
+  const data={programs:[],localization:[],islamic:[]};
+  await merge([repo],data);
+  await merge([{...repo,name:'SketchPro'}],data);
+  assert.equal(data.programs.length,1);
+  assert.equal(data.programs[0].description,'أداة رسم');
+  assert.equal(data.programs[0].english.description,'Drawing tool');
+  assert.equal(data.programs[0].title,'SketchPro');
+});

@@ -23,7 +23,7 @@ const totals = {programs:programs.length,localization:localization.length,islami
   engineering:engineering.length,lisps:lisps.length,windows:windows.length,telegram:telegram.length,youtube:youtube.videos.length};
 for(const stat of site.stats) stat.value=totals[stat.href.split('.')[0]] ?? stat.value;
 fs.writeFileSync('data/site.json',JSON.stringify(site,null,2)+'\n');
-const added = {};
+const added = Object.create(null);
 for(const row of [...programs,...localization]) {
   if(!row.autoSync) continue;
   added[row.title]=row.english.title;

@@ -66,12 +66,15 @@ export async function merge(repos, data, find=evidence) {
       const summary='مشروع '+name+' على GitHub'+(repo.language?' بلغة '+tech:'')+'، مع ملفات المصدر وسجل التحديثات.';
       const english=name+' on GitHub'+(repo.language?' · '+tech:'')+'. Browse source files and revision history.';
       const description=repo.description?.trim().slice(0,320) || '';
-      const ar=/[ء-ي]/.test(description);
+      // Authors may supply both languages separated by a spaced vertical bar.
+      const parts=description.split(/\s+\|\s+/);
+      const ar=parts.find(part=>/[ء-ي]/.test(part));
+      const en=parts.find(part=>/[a-z]/i.test(part) && !/[ء-ي]/.test(part));
       incoming.programs.push({...base,id:'gh-'+repo.id,title:name,name,tech,programType:'created',
         typeLabel:'تطوير عامر الحلحلي',category:'مشاريع GitHub',badge:'GitHub',
-        updatedAt:repo.created_at.slice(0,10),summary:ar?description:summary,description:ar?description:summary,
+        updatedAt:repo.created_at.slice(0,10),summary:ar||summary,description:ar||summary,
         tags:[name,...new Set([tech,'GitHub',...(repo.topics||[]).slice(0,3)])],
-        english:{title:name,description:!ar && description?description:english}});
+        english:{title:name,description:en||english}});
     }
   }
   for (const key of Object.keys(incoming)) {
