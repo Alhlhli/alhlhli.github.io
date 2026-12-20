@@ -1,0 +1,198 @@
+{
+  "brand": {
+    "name": "م. عامر الحلحلي",
+    "fullName": "عامر عبده محمد عامر الحلحلي",
+    "englishName": "Amer Al-Hlhli",
+    "englishFullName": "Eng. Amer Abdo M. Amer Al-Hlhli",
+    "handles": [
+      "AL3MER",
+      "pro3mer"
+    ],
+    "url": "https://alhlhli.github.io/",
+    "title": "مهندس معماري أول ومدير مشاريع ومدير المكتب الفني",
+    "tagline": "إدارة المشاريع والتصميم المعماري • تطوير أنظمة الويندوز والبرامج الصامتة • أتمتة AutoLISP • منصات إسلامية رقمية",
+    "about": "مهندس معماري ومخطط عمراني محترف بخبرة تزيد عن 12 سنة في إدارة المشاريع الهندسية، التصميم المعماري والداخلي، وإدارة المكاتب الفنية وحساب الكميات بمؤسسة مساكن الجزيرة للمقاولات بالقصيم. عضو الهيئة السعودية للمهندسين (رقم: 422384) وعضو نقابة المهندسين اليمنيين. مطور لأنظمة الويندوز الخفيفة والمستقرة، مبرمج ليسبات أوتوكاد لتسريع وتيرة العمل الهندسي، ومطور لمنصات وتطبيقات القرآن الكريم.",
+    "avatar": "assets/amer_profile.jpg",
+    "avatarWebp320": "assets/amer_profile-320.webp",
+    "avatarWebp640": "assets/amer_profile-640.webp",
+    "avatarFallback": "https://t3mir.com/m/amer.jpeg",
+    "location": "المملكة العربية السعودية (القصيم - بريدة) / اليمن"
+  },
+  "memberships": [
+    {
+      "label": "الهيئة السعودية للمهندسين",
+      "number": "422384"
+    },
+    {
+      "label": "نقابة المهندسين اليمنيين",
+      "number": null
+    }
+  ],
+  "education": [
+    {
+      "degree": "تمهيدي ماجستير",
+      "institution": "جامعة العلوم والتكنولوجيا",
+      "year": "2015"
+    },
+    {
+      "degree": "بكالوريوس هندسة معمارية",
+      "institution": "كلية الهندسة، جامعة صنعاء",
+      "year": "2013"
+    }
+  ],
+  "contact": {
+    "phone": "+966 504667646",
+    "phoneHref": "tel:+966504667646",
+    "whatsappUser": "@alhlhli",
+    "whatsappUrl": "https://wa.me/966504667646",
+    "email": "alhlhli@gmail.com",
+    "emailAlt": "Alhlhli@gmail.com",
+    "githubUser": "alhlhli",
+    "githubUrl": "https://github.com/alhlhli",
+    "telegramMain": "https://t.me/alhlhli",
+    "telegramPrograms": "https://t.me/pro3mer",
+    "telegramRequestUrl": "https://t.me/+966504667646?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85.%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%84%D9%81%20%D8%A3%D9%88%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%3A%20",
+    "youtube": "https://www.youtube.com/@hlhli?sub_confirmation=1",
+    "youtubeHandle": "@hlhli"
+  },
+  "stats": [
+    {
+      "value": 21,
+      "prefix": "+",
+      "label": "مشروع معماري وهندسي",
+      "icon": "building",
+      "href": "engineering.html"
+    },
+    {
+      "value": 39,
+      "prefix": "+",
+      "label": "ليسب وأداة أوتوكاد",
+      "icon": "compass",
+      "href": "lisps.html"
+    },
+    {
+      "value": 37,
+      "prefix": "+",
+      "label": "برنامج وأداة ومشروع تقني",
+      "icon": "code",
+      "href": "programs.html"
+    },
+    {
+      "value": 13,
+      "prefix": "+",
+      "label": "نسخة ويندوز وأداة أنظمة",
+      "icon": "windows",
+      "href": "windows.html"
+    },
+    {
+      "value": 9,
+      "prefix": "",
+      "label": "برامج عالمية معربة",
+      "icon": "globe",
+      "href": "localization.html"
+    },
+    {
+      "value": 5,
+      "prefix": "+",
+      "label": "منصات وتطبيقات إسلامية",
+      "icon": "book",
+      "href": "islamic.html"
+    },
+    {
+      "value": 8,
+      "prefix": "+",
+      "label": "قنوات تليجرام ويوتيوب",
+      "icon": "telegram",
+      "href": "telegram.html"
+    },
+    {
+      "value": 30,
+      "prefix": "+",
+      "label": "فيديو وشرح على يوتيوب",
+      "icon": "play",
+      "href": "youtube.html"
+    }
+  ],
+  "navigation": [
+    {
+      "id": "index",
+      "label": "الرئيسية",
+      "shortLabel": "الرئيسية",
+      "href": "index.html",
+      "icon": "home",
+      "group": "primary"
+    },
+    {
+      "id": "engineering",
+      "label": "المشاريع الهندسية",
+      "shortLabel": "المشاريع",
+      "href": "engineering.html",
+      "icon": "building",
+      "group": "primary"
+    },
+    {
+      "id": "lisps",
+      "label": "ليسبات كاد",
+      "shortLabel": "الليسبات",
+      "href": "lisps.html",
+      "icon": "compass",
+      "group": "primary"
+    },
+    {
+      "id": "windows",
+      "label": "نسخ الويندوز",
+      "shortLabel": "ويندوز",
+      "href": "windows.html",
+      "icon": "windows",
+      "group": "primary"
+    },
+    {
+      "id": "programs",
+      "label": "البرامج والمشاريع",
+      "shortLabel": "البرامج",
+      "href": "programs.html",
+      "icon": "code",
+      "group": "primary"
+    },
+    {
+      "id": "localization",
+      "label": "تعريب البرامج",
+      "shortLabel": "التعريب",
+      "href": "localization.html",
+      "icon": "globe",
+      "group": "more"
+    },
+    {
+      "id": "islamic",
+      "label": "صفحات إسلامية",
+      "shortLabel": "إسلامية",
+      "href": "islamic.html",
+      "icon": "moon-star",
+      "group": "more"
+    },
+    {
+      "id": "telegram",
+      "label": "قنوات التليجرام",
+      "shortLabel": "تليجرام",
+      "href": "telegram.html",
+      "icon": "telegram",
+      "group": "more"
+    },
+    {
+      "id": "articles",
+      "label": "المقالات",
+      "shortLabel": "المقالات",
+      "href": "articles.html",
+      "icon": "file-text",
+      "group": "more"
+    },
+    {
+      "id": "youtube",
+      "label": "شروحات اليوتيوب",
+      "shortLabel": "يوتيوب",
+      "href": "youtube.html",
+      "icon": "play",
+      "group": "more"
+    }
+  ]
+}

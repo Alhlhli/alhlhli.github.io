@@ -1,0 +1,22 @@
+# م. عامر الحلحلي (Eng. Amer Al-Hlhli | AL3MER / pro3mer)
+
+> الموقع الرسمي للمهندس عامر الحلحلي: مهندس معماري أول ومدير مشاريع ومدير المكتب الفني (عضو الهيئة السعودية للمهندسين رقم 422384 ونقابة المهندسين اليمنيين)، ومطور أدوات AutoLISP ونسخ ويندوز معدلة وتعريب برامج ومنصات قرآنية مفتوحة المصدر.
+
+## الصفحات الرئيسية
+- [الرئيسية](https://alhlhli.github.io/): نبذة، مسارات التصفح، إحصائيات حقيقية، وتواصل مباشر.
+- [المشاريع الهندسية](https://alhlhli.github.io/engineering.html): 21 دراسة حالة لمشاريع معمارية وإدارة مكتب فني.
+- [ليسبات أوتوكاد](https://alhlhli.github.io/lisps.html): 39 أداة AutoLISP للتحميل المباشر مع أوامر التشغيل.
+- [البرامج والمشاريع](https://alhlhli.github.io/programs.html): 37 برنامجًا وأداة صامتة ومستودعات GitHub.
+- [نسخ الويندوز](https://alhlhli.github.io/windows.html): 13 نسخة ويندوز وأداة ترقية وطوارئ.
+- [تعريب البرامج](https://alhlhli.github.io/localization.html): 9 برامج عالمية معربة.
+- [الصفحات الإسلامية](https://alhlhli.github.io/islamic.html): 5 منصات قرآنية وإسلامية مفتوحة المصدر بدون إعلانات.
+- [قنوات التليجرام](https://alhlhli.github.io/telegram.html): 8 قنوات ومجتمعات رسمية.
+- [المقالات والشروحات](https://alhlhli.github.io/articles.html): 22 مقالًا وشرحًا تقنيًا.
+- [شروحات اليوتيوب](https://alhlhli.github.io/youtube.html): 30 فيديو و4 قوائم تشغيل على قناة @hlhli.
+
+## بيانات التواصل
+- الهاتف وواتساب: +966 504667646 (@alhlhli)
+- البريد: alhlhli@gmail.com
+- قناة البرامج على تليجرام: https://t.me/pro3mer
+- يوتيوب: https://www.youtube.com/@hlhli
+- GitHub: https://github.com/alhlhli

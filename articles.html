@@ -1,140 +1,836 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المواضيع والمقالات والشروحات التقنية | م. عامر الحلحلي</title>
-  
-  <meta name="description" content="المقالات والمواضيع التقنية والشروحات المنشورة للمهندس عامر الحلحلي في منتديات الشارقة سوفت، المشاغب، وزيزووم - شروحات صيانة الويندوز عبر CMD، أسرار التفعيل، وتفريغات إسلامية وعلمية.">
-  <meta name="keywords" content="مقالات عامر الحلحلي, شروحات ويندوز, اوامر CMD, الشارقة سوفت, منتديات المشاغب, منتدى زيزووم">
+  <meta name="description" content="أرشيف 22 مقالًا وشرحًا تقنيًا للمهندس عامر الحلحلي في منتديات الشارقة سوفت والمشاغب وزيزووم: صيانة الويندوز، أوامر CMD، أتمتة الأوفيس، وبرامج الهندسة.">
+  <meta name="keywords" content="مقالات عامر الحلحلي, شروحات ويندوز, أوامر CMD, الشارقة سوفت, المشاغب, زيزووم">
+  <meta name="author" content="م. عامر الحلحلي (Amer Al-Hlhli)">
+  <meta name="theme-color" content="#0c1118" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f9ff" media="(prefers-color-scheme: light)">
   <link rel="canonical" href="https://alhlhli.github.io/articles.html">
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="م. عامر الحلحلي | AL3MER">
+  <meta property="og:url" content="https://alhlhli.github.io/articles.html">
+  <meta property="og:title" content="المواضيع والمقالات والشروحات التقنية | م. عامر الحلحلي">
+  <meta property="og:description" content="أرشيف 22 مقالًا وشرحًا تقنيًا للمهندس عامر الحلحلي في منتديات الشارقة سوفت والمشاغب وزيزووم: صيانة الويندوز، أوامر CMD، أتمتة الأوفيس، وبرامج الهندسة.">
+  <meta property="og:image" content="https://alhlhli.github.io/assets/og/og-articles.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="المواضيع والمقالات والشروحات التقنية | م. عامر الحلحلي">
+  <meta name="twitter:description" content="أرشيف 22 مقالًا وشرحًا تقنيًا للمهندس عامر الحلحلي في منتديات الشارقة سوفت والمشاغب وزيزووم: صيانة الويندوز، أوامر CMD، أتمتة الأوفيس، وبرامج الهندسة.">
+  <meta name="twitter:image" content="https://alhlhli.github.io/assets/og/og-articles.png">
 
-  <!-- الهيدر الموحد -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+  <!-- Preload critical Arabic variable fonts -->
+  <link rel="preload" href="assets/fonts/readex-pro-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Prevent theme & language direction flash before paint -->
+  <script>
+    (function(){try{var t=localStorage.getItem('alhlhli-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var l=localStorage.getItem('alhlhli-lang');if(l==='en'){document.documentElement.setAttribute('lang','en');document.documentElement.setAttribute('dir','ltr');}}catch(e){}})();
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/studio.css">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alhlhli.github.io/#website","url":"https://alhlhli.github.io/","name":"م. عامر الحلحلي | AL3MER","inLanguage":"ar","publisher":{"@id":"https://alhlhli.github.io/#person"}},{"@type":"Person","@id":"https://alhlhli.github.io/#person","name":"م. عامر الحلحلي","alternateName":["عامر عبده محمد عامر الحلحلي","Amer Al-Hlhli","AL3MER","pro3mer"],"jobTitle":"مهندس معماري أول ومدير مشاريع ومدير المكتب الفني","url":"https://alhlhli.github.io/","image":"https://alhlhli.github.io/assets/amer_profile.jpg","email":"mailto:alhlhli@gmail.com","telephone":"+966 504667646","sameAs":["https://github.com/alhlhli","https://www.youtube.com/@hlhli","https://t.me/pro3mer","https://t.me/alhlhli","https://wa.me/966504667646"],"memberOf":[{"@type":"Organization","name":"الهيئة السعودية للمهندسين","identifier":"422384"},{"@type":"Organization","name":"نقابة المهندسين اليمنيين"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"جامعة صنعاء"},{"@type":"CollegeOrUniversity","name":"جامعة العلوم والتكنولوجيا"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"أين نُشرت هذه المقالات في الأصل؟","acceptedAnswer":{"@type":"Answer","text":"المقالات والشروحات أرشيف لمواضيعي المنشورة في منتديات الشارقة سوفت ومنتديات المشاغب ومنتدى زيزووم للأمن والحماية، مع روابط مباشرة للمواضيع الأصلية."}},{"@type":"Question","name":"هل يمكن قراءة المقالات بدون JavaScript؟","acceptedAnswer":{"@type":"Answer","text":"نعم، يحتوي كل مقال على قسم «قراءة سريعة داخل الصفحة» يعمل بتقنية HTML الأصلية بدون أي سكربتات."}}]}]}</script>
+</head>
+<body data-page="articles">
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">تخطَّ إلى المحتوى الرئيسي</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo-area">
-        <div class="logo-badge">AH</div>
-        <div class="logo-text">
-          <span class="logo-title">م. عامر الحلحلي</span>
-          <span class="logo-subtitle">Amer Al-Hlhli</span>
-        </div>
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="العودة إلى الرئيسية — م. عامر الحلحلي">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M3 42V16L23 4v38h-6V15l-8 5v22zm24-38 18 12v26h-6V20l-6-4v26h-6z"/><path d="M8 30l12-7v7L8 37zm22-7 12 7v7l-12-7z"/></svg></span>
+        <span class="brand-copy">
+          <span class="brand-title" data-i18n="brand.name">م. عامر الحلحلي</span>
+          <span class="brand-sub" data-i18n="brand.sub">AL3MER / pro3mer</span>
+        </span>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a>
-        <a href="engineering.html" class="nav-link"><i class="fas fa-building"></i> المشاريع الهندسية</a>
-        <a href="islamic.html" class="nav-link"><i class="fas fa-quran"></i> صفحات إسلامية</a>
-        <a href="lisps.html" class="nav-link"><i class="fas fa-drafting-compass"></i> ليسبات كاد</a>
-        <a href="windows.html" class="nav-link"><i class="fab fa-windows"></i> نسخ الويندوز</a>
-        <a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> البرامج والمشاريع</a>
-        <a href="localization.html" class="nav-link"><i class="fas fa-language"></i> تعريب البرامج</a>
-        <a href="telegram.html" class="nav-link"><i class="fab fa-telegram-plane"></i> قنوات التليجرام</a>
-        <a href="articles.html" class="nav-link active"><i class="fas fa-newspaper"></i> المقالات</a>
-        <a href="youtube.html" class="nav-link"><i class="fab fa-youtube"></i> شروحات اليوتيوب</a>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></a>
+        <a href="engineering.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></a>
+        <a href="lisps.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></a>
+        <a href="windows.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></a>
+        <a href="programs.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></a>
+        <button type="button" class="nav-link more-trigger" popovertarget="nav-more-popover" aria-haspopup="true">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layers"></use></svg><span data-i18n="nav.more">المزيد</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg>
+        </button>
       </nav>
 
-      <div class="nav-actions">
-        <button id="themeToggleBtn" class="btn-icon" title="تبديل المظهر" aria-label="تبديل المظهر">
-          <i class="fas fa-sun"></i>
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="btn lang-pill" data-lang-toggle aria-label="Switch language to English" aria-pressed="false" title="English (LTR)">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span class="lang-label">EN</span>
         </button>
-        <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener" class="btn-icon" title="قناة اليوتيوب @hlhli" aria-label="يوتيوب">
-          <i class="fab fa-youtube" style="color:#ff0000;"></i>
-        </a>
-        <a href="https://t.me/pro3mer" target="_blank" rel="noopener" class="btn btn-telegram btn-sm">
-          <i class="fab fa-telegram-plane"></i> قناة pro3mer
-        </a>
-        <button id="mobileMenuToggle" class="btn-icon mobile-menu-toggle" aria-label="القائمة">
-          <i class="fas fa-bars"></i>
+        <button type="button" id="theme-toggle" class="btn theme-pill" aria-label="تبديل المظهر" aria-pressed="false" title="تبديل المظهر">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg><span class="theme-label">فاتح</span>
+        </button>
+        <button type="button" class="btn btn-ghost btn-icon" data-open-search aria-label="بحث شامل في الموقع" title="بحث (/)">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+        </button>
+        <button type="button" class="btn btn-ghost btn-icon menu-trigger" popovertarget="mobile-nav-popover" aria-label="فتح قائمة الأقسام" title="القائمة">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- الترويسة الرئيسية -->
-  <section class="section-wrapper" style="padding: 2.5rem 0 1.5rem;">
-    <div class="container">
-      <div style="text-align: center; max-width: 850px; margin: 0 auto 2rem;">
-        <span class="hero-tag"><i class="fas fa-pen-nib"></i> مواضيع وشروحات حصرية من منتديات التقنية العربية</span>
-        <h1 style="font-size: 2.4rem; font-weight: 900; margin: 0.5rem 0 1rem; color: var(--text-main);">
-          المواضيع والمقالات والشروحات التقنية
-        </h1>
-        <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.8;">
-          أرشيف المقالات والمواضيع والشروحات التقنية والعلمية والدعوية التي قمت بنشرها في منتديات الشارقة سوفت، منتديات المشاغب، ومنتدى زيزووم للأمن والحماية.
-        </p>
-      </div>
+  <div id="nav-more-popover" class="popover-panel popover-more" popover>
+    <div class="popover-title" data-i18n="nav.moreTitle">أقسام إضافية</div>
+    <nav class="popover-list" aria-label="أقسام إضافية">
+      <a href="localization.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
+      <a href="islamic.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
+      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
+      <a href="articles.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
+      <a href="youtube.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    </nav>
+  </div>
 
-      <!-- شريط البحث والفلترة -->
-      <div class="toolbar-wrapper" style="margin-bottom: 2rem;">
-        <div class="search-box">
-          <i class="fas fa-search"></i>
-          <input type="text" id="pageSearchInput" class="search-input" placeholder="ابحث في المقالات والمواضيع (AOM, SketchUp, كامتاسيا, كاد, ويندوز, صامت, طابعة)..." autocomplete="off">
-        </div>
-
-        <div class="filter-pills">
-          <button class="filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> كافة المقالات والمواضيع</button>
-          <button class="filter-btn" data-filter="تخصيص,صيانة"><i class="fas fa-sliders-h"></i> تخصيص وصيانة الويندوز</button>
-          <button class="filter-btn" data-filter="أنظمة,ترقية"><i class="fab fa-windows"></i> نسخ الويندوز والترقية</button>
-          <button class="filter-btn" data-filter="تطوير,تفعيل,برمجيات"><i class="fas fa-code"></i> تطوير وتفعيل البرمجيات</button>
-          <button class="filter-btn" data-filter="صامتة,pdf"><i class="fas fa-file-pdf"></i> برمجيات صامتة و PDF</button>
-          <button class="filter-btn" data-filter="كاد,هندسة,sketchup"><i class="fas fa-drafting-compass"></i> حلول كاد وهندسة</button>
-          <button class="filter-btn" data-filter="شبكات,واي فاي"><i class="fas fa-wifi"></i> شروحات الشبكات</button>
-        </div>
-      </div>
-
-      <!-- شبكة عرض المقالات والشروحات -->
-      <div id="articlesFullGrid" class="cards-grid">
-        <!-- يتم الحقن تلقائياً عبر app.js -->
-      </div>
-      <div class="no-results" style="display:none;"><i class="fas fa-search"></i><h3>لم يتم العثور على مقالات تطابق بحثك</h3></div>
+  <div id="mobile-nav-popover" class="popover-panel" popover>
+    <div class="popover-controls">
+      <button type="button" class="btn theme-pill" data-theme-toggle aria-label="تبديل المظهر" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg><span class="theme-label" style="display:inline;">فاتح</span>
+      </button>
+      <button type="button" class="btn lang-pill" data-lang-toggle aria-label="Switch language to English" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span class="lang-label">EN</span>
+      </button>
     </div>
-  </section>
+    <div class="popover-title" data-i18n="nav.mobileTitle">جميع أقسام الموقع</div>
+    <nav class="popover-list" aria-label="قائمة الجوال">
+      <a href="index.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></span></a>
+      <a href="engineering.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></span></a>
+      <a href="lisps.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></span></a>
+      <a href="windows.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></span></a>
+      <a href="programs.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></span></a>
+      <a href="localization.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
+      <a href="islamic.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
+      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
+      <a href="articles.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
+      <a href="youtube.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    </nav>
+  </div>
 
-  <!-- الفوتر -->
+  <main id="main-content">
+    
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="مسار التنقل"><a href="index.html" data-i18n="nav.index">الرئيسية</a><span>/</span><span data-i18n="nav.articles">المقالات</span></nav>
+        <span class="badge"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="art.badge">22 مقالًا وشرحًا تقنيًا</span></span>
+        <h1 data-i18n="art.title">المواضيع والمقالات والشروحات التقنية</h1>
+        <p class="lead" data-i18n="art.lead">أرشيف المقالات والشروحات المنشورة في منتديات الشارقة سوفت والمشاغب وزيزووم حول تخصيص الويندوز وصيانته، أوامر CMD، التثبيت الصامت، والحلول الهندسية.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stack-lg">
+        <div class="toolbar">
+          <div class="search-field">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+            <input type="search" id="catalog-search" class="search-input" placeholder="ابحث في المقالات (AOM, SketchUp, Camtasia, PDF, CMD, طابعة)..." data-i18n-placeholder="art.searchPh">
+          </div>
+          <div class="filter-bar" role="group" aria-label="تصفية المقالات">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">كافة المقالات (22)</button>
+            <button type="button" class="filter-pill" data-filter="تخصيص,صيانة" aria-pressed="false">تخصيص وصيانة</button>
+            <button type="button" class="filter-pill" data-filter="أنظمة,ترقية" aria-pressed="false">الويندوز والترقية</button>
+            <button type="button" class="filter-pill" data-filter="تطوير,تفعيل,برمجيات" aria-pressed="false">تطوير وتفعيل</button>
+            <button type="button" class="filter-pill" data-filter="صامتة,pdf" aria-pressed="false">صامتة وPDF</button>
+            <button type="button" class="filter-pill" data-filter="كاد,هندسة,sketchup" aria-pressed="false">كاد وهندسة</button>
+            <button type="button" class="filter-pill" data-filter="شبكات,واي فاي" aria-pressed="false">الشبكات</button>
+          </div>
+          <p id="catalog-count" class="results-count" aria-live="polite">عرض 22 من أصل 22</p>
+        </div>
+
+        <h2 class="sr-only">أرشيف المقالات والشروحات</h2>
+        <div class="catalog-grid" data-catalog="articles" data-json="data/articles.json">
+          
+      <div class="card-slot" data-item data-tags="تخصيص وصيانة الويندوز|شرح وأفكار حصرية" data-search="تخصيص وتنظيم قائمة كليك يمين ويندوز وإضافة اختصارات البرامج الهندسية دليل عملي لتنظيف وتخصيص قائمة الزر الأيمن في ويندوز، إزالة الاختصارات المهملة لتسريع استجابة الماوس، وإضافة وصول مباشر وسريع للأدوات الهندسية وأوامر المسؤول بضغطة زر. تخصيص وصيانة الويندوز منتديات الشارقة سوفت والمشاغب وزيزووم تخصيص وصيانة الويندوز شرح وأفكار حصرية" id="art-context-menu-optimizer">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تخصيص وصيانة الويندوز</span>
+              <span class="badge badge-neutral">2024 • 5 دقائق</span>
+            </div>
+            <h3 class="card-title">تخصيص وتنظيم قائمة كليك يمين ويندوز وإضافة اختصارات البرامج الهندسية</h3>
+            <p class="card-desc">دليل عملي لتنظيف وتخصيص قائمة الزر الأيمن في ويندوز، إزالة الاختصارات المهملة لتسريع استجابة الماوس، وإضافة وصول مباشر وسريع للأدوات الهندسية وأوامر المسؤول بضغطة زر.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>فلسفة تخصيص القائمة</h4><p>قائمة الزر الأيمن (Context Menu) في نظام ويندوز تصبح مع مرور الوقت محملة باختصارات لبرامج غير مستخدمة تؤخر سرعة استجابة الماوس وتشتت المستخدم.</p><h4>خطوات التنظيم والتخصيص:</h4><p>1. تنظيف مسارات الريجستري المرتبطة بقوائم <code>Directory\Background\shell</code> و <code>*\shellex\ContextMenuHandlers</code>.</p><p>2. إزالة إضافات البرامج المهملة لتسريع استجابة النظام وظهور القائمة فوراً عند النقر.</p><p>3. إضافة اختصارات تشغيل مباشرة للبرامج الهندسية وأدوات الصيانة وخيار &quot;فتح كمسؤول&quot;.</p><p>4. إنشاء ملفات ريجستري (.reg) جاهزة لتطبيق التخصيص بعد كل فورمات بنقرة واحدة.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-context-menu-optimizer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-context-menu-optimizer"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-context-menu-optimizer" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/44806/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/20963/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422544/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="هندسة وتفعيل البرمجيات|ابتكار برمجية" data-search="فكرة وطريقة التحديث والتفعيل التلقائي لبرنامج camtasia studio لتصوير الشاشة وتعديل الفيديوهات شرح فكرة برمجية حصرية ومبتكرة ابتكرها م/عامر لتجاوز متطلبات التفعيل وتثبيت كامتاسيا صامتاً مع حل مشاكل العلامة المائية وتحديث النسخة بأمان. هندسة وتفعيل البرمجيات منتديات الشارقة سوفت والمشاغب وزيزووم هندسة وتفعيل البرمجيات ابتكار برمجية" id="art-camtasia-auto-activate">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">هندسة وتفعيل البرمجيات</span>
+              <span class="badge badge-neutral">2026 • 6 دقائق</span>
+            </div>
+            <h3 class="card-title">فكرة وطريقة التحديث والتفعيل التلقائي لبرنامج Camtasia Studio لتصوير الشاشة وتعديل الفيديوهات</h3>
+            <p class="card-desc">شرح فكرة برمجية حصرية ومبتكرة ابتكرها م/عامر لتجاوز متطلبات التفعيل وتثبيت كامتاسيا صامتاً مع حل مشاكل العلامة المائية وتحديث النسخة بأمان.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>الفكرة الهندسية خلف التفعيل</h4><p>يعتمد برنامج Camtasia في التحقق من التراخيص على الاتصال بخوادم معينة وفحص قيم التسجيل داخل مجلد البرنامج.</p><h4>خطوات الحل التلقائي المبتكر:</h4><p>1. عزل نقاط الاتصال التحققية عبر تعديل مسارات الاتصال في ملف hosts محلياً.</p><p>2. حقن مفاتيح التفعيل الموثقة في مسارات البرنامج قبل تشغيله لأول مرة.</p><p>3. دمج سكربت تشغيل تلقائي يحافظ على حالة التفعيل حتى بعد التحديثات التراكمية.</p><p>4. تجهيز ملف التثبيت بنمط صامت لتثبيته في المدارس والمكاتب بضغطة زر واحدة.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-camtasia-auto-activate"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-camtasia-auto-activate"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-camtasia-auto-activate" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/243388/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/46797/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422478/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="شروحات أنظمة التشغيل|حل هندسي عملي" data-search="الترقية المباشرة (in-place upgrade) إلى أحدث إصدارات الويندوز 26h2 بدون فورمات وبدون فقد البرامج طريقة هندسية عملية وموثقة تتيح للمستخدمين والشركات الترقية المباشرة إلى أحدث إصدارات نظام ويندوز 26h2 مع الحفاظ الكامل على كافة البرامج الهندسية المعقدة وملفات المستخدم. شروحات أنظمة التشغيل منتديات الشارقة سوفت والمشاغب وزيزووم شروحات أنظمة التشغيل حل هندسي عملي" id="art-windows-direct-upgrade">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">شروحات أنظمة التشغيل</span>
+              <span class="badge badge-neutral">2026 • 8 دقائق</span>
+            </div>
+            <h3 class="card-title">الترقية المباشرة (In-Place Upgrade) إلى أحدث إصدارات الويندوز 26H2 بدون فورمات وبدون فقد البرامج</h3>
+            <p class="card-desc">طريقة هندسية عملية وموثقة تتيح للمستخدمين والشركات الترقية المباشرة إلى أحدث إصدارات نظام ويندوز 26H2 مع الحفاظ الكامل على كافة البرامج الهندسية المعقدة وملفات المستخدم.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>التحدي الذي يواجه المهندسين</h4><p>أكبر عقبة أمام تحديث نظام التشغيل لدى المكاتب الهندسية هي الخوف من إعادة تثبيت البرامج الضخمة مثل أوتوكاد، ريفيت، بريمافيرا، والتخوف من ضياع التراخيص والإعدادات المخصصة.</p><h4>الحل المباشر:</h4><p>- استخدام أمر التثبيت الالتفافي الذي يتخطى فحص متطلبات TPM 2.0 والمعالجات غير المدعومة:</p><p><code>setup.exe /product server /auto upgrade /quiet</code></p><p>- الحفاظ التام بنسبة 100% على مجلدات Program Files والملفات الشخصية والتراخيص.</p><p>- تقليل وقت الترقية إلى أقل من 30 دقيقة بدلاً من أيام في إعادة التثبيت والتجهيز.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-windows-direct-upgrade"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-windows-direct-upgrade"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-windows-direct-upgrade" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/246422/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/46953/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/434571/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="شروحات الشبكات|شرح مفيد" data-search="نسخ احتياطي واسترجاع لشبكات الواي فاي المحفوظة في ثوانٍ طريقة ذكية بدون برامج خارجية لاستخراج ملفات xml لكافة شبكات الواي فاي المخزنة في النظام واسترجاعها بضغطة واحدة بعد الفورمات. شروحات الشبكات منتديات الشارقة سوفت والمشاغب وزيزووم شروحات الشبكات شرح مفيد" id="art-wifi-backup-utility">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">شروحات الشبكات</span>
+              <span class="badge badge-neutral">2024 • 4 دقائق</span>
+            </div>
+            <h3 class="card-title">نسخ احتياطي واسترجاع لشبكات الواي فاي المحفوظة في ثوانٍ</h3>
+            <p class="card-desc">طريقة ذكية بدون برامج خارجية لاستخراج ملفات XML لكافة شبكات الواي فاي المخزنة في النظام واسترجاعها بضغطة واحدة بعد الفورمات.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>الأمر المباشر لتصدير كافة شبكات الواي فاي:</h4><p><code>netsh wlan export profile folder=C:\WiFiProfiles key=clear</code></p><h4>أمر استيراد الشبكات دفعة واحدة بعد الفورمات:</h4><p><code>forfiles /P &quot;C:\WiFiProfiles&quot; /M *.xml /C &quot;cmd /c netsh wlan add profile filename=@path&quot;</code></p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-wifi-backup-utility"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-wifi-backup-utility"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-wifi-backup-utility" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/71834/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/29875/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/411886/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تطوير وهندسة البرمجيات|مشروع وأداة حصرية" data-search="توثيق وهندسة أداة advanced office manager v1.4 | الأداة الشاملة لتخصيص وتثبيت office وتفعيل windows شرح شامل ومفصل لأداة aom v1.4 المبتكرة من م/عامر لتخصيص، تحميل، وتثبيت حزم مايكروسوفت أوفيس وويندوز بنقرة واحدة بدون تعقيدات ملفات xml أو أدوات الطرف الثالث غير الموثوقة. تطوير وهندسة البرمجيات منتديات الشارقة سوفت تطوير وهندسة البرمجيات مشروع وأداة حصرية" id="art-advanced-office-manager">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تطوير وهندسة البرمجيات</span>
+              <span class="badge badge-neutral">2026 • 8 دقائق</span>
+            </div>
+            <h3 class="card-title">توثيق وهندسة أداة Advanced Office Manager v1.4 | الأداة الشاملة لتخصيص وتثبيت Office وتفعيل Windows</h3>
+            <p class="card-desc">شرح شامل ومفصل لأداة AOM v1.4 المبتكرة من م/عامر لتخصيص، تحميل، وتثبيت حزم مايكروسوفت أوفيس وويندوز بنقرة واحدة بدون تعقيدات ملفات XML أو أدوات الطرف الثالث غير الموثوقة.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>دوافع ابتكار الأداة</h4><p>تتطلب أداة نشر الأوفيس الرسمية (Office Deployment Tool - ODT) كتابة ملفات تكوين XML يدوية وتنزيل الحزم بأوامر موجه الأوامر المعقدة، مما يسبب صعوبة للمستخدمين ومسؤولي الأنظمة.</p><h4>الحل الهندسي في أداة AOM:</h4><p>1. <strong>واجهة رسومية تفاعلية شاملة:</strong> تمكنك من اختيار إصدار Office (2024، 2021، 365) وقنوات التحديث (Current Channel، LTSC).</p><p>2. <strong>انتقاء التطبيقات واللغات:</strong> إمكانية تثبيت Word و Excel و PowerPoint فقط مع استبعاد التطبيقات غير المرغوبة لتوفير المساحة، مع دعم كامل للغتين العربية والإنجليزية.</p><p>3. <strong>تنزيل مباشر وسريع من CDN مايكروسوفت:</strong> الاتصال بخوادم مايكروسوفت الرسمية المباشرة لضمان أمان وسلامة الملفات بنسبة 100%.</p><p>4. <strong>تفعيل رقمي مدمج ونظيف:</strong> دمج خيارات التفعيل الرقمي النظيف عبر رخص KMS و Digital HWID بدون إيقاف مكافح الفيروسات وبدون كراكات ضارة.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-advanced-office-manager"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://sharjahsoft.com/threads/252852/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="هندسة البرمجيات الصامتة|نسخة معدلة وصامتة" data-search="بناء وتجهيز النسخ الصامتة والمخففة من foxit pdf reader &amp; editor للمكاتب الهندسية طريقة هندسية لتجريد برنامج foxit pdf من الخدمات الزائدة، والإعلانات، وعمليات التتبع في الخلفية، لإنتاج نسخة خفيفة جداً تفتح المخططات الهندسية الضخمة بسرعة فائقة. هندسة البرمجيات الصامتة منتديات الشارقة سوفت والمشاغب وزيزووم هندسة البرمجيات الصامتة نسخة معدلة وصامتة" id="art-foxit-debloated-edition">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">هندسة البرمجيات الصامتة</span>
+              <span class="badge badge-neutral">2026 • 6 دقائق</span>
+            </div>
+            <h3 class="card-title">بناء وتجهيز النسخ الصامتة والمخففة من Foxit PDF Reader &amp; Editor للمكاتب الهندسية</h3>
+            <p class="card-desc">طريقة هندسية لتجريد برنامج Foxit PDF من الخدمات الزائدة، والإعلانات، وعمليات التتبع في الخلفية، لإنتاج نسخة خفيفة جداً تفتح المخططات الهندسية الضخمة بسرعة فائقة.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>التحدي في برامج PDF الحديثة</h4><p>أصبحت برامج قراءة الـ PDF مليئة بخدمات السحاب (Cloud Services)، وخدمات التتبع (Telemetry)، وتنبيهات التحديث المزعجة التي تستهلك الذاكرة وتبطئ فتح لوحات ومخططات الأوتوكاد المطبوعة بصيغة PDF.</p><h4>خطوات التعديل والبناء الصامت:</h4><p>1. <strong>تعطيل خدمات التتبع والتسويق:</strong> إيقاف خدمات Foxit ConnectedPDF وخدمات جمع البيانات عبر مفاتيح السجل Registry.</p><p>2. <strong>عزل الإضافات غير الضرورية:</strong> إزالة أدوات الـ Plugins الدعائية وحفظ المكونات الأساسية للرسم والطباعة والمراجعة فقط.</p><p>3. <strong>ضبط إعدادات العرض الافتراضية:</strong> تفعيل وضع Single Page المستمر وتسريع تصيير الخطوط الهندسية Vector Graphics.</p><p>4. <strong>التغليف الصامت المتكامل:</strong> تجهيز الحزمة بملف تثبيت صامت بنقرة واحدة وتثبيتها في ثوانٍ مع تفعيل كامل ومستقر.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-foxit-debloated-edition"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-foxit-debloated-edition"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-foxit-debloated-edition" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/236508/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/46485/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422313/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تخصيص وصيانة الويندوز|أداة وشرح تطبيقي" data-search="تفريغ الملفات المؤقتة من النظام واستعادة المساحة المفقودة all users temp cleaner شرح أداة تفريغ مخلفات النظام وكاش برامج الأوتوكاد والريفت والـ render لكافة حسابات المستخدمين على الجهاز واستعادة عشرات الجيجابايتات من مساحة القرص c. تخصيص وصيانة الويندوز منتديات الشارقة سوفت والمشاغب تخصيص وصيانة الويندوز أداة وشرح تطبيقي" id="art-temp-cleaner-optimization">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تخصيص وصيانة الويندوز</span>
+              <span class="badge badge-neutral">2025 • 5 دقائق</span>
+            </div>
+            <h3 class="card-title">تفريغ الملفات المؤقتة من النظام واستعادة المساحة المفقودة All Users Temp Cleaner</h3>
+            <p class="card-desc">شرح أداة تفريغ مخلفات النظام وكاش برامج الأوتوكاد والريفت والـ Render لكافة حسابات المستخدمين على الجهاز واستعادة عشرات الجيجابايتات من مساحة القرص C.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>مشكلة تراكم مخلفات البرامج الهندسية</h4><p>تنتج برامج التصميم الهندسي مثل AutoCAD, Revit, 3ds Max, و Lumion ملفات كاش وملفات مؤقتة ضخمة جداً في مجلدات <code>AppData\Local\Temp</code> لكل مستخدم، مما يؤدي لامتلاء قرص النظام C وانهيار البرامج أثناء الرندر.</p><h4>آلية عمل أداة All Users Cleaner:</h4><p>1. <strong>استكشاف كافة ملفات تعريف المستخدمين:</strong> فحص مجلد <code>C:\Users</code> والمرور على كافة الحسابات وليس فقط الحساب الحالي.</p><p>2. <strong>تخطي الملفات النشطة بأمان:</strong> استخدام أوامر حماية لمنع إغلاق أو حذف الملفات التي تستخدمها البرامج المفتوحة حالياً.</p><p>3. <strong>تنظيف كاش التحديثات والتقارير:</strong> تفريغ مجلدات <code>Windows\Temp</code> و <code>SoftwareDistribution\Download</code> ومخلفات تقارير الأخطاء.</p><p>4. <strong>نتيجة فورية:</strong> توفير ما بين 15 إلى 50 جيجابايت من مساحة C بدون التأثير على إعدادات أي برنامج.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-temp-cleaner-optimization"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-temp-cleaner-optimization"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (2)</span></button>
+    <div id="pop-art-art-temp-cleaner-optimization" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/88842/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/31204/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="حلول الأوتوكاد والهندسة|حزمة هندسية متكاملة" data-search="الدليل الشامل لإعداد بيئة الأوتوكاد الاحترافية: حزمة addon-autocad (230 خطاً و31 ليسباً) دليل تطبيقي لحل مشاكل الخطوط العربية المقلوبة في لوحات الأوتوكاد، وتضمين مكتبة من 31 أداة autolisp ذكية لحساب الكميات، وتوليد التخطيطات، وتصدير الجداول بنقرة واحدة. حلول الأوتوكاد والهندسة منتديات الشارقة سوفت وزيزووم وقناة pro3mer حلول الأوتوكاد والهندسة حزمة هندسية متكاملة" id="art-addon-autocad-suite">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">حلول الأوتوكاد والهندسة</span>
+              <span class="badge badge-neutral">2025 • 7 دقائق</span>
+            </div>
+            <h3 class="card-title">الدليل الشامل لإعداد بيئة الأوتوكاد الاحترافية: حزمة ADDON-AUTOCAD (230 خطاً و31 ليسباً)</h3>
+            <p class="card-desc">دليل تطبيقي لحل مشاكل الخطوط العربية المقلوبة في لوحات الأوتوكاد، وتضمين مكتبة من 31 أداة AutoLISP ذكية لحساب الكميات، وتوليد التخطيطات، وتصدير الجداول بنقرة واحدة.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت وزيزووم وقناة pro3mer</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>أهم التحديات التي تواجه مهندس المكتب الفني في أوتوكاد</h4><p>1. ظهور النصوص والأسماء العربية بعلامات استفهام (?????) أو بحروف مقلوبة ومتقطعة.</p><p>2. الحاجة لتحميل الليسبات يدوياً بعد كل تشغيل للبرنامج.</p><p>3. تشتت أدوات حصر الكميات وعدم توفر أوامر سريعة لتجميع الأطوال والمساحات.</p><h4>حلول حزمة ADDON-AUTOCAD الشاملة:</h4><p>- <strong>دمج 230 خطاً عربياً وهندسياً:</strong> تشمل خطوط SHX النادرة وخطوط الوزارات والمشاريع المعتمدة في السعودية والخليج.</p><p>- <strong>التحميل التلقائي عبر acad.lsp:</strong> دمج 31 ليسباً احترافياً يعمل تلقائياً بمجرد فتح الأوتوكاد بدون الحاجة لكتابة أمر <code>APPLOAD</code>.</p><p>- <strong>أوامر حصر جاهزة:</strong> أوامر <code>TEXTCOUNT</code> لحصر النصوص، <code>TPL</code> لجمع أطوال البولي لاين، <code>cnt</code> لعد البلوكات، و <code>AL3MERLG</code> لإنشاء التخطيطات وإخراج اللوحات الرسمية.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-addon-autocad-suite"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-addon-autocad-suite"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (2)</span></button>
+    <div id="pop-art-art-addon-autocad-suite" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/130499/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://zyzoom.net/threads/421499/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="هندسة البرمجيات الصامتة|نسخة صامتة حصرية" data-search="إعداد النسخة الصامتة والخفيفة من عملاق الـ pdf الاحترافي pdf-xchange editor plus v11 شرح تجهيز نسخة صامتة ومفعلة وخفيفة من برنامج pdf-xchange editor plus المفضل لدى المهندسين لإجراء المراجعات والقياسات على المخططات بدون بطء أو استهلاك زائد للموارد. هندسة البرمجيات الصامتة منتديات الشارقة سوفت وزيزووم والمشاغب هندسة البرمجيات الصامتة نسخة صامتة حصرية" id="art-pdf-xchange-repack">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">هندسة البرمجيات الصامتة</span>
+              <span class="badge badge-neutral">2025 • 6 دقائق</span>
+            </div>
+            <h3 class="card-title">إعداد النسخة الصامتة والخفيفة من عملاق الـ PDF الاحترافي PDF-XChange Editor Plus v11</h3>
+            <p class="card-desc">شرح تجهيز نسخة صامتة ومفعلة وخفيفة من برنامج PDF-XChange Editor Plus المفضل لدى المهندسين لإجراء المراجعات والقياسات على المخططات بدون بطء أو استهلاك زائد للموارد.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت وزيزووم والمشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>لماذا يعتبر PDF-XChange الاختيار الأول للمهندسين؟</h4><p>يحتوي البرنامج على أدوات دقيقة للقياس الهندسي (Dimensioning Tools)، وحساب المساحات من المخططات المطبوعة، وإضافة الملاحظات والأختام الهندسية بسرعة فائقة مقارنة بـ Adobe Acrobat الثقيل.</p><h4>مميزات النسخة الصامتة المعدلة:</h4><p>1. <strong>تثبيت صامت بالكامل بنقرة واحدة:</strong> بدون ظهور أي نوافذ أو خطوات تثبيت معقدة.</p><p>2. <strong>تفعيل كامل وتلقائي:</strong> تفعيل دائم لإصدار Plus و Pro بجميع ميزات تحرير النصوص والتعرف الضوئي OCR.</p><p>3. <strong>تعريب مدمج:</strong> تفعيل اللغة العربية بشكل تلقائي ومتناسق مع اتجاه النصوص RTL.</p><p>4. <strong>تكامل مع نظام ويندوز:</strong> إعداد البرنامج كعارض افتراضي مع دعم معاينة المخططات في مستكشف الملفات Explorer Thumbnail Viewer.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-pdf-xchange-repack"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-pdf-xchange-repack"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-pdf-xchange-repack" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/165990/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/34631/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422634/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تخصيص وصيانة الويندوز|أداة وشرح حصري" data-search="أداة إصلاح أخطاء الطباعة (fix printer) وحل مشكلة توقف خدمة spooler بنقرة واحدة أداة ذكية بملف cmd مبتكرة من م/عامر لحل المشكلة الشائعة في توقف الطابعات، حذف الملفات العالقة في طابور الطباعة، وإعادة تشغيل خدمة print spooler فورياً. تخصيص وصيانة الويندوز منتديات المشاغب تخصيص وصيانة الويندوز أداة وشرح حصري" id="art-fix-printer-tool">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تخصيص وصيانة الويندوز</span>
+              <span class="badge badge-neutral">2025 • 5 دقائق</span>
+            </div>
+            <h3 class="card-title">أداة إصلاح أخطاء الطباعة (Fix Printer) وحل مشكلة توقف خدمة Spooler بنقرة واحدة</h3>
+            <p class="card-desc">أداة ذكية بملف CMD مبتكرة من م/عامر لحل المشكلة الشائعة في توقف الطابعات، حذف الملفات العالقة في طابور الطباعة، وإعادة تشغيل خدمة Print Spooler فورياً.</p>
+            <p class="card-subtitle">منتديات المشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>المشكلة الشائعة في بيئات العمل والمكاتب</h4><p>في كثير من الأحيان، يتعطل أمر طباعة مخطط هندسي أو مستند ضخم، فيتوقف طابور الطباعة بالكامل وتفشل كافة المحاولات اللاحقة مع ظهور خطأ &quot;Printer Spooler Error&quot; مما يعطل تسليم المشاريع.</p><h4>حل أداة Fix Printer المبتكرة:</h4><p>1. <strong>إيقاف خدمة التخزين المؤقت للطباعة:</strong></p><p><code>net stop spooler</code></p><p>2. <strong>حذف كافة الملفات المؤقتة والمهملات العالقة في طابور الطباعة:</strong></p><p><code>del /Q /F /S &quot;%systemroot%\System32\Spool\Printers\*.*&quot;</code></p><p>3. <strong>إعادة تشغيل خدمة الطباعة بنظافة تامة:</strong></p><p><code>net start spooler</code></p><p>4. <strong>توفير الوقت والجهد:</strong> تنفيذ هذه الأوامر متسلسلة بصلاحيات المسؤول في ثوانٍ دون الحاجة لإعادة تشغيل الكمبيوتر.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-fix-printer-tool"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://forum.absba.cc/threads/30839/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="شروحات أنظمة التشغيل|نسخة نظام متكاملة" data-search="ويندوز 10 برو خاص بالمهندسين: بيئة عمل متكاملة مجهزة بحزم autocad و sketchup و office و priprinter استعراض النسخة الحصرية من ويندوز 10 برو المصممة خصيصاً لتلبية متطلبات مهندسي المكاتب الفنية والمواقع مع دمج مسبق لأهم برامج التصميم المعماري والإنشائي. شروحات أنظمة التشغيل منتديات الشارقة سوفت والمشاغب وزيزووم شروحات أنظمة التشغيل نسخة نظام متكاملة" id="art-windows-10-engineers">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">شروحات أنظمة التشغيل</span>
+              <span class="badge badge-neutral">2025 • 8 دقائق</span>
+            </div>
+            <h3 class="card-title">ويندوز 10 برو خاص بالمهندسين: بيئة عمل متكاملة مجهزة بحزم AutoCAD و SketchUp و Office و priPrinter</h3>
+            <p class="card-desc">استعراض النسخة الحصرية من ويندوز 10 برو المصممة خصيصاً لتلبية متطلبات مهندسي المكاتب الفنية والمواقع مع دمج مسبق لأهم برامج التصميم المعماري والإنشائي.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>فلسفة نسخة المهندسين</h4><p>يحتاج المهندس بعد كل عملية فورمات إلى يومين على الأقل لتثبيت برامج كاد، والخطوط، والطابعات، ومحررات المستندات. جاءت هذه النسخة لتختصر هذا الوقت بالكامل.</p><h4>المكونات والبرمجيات المدمجة مسبقاً:</h4><p>- <strong>حزمة البرامج الهندسية:</strong> دمج أوتوكاد مع إضافات الخطوط العربية والليسبات، وبرنامج النمذجة SketchUp، وبرنامج Photoshop لتنسيق المعاملات.</p><p>- <strong>الحزمة المكتبية:</strong> Microsoft Office 2021 مفعل وجاهز للتقارير وحساب الكميات.</p><p>- <strong>منظومة الطباعة:</strong> طابعة priPrinter الافتراضية للطباعة المتعددة وتدقيق المخططات قبل الطباعة الورقية.</p><p>- <strong>تحسينات النظام:</strong> تعطيل المهام الثقيلة في الخلفية، استقرار عالي جداً مع استهلاك منخفض للذاكرة العشوائية والمعالج.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-windows-10-engineers"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-windows-10-engineers"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-windows-10-engineers" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/120058/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/33859/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/419066/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="حلول الأوتوكاد والهندسة|موضوع وشرح حصري" data-search="حصري الثري دي للجميع: برنامج النمذجة والتصميم المعماري sketchup 2026 مع محركات الرندر شرح وتجهيز الإصدار الأحدث من عملاق النمذجة المعمارية ثلاثية الأبعاد sketchup للمهندسين مع حلول التفعيل ومقابس الإخراج الفوري enscape. حلول الأوتوكاد والهندسة منتديات الشارقة سوفت والمشاغب وزيزووم حلول الأوتوكاد والهندسة موضوع وشرح حصري" id="art-sketchup-3d-thread">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">حلول الأوتوكاد والهندسة</span>
+              <span class="badge badge-neutral">2026 • 6 دقائق</span>
+            </div>
+            <h3 class="card-title">حصري الثري دي للجميع: برنامج النمذجة والتصميم المعماري SketchUp 2026 مع محركات الرندر</h3>
+            <p class="card-desc">شرح وتجهيز الإصدار الأحدث من عملاق النمذجة المعمارية ثلاثية الأبعاد SketchUp للمهندسين مع حلول التفعيل ومقابس الإخراج الفوري Enscape.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت والمشاغب وزيزووم</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>لماذا SketchUp هو الأسهل والأسرع للمهندسين؟</h4><p>يتميز برنامج SketchUp بقدرته الفائقة على تحويل المخططات ثنائية الأبعاد (2D DWG) إلى كتل معمارية ثلاثية الأبعاد ومجسمات واقعية في وقت قياسي مقارنة بالبرامج المعقدة الأخرى.</p><h4>محتويات الموضوع والشرح:</h4><p>1. <strong>تجهيز وتثبيت النسخة الحديثة:</strong> تثبيت صامت ونظيف مع تجاوز قيود التحقق السحابي.</p><p>2. <strong>التكامل مع مقابس التصيير:</strong> تجهيز بيئة العمل للتكامل مع محرك Enscape للإخراج اللحظي أثناء التجول في المشروع.</p><p>3. <strong>مكتبة الخامات والمكونات:</strong> دمج خامات معمارية ومكتبات بلوكات أثاث جاهزة لتسريع بناء الواجهات والمساقط.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-sketchup-3d-thread"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-sketchup-3d-thread"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-sketchup-3d-thread" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/179202/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/18215/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/427536/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="أوامر ونظام الويندوز|شرح تطبيقي حصري" data-search="أدوات حصرية ومفيدة باستخدام موجه الأوامر cmd لحل مشاكل الويندوز والصيانة مجموعة من الأوامر والسكربتات الحصرية المكتوبة بموجه الأوامر cmd لتنفيذ مهام صيانة النظام العميقة وتفريغ الذاكرة وإصلاح أخطاء الإقلاع بدون برامج إضافية. أوامر ونظام الويندوز منتدى زيزووم للأمن والحماية أوامر ونظام الويندوز شرح تطبيقي حصري" id="art-cmd-pro-tools">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">أوامر ونظام الويندوز</span>
+              <span class="badge badge-neutral">2025 • 7 دقائق</span>
+            </div>
+            <h3 class="card-title">أدوات حصرية ومفيدة باستخدام موجه الأوامر CMD لحل مشاكل الويندوز والصيانة</h3>
+            <p class="card-desc">مجموعة من الأوامر والسكربتات الحصرية المكتوبة بموجه الأوامر CMD لتنفيذ مهام صيانة النظام العميقة وتفريغ الذاكرة وإصلاح أخطاء الإقلاع بدون برامج إضافية.</p>
+            <p class="card-subtitle">منتدى زيزووم للأمن والحماية</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>قوة موجه الأوامر CMD في الصيانة</h4><p>تتفوق الأوامر المدمجة في ويندوز على البرامج الخارجية والمدفوعة بكونها آمنة 100%، ولا تترك أي مخلفات في النظام أو تستهلك الذاكرة.</p><h4>أهم الأوامر الحصرية المشروحة:</h4><p>1. <strong>فحص وإصلاح ملفات النظام التالفة:</strong></p><p><code>sfc /scannow &amp;&amp; DISM /Online /Cleanup-Image /RestoreHealth</code></p><p>2. <strong>إعادة تعيين كافة إعدادات الشبكة وحل مشاكل الاتصال:</strong></p><p><code>netsh winsock reset &amp;&amp; ipconfig /flushdns</code></p><p>3. <strong>تفريغ ذاكرة التخزين المؤقت وحذف المخلفات العالقة بنقرة واحدة.</strong></p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-cmd-pro-tools"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://zyzoom.net/threads/423507/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="حلول تقنية ومشاكل التطبيقات|حل مشكلة شائعة" data-search="حل مشكلة السحب والإفلات في تطبيق واتساب ويندوز من متجر مايكروسوفت حل جذري ومبتكر لمعالجة خطأ منع السحب والإفلات للملفات والصور داخل تطبيق whatsapp الرسمي من متجر مايكروسوفت على ويندوز 10 وويندوز 11. حلول تقنية ومشاكل التطبيقات منتديات الشارقة سوفت حلول تقنية ومشاكل التطبيقات حل مشكلة شائعة" id="art-whatsapp-drag-drop-fix">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">حلول تقنية ومشاكل التطبيقات</span>
+              <span class="badge badge-neutral">2024 • 4 دقائق</span>
+            </div>
+            <h3 class="card-title">حل مشكلة السحب والإفلات في تطبيق واتساب ويندوز من متجر مايكروسوفت</h3>
+            <p class="card-desc">حل جذري ومبتكر لمعالجة خطأ منع السحب والإفلات للملفات والصور داخل تطبيق WhatsApp الرسمي من متجر مايكروسوفت على ويندوز 10 وويندوز 11.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>سبب مشكلة السحب والإفلات</h4><p>يرجع عجز السحب والإفلات المباشر للمستندات والصور إلى تضارب صلاحيات المسؤول (UAC / UIPI) بين مستكشف ملفات ويندوز وتطبيقات الحاويات UWP المعزولة.</p><h4>خطوات الحل العملي:</h4><p>1. ضبط إعدادات التوافق وصلاحيات تشغيل مستكشف الملفات Explorer.</p><p>2. تعديل مفتاح السجل الخاص بسياسة عزل التطبيقات دون الإخلال بأمان النظام.</p><p>3. إعادة تسجيل خدمات الحزمة ليعود السحب والإفلات فورياً وسلساً.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-whatsapp-drag-drop-fix"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://sharjahsoft.com/threads/8671/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تخصيص أنظمة الويندوز|تخصيص الواجهة" data-search="تفعيل قائمة إبدأ الجديدة في ويندوز 11 وإضافة أدوات التحكم المتقدمة طريقة حصرية لإظهار واجهات وقوائم إبدأ المطورة في ويندوز 11 مع أدوات متقدمة لتنظيم التطبيقات المصغرة والوصول السريع للأدوات الإدارية. تخصيص أنظمة الويندوز منتدى زيزووم للأمن والحماية تخصيص أنظمة الويندوز تخصيص الواجهة" id="art-win11-start-menu">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تخصيص أنظمة الويندوز</span>
+              <span class="badge badge-neutral">2025 • 5 دقائق</span>
+            </div>
+            <h3 class="card-title">تفعيل قائمة إبدأ الجديدة في ويندوز 11 وإضافة أدوات التحكم المتقدمة</h3>
+            <p class="card-desc">طريقة حصرية لإظهار واجهات وقوائم إبدأ المطورة في ويندوز 11 مع أدوات متقدمة لتنظيم التطبيقات المصغرة والوصول السريع للأدوات الإدارية.</p>
+            <p class="card-subtitle">منتدى زيزووم للأمن والحماية</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>مميزات واجهة إبدأ الجديدة</h4><p>تتيح قائمة إبدأ الحديثة مساحات مرنة لتنظيم التطبيقات الهندسية والمجلدات مع أدوات تصنيف ذكية.</p><h4>خطوات التفعيل والتخصيص:</h4><p>1. تنشيط مفاتيح الميزات التجريبية المدمجة في تحديثات ويندوز 11 الحديثة.</p><p>2. إضافة لوحات الاختصارات السريعة لأدوات إدارة النظام وشبكات الاتصال.</p><p>3. التبديل الفوري بين الأنماط الكلاسيكية والمودرن حسب رغبة المستخدم.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-win11-start-menu"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://zyzoom.net/threads/431119/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تخصيص النظام والهوية|أداة تخصيص" data-search="أداة تحديث شعار ومعلومات الويندوز بحسب الشركة المصنعة (oem info) أداة سريعة بنقرة واحدة لتعديل معلومات خصائص النظام وعرض شعار الماركة الأصلية (hp, dell, lenovo, asus) ورقم الدعم الفني في شاشة إعدادات النظام. تخصيص النظام والهوية منتديات المشاغب تخصيص النظام والهوية أداة تخصيص" id="art-oem-brand-updater">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تخصيص النظام والهوية</span>
+              <span class="badge badge-neutral">2024 • 4 دقائق</span>
+            </div>
+            <h3 class="card-title">أداة تحديث شعار ومعلومات الويندوز بحسب الشركة المصنعة (OEM Info)</h3>
+            <p class="card-desc">أداة سريعة بنقرة واحدة لتعديل معلومات خصائص النظام وعرض شعار الماركة الأصلية (HP, Dell, Lenovo, Asus) ورقم الدعم الفني في شاشة إعدادات النظام.</p>
+            <p class="card-subtitle">منتديات المشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>أهمية إضافة هوية OEM</h4><p>إضفاء طابع احترافي ورسمي على نسخ الويندوز بعد الفورمات بإضافة شعار الشركة المصنعة للجهاز ورقم الدعم وموديل اللوحة الأم.</p><h4>مميزات الأداة:</h4><p>- دعم كبرى الشركات المصنعة بنقرة زر واحدة.</p><p>- دمج شعارات عالية الدقة متوافقة مع شاشات 4K.</p><p>- تحديث فوري دون الحاجة لإعادة تشغيل الجهاز.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-oem-brand-updater"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://forum.absba.cc/threads/33113/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="أدوات سطح المكتب|أداة صيانة سريعة" data-search="إظهار الرموز المهمة في سطح المكتب وإدارتها بنقرة واحدة (desktop icons manager) سكربت خفيف وفوري لإظهار أو إخفاء أيقونات سطح المكتب الأساسية (هذا الكمبيوتر، لوحة التحكم، مجلد المستخدم، سلة المحذوفات) على ويندوز 10 وويندوز 11 دون الحاجة للبحث في الإعدادات المعقدة. أدوات سطح المكتب منتديات المشاغب أدوات سطح المكتب أداة صيانة سريعة" id="art-desktop-icons-manager">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">أدوات سطح المكتب</span>
+              <span class="badge badge-neutral">2024 • 4 دقائق</span>
+            </div>
+            <h3 class="card-title">إظهار الرموز المهمة في سطح المكتب وإدارتها بنقرة واحدة (Desktop Icons Manager)</h3>
+            <p class="card-desc">سكربت خفيف وفوري لإظهار أو إخفاء أيقونات سطح المكتب الأساسية (هذا الكمبيوتر، لوحة التحكم، مجلد المستخدم، سلة المحذوفات) على ويندوز 10 وويندوز 11 دون الحاجة للبحث في الإعدادات المعقدة.</p>
+            <p class="card-subtitle">منتديات المشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>اختصار وقت ما بعد الفورمات</h4><p>بدلاً من الدخول إلى إعدادات التخصيص والبحث عن خيارات أيقونات سطح المكتب، يقوم هذا السكربت بإظهار أيقونة This PC ولوحة التحكم فوراً بنقرة واحدة عبر مفاتيح الريجستري المباشرة.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-desktop-icons-manager"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://forum.absba.cc/threads/33283/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="الصيانة والطوارئ|طوق نجاة النظام" data-search="تشغيل أسطوانة الصيانة win11 pe على الهارد ديسك مباشرة بنقرة واحدة وبدون فلاشة شرح حصري لكيفية إضافة بيئة الصيانة win11 pe مباشرة إلى قائمة إقلاع الويندوز على الهاردسك، لإنقاذ الملفات واستعادة النسخ الاحتياطية وإصلاح أخطاء النظام في أي وقت دون الحاجة لفلاشة usb. الصيانة والطوارئ منتديات الشارقة سوفت وزيزووم والمشاغب الصيانة والطوارئ طوق نجاة النظام" id="art-win11-pe-direct-boot">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">الصيانة والطوارئ</span>
+              <span class="badge badge-neutral">2024 • 8 دقائق</span>
+            </div>
+            <h3 class="card-title">تشغيل أسطوانة الصيانة Win11 PE على الهارد ديسك مباشرة بنقرة واحدة وبدون فلاشة</h3>
+            <p class="card-desc">شرح حصري لكيفية إضافة بيئة الصيانة Win11 PE مباشرة إلى قائمة إقلاع الويندوز على الهاردسك، لإنقاذ الملفات واستعادة النسخ الاحتياطية وإصلاح أخطاء النظام في أي وقت دون الحاجة لفلاشة USB.</p>
+            <p class="card-subtitle">منتديات الشارقة سوفت وزيزووم والمشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>الفكرة والهدف</h4><p>تعتبر هذه الطريقة طوق نجاة لكل مهندس ومستخدم؛ حيث يمكنك الدخول لبيئة ويندوز مصغرة كاملة الأدوات بنقرة واحدة من قائمة الإقلاع حتى لو انهار النظام الأساسي أو أصيب بفيروسات.</p><h4>خطوات التثبيت:</h4><p>1. وضع ملف ISO الخاص بأسطوانة WinPE على قسم آمن في القرص الصلب.</p><p>2. حقن مدخل BCD في مدير إقلاع الويندوز بواسطة سكربت م/عامر التلقائي.</p><p>3. ظهور خيار الإقلاع إلى أسطوانة الصيانة تلقائياً عند تشغيل الكمبيوتر.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-win11-pe-direct-boot"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-art-art-win11-pe-direct-boot"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-art-art-win11-pe-direct-boot" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/102829/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/29434/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/409955/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تحديثات وأنظمة الويندوز|دليل عملي" data-search="كيفية تنزيل ملفات تحديث إصدارات الويندوز أوفلاين وتثبيتها بدون إنترنت دليل عملي لكيفية استخراج وتنزيل حزم التحديثات التراكمية (kb updates) بصيغ msu و cab مباشرة من خوادم مايكروسوفت وتثبيتها على الأجهزة المعزولة عن الإنترنت. تحديثات وأنظمة الويندوز منتديات المشاغب تحديثات وأنظمة الويندوز دليل عملي" id="art-windows-offline-updates">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تحديثات وأنظمة الويندوز</span>
+              <span class="badge badge-neutral">2024 • 6 دقائق</span>
+            </div>
+            <h3 class="card-title">كيفية تنزيل ملفات تحديث إصدارات الويندوز أوفلاين وتثبيتها بدون إنترنت</h3>
+            <p class="card-desc">دليل عملي لكيفية استخراج وتنزيل حزم التحديثات التراكمية (KB Updates) بصيغ MSU و CAB مباشرة من خوادم مايكروسوفت وتثبيتها على الأجهزة المعزولة عن الإنترنت.</p>
+            <p class="card-subtitle">منتديات المشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>التحديث في بيئات العمل المعزولة</h4><p>تعتمد الشركات والمكاتب الفنية أحياناً على شبكات داخلية معزولة عن الإنترنت، ويشرح هذا الدليل كيفية تحميل ملفات التحديث الرسمية وتطبيقها بأوامر DISM في دقائق.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-windows-offline-updates"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://forum.absba.cc/threads/32931/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="أمان ونزاهة الأنظمة|أمان وفحص رسمي" data-search="طرق التحقق من صحة ونزاهة ملفات iso للويندوز والأوفيس من السيرفرات الرسمية شرح فحص التوقيع الرقمي وبصمات الهاش (sha-1 / sha-256) لملفات تثبيت ويندوز وأوفيس للتأكد من أنها نسخ رسمية خام غير ملعوب بها. أمان ونزاهة الأنظمة منتديات المشاغب أمان ونزاهة الأنظمة أمان وفحص رسمي" id="art-verify-official-iso">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">أمان ونزاهة الأنظمة</span>
+              <span class="badge badge-neutral">2023 • 5 دقائق</span>
+            </div>
+            <h3 class="card-title">طرق التحقق من صحة ونزاهة ملفات ISO للويندوز والأوفيس من السيرفرات الرسمية</h3>
+            <p class="card-desc">شرح فحص التوقيع الرقمي وبصمات الهاش (SHA-1 / SHA-256) لملفات تثبيت ويندوز وأوفيس للتأكد من أنها نسخ رسمية خام غير ملعوب بها.</p>
+            <p class="card-subtitle">منتديات المشاغب</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>حماية أجهزة العمل من النسخ الملغومة</h4><p>طريقة فحص وتأكيد أصلية أي ملف ISO مسحوب من مايكروسوفت ومطابقته بقواعد بيانات التواقيع الرسمية MSDN لحماية الأجهزة وبيانات العملاء الهندسية.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-verify-official-iso"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://forum.absba.cc/threads/16523/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="تخصيص ملفات الويندوز|إضافة للمستكشف" data-search="معاينة أيقونات تطبيقات الأندرويد apk مباشرة على مستكشف ملفات ويندوز إضافة خفيفة لمستكشف ويندوز تعرض الأيقونة الحقيقية لتطبيقات أندرويد apk في المجلدات بدلاً من الأيقونة البيضاء المجهولة. تخصيص ملفات الويندوز منتدى زيزووم للأمن والحماية تخصيص ملفات الويندوز إضافة للمستكشف" id="art-android-apk-preview">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">تخصيص ملفات الويندوز</span>
+              <span class="badge badge-neutral">2025 • 4 دقائق</span>
+            </div>
+            <h3 class="card-title">معاينة أيقونات تطبيقات الأندرويد APK مباشرة على مستكشف ملفات ويندوز</h3>
+            <p class="card-desc">إضافة خفيفة لمستكشف ويندوز تعرض الأيقونة الحقيقية لتطبيقات أندرويد APK في المجلدات بدلاً من الأيقونة البيضاء المجهولة.</p>
+            <p class="card-subtitle">منتدى زيزووم للأمن والحماية</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>استعراض ملفات APK بصرياً</h4><p>أداة shell خفيفة تستخرج أيقونة التطبيق الداخلي لملف APK وتظهره كصورة مصغرة داخل مجلدات ويندوز مع عرض اسم الحزمة ورقم الإصدار.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-android-apk-preview"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://zyzoom.net/threads/422532/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="متصفحات وتخصيص|إضافة متصفح" data-search="إضافة materialyounewtab لتحويل شاشة البداية بالمتصفح لتجربة جمالية عصرية استعراض لإضافة المتصفحات materialyounewtab التي تضفي فلسفة تصميم material you من جوجل مع خلفيات ديناميكية وأدوات إنتاجية في الصفحة الرئيسية. متصفحات وتخصيص منتدى زيزووم للأمن والحماية متصفحات وتخصيص إضافة متصفح" id="art-material-you-tab">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge">متصفحات وتخصيص</span>
+              <span class="badge badge-neutral">2025 • 4 دقائق</span>
+            </div>
+            <h3 class="card-title">إضافة MaterialYouNewTab لتحويل شاشة البداية بالمتصفح لتجربة جمالية عصرية</h3>
+            <p class="card-desc">استعراض لإضافة المتصفحات MaterialYouNewTab التي تضفي فلسفة تصميم Material You من جوجل مع خلفيات ديناميكية وأدوات إنتاجية في الصفحة الرئيسية.</p>
+            <p class="card-subtitle">منتدى زيزووم للأمن والحماية</p>
+            <details class="article-inline-reader">
+              <summary><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="card.quickRead">قراءة سريعة داخل الصفحة</span></summary>
+              <div class="article-content"><h4>تجربة تصفح هادئة وجمالية</h4><p>تحويل نافذة التبويب الجديد في متصفحات كروم وإيدج إلى لوحة فنية عصرية بتأثيرات بصرية راقية واختصارات سريعة للمواقع المفضلة وأدوات الطقس والمفكرة.</p></div>
+            </details>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-article="art-material-you-tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book"></use></svg><span data-i18n="card.fullRead">عرض القراءة الكاملة</span></button>
+              <a href="https://zyzoom.net/threads/425333/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div id="catalog-empty" class="empty-state" hidden><p data-i18n="art.empty">لم يتم العثور على مقالات تطابق البحث الحالي.</p></div>
+      </div>
+    </section>
+    
+    <section class="section" data-reveal aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 id="faq-heading" data-i18n="faq.heading">أسئلة شائعة</h2>
+            <p class="small muted" data-i18n="faq.sub">إجابات مباشرة وواضحة عن أكثر الأسئلة تداولًا حول هذا القسم.</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary><span>أين نُشرت هذه المقالات في الأصل؟</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg></summary>
+              <div class="faq-body"><p>المقالات والشروحات أرشيف لمواضيعي المنشورة في منتديات الشارقة سوفت ومنتديات المشاغب ومنتدى زيزووم للأمن والحماية، مع روابط مباشرة للمواضيع الأصلية.</p></div>
+            </details>
+          
+            <details class="faq-item">
+              <summary><span>هل يمكن قراءة المقالات بدون JavaScript؟</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg></summary>
+              <div class="faq-body"><p>نعم، يحتوي كل مقال على قسم «قراءة سريعة داخل الصفحة» يعمل بتقنية HTML الأصلية بدون أي سكربتات.</p></div>
+            </details>
+          
+        </div>
+      </div>
+    </section>
+    
+    <section id="contact" class="section" data-reveal aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-band interactive-card">
+          <div class="stack-sm">
+            <span class="badge badge-brass" data-i18n="contact.badge">تواصل مباشر</span>
+            <h2 id="contact-heading" data-i18n="contact.heading">كيف تتواصل مع م. عامر الحلحلي؟</h2>
+            <p data-i18n="contact.desc">يمكنك التواصل مباشرة للاستفسارات الهندسية، إدارة المشاريع والمناقصات، طلبات أنظمة الويندوز، أو تطوير ليسبات الأوتوكاد المخصصة عبر واتساب أو تليجرام أو البريد الإلكتروني.</p>
+          </div>
+          <div class="cluster">
+            <a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="contact.wa">واتساب: @alhlhli (+966 504667646)</span></a>
+            <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.tgPro">قناة البرامج: @pro3mer</span></a>
+            <a href="https://t.me/alhlhli" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.tgMain">حساب تليجرام: @alhlhli</span></a>
+            <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-youtube"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="contact.yt">قناة اليوتيوب: @hlhli</span></a>
+            <a href="mailto:alhlhli@gmail.com" class="btn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-mail"></use></svg><span>alhlhli@gmail.com</span></a>
+            <a href="https://github.com/alhlhli" target="_blank" rel="noopener noreferrer" class="btn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-github"></use></svg><span data-i18n="contact.gh">GitHub: alhlhli</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-copy">
-          جميع الحقوق محفوظة &copy; 2026 للمهندس <strong>عامر الحلحلي (Amer Al-Hlhli)</strong>
+      <div class="footer-grid">
+        <div class="stack-sm">
+          <strong style="font-family: var(--font-display); font-size: var(--text-lg);" data-i18n="brand.footerTitle">م. عامر الحلحلي (AL3MER)</strong>
+          <p class="small" data-i18n="brand.footerDesc">مهندس معماري أول ومدير مشاريع ومدير المكتب الفني • عضو الهيئة السعودية للمهندسين (422384) ونقابة المهندسين اليمنيين.</p>
+          <p class="small muted"><a href="tel:+966504667646" class="mono" style="direction:ltr;unicode-bidi:isolate;">+966 504667646</a> • <a href="mailto:alhlhli@gmail.com">alhlhli@gmail.com</a></p>
         </div>
-        <div class="footer-links">
-          <a href="index.html">الرئيسية</a>
-          <a href="engineering.html">المشاريع الهندسية</a>
-          <a href="islamic.html">صفحات إسلامية</a>
-          <a href="lisps.html">ليسبات كاد</a>
-          <a href="windows.html">نسخ الويندوز</a>
-          <a href="programs.html">البرامج والمشاريع</a>
-          <a href="localization.html">تعريب البرامج</a>
-          <a href="telegram.html">قنوات التليجرام</a>
-          <a href="articles.html">المقالات</a>
-          <a href="youtube.html">شروحات اليوتيوب</a>
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.quickLinks">روابط سريعة</h3>
+          <ul class="footer-list">
+            <li><a href="engineering.html" data-i18n="nav.engineering">المشاريع الهندسية</a></li>
+            <li><a href="lisps.html" data-i18n="nav.lisps">مكتبة ليسبات الأوتوكاد</a></li>
+            <li><a href="windows.html" data-i18n="nav.windows">نسخ الويندوز</a></li>
+            <li><a href="programs.html" data-i18n="nav.programs">البرامج ومشاريع GitHub</a></li>
+            <li><a href="islamic.html" data-i18n="nav.islamic">الصفحات والمنصات الإسلامية</a></li>
+          </ul>
         </div>
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.channels">القنوات والموارد</h3>
+          <ul class="footer-list">
+            <li><a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer">WhatsApp: @alhlhli</a></li>
+            <li><a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer">Telegram: @pro3mer</a></li>
+            <li><a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer">YouTube: @hlhli</a></li>
+            <li><a href="https://github.com/alhlhli" target="_blank" rel="noopener noreferrer">GitHub: alhlhli</a></li>
+            <li><a href="telegram.html" data-i18n="nav.telegram">جميع قنوات التليجرام</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">جميع الحقوق محفوظة &copy; 2026 — م. عامر عبده محمد عامر الحلحلي</span>
+        <span><span data-i18n="footer.hosted">مستضاف عبر GitHub Pages —</span> <a href="https://alhlhli.github.io/">alhlhli.github.io</a></span>
       </div>
     </div>
   </footer>
 
-  <!-- Modal قراءة المقال -->
-  <div id="detailsModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-container">
-      <div class="modal-header">
-        <div id="modalTitle" class="modal-title">قراءة المقال</div>
-        <button id="modalCloseBtn" class="modal-close-btn" aria-label="إغلاق"><i class="fas fa-times"></i></button>
-      </div>
-      <div id="modalBody" class="modal-body"></div>
-      <div id="modalFooter" class="modal-footer"></div>
+  <nav class="mobile-bottom-nav" aria-label="تنقل الجوال السريع">
+    <a href="index.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="bnav.index">الرئيسية</span></a>
+    <a href="engineering.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="bnav.engineering">المشاريع</span></a>
+    <a href="lisps.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="bnav.lisps">الليسبات</span></a>
+    <a href="programs.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="bnav.programs">البرامج</span></a>
+    <button type="button" class="bottom-nav-item" popovertarget="mobile-nav-popover" aria-label="المزيد من الأقسام"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg><span data-i18n="bnav.more">المزيد</span></button>
+  </nav>
+
+  <div class="floating-contact">
+    <button type="button" id="back-to-top" class="fab-top" aria-label="العودة لأعلى الصفحة" title="العودة لأعلى"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-arrow-up"></use></svg></button>
+    <button type="button" class="fab-contact" popovertarget="quick-contact-popover" aria-label="تواصل سريع عبر واتساب أو تليجرام" title="تواصل سريع"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg></button>
+  </div>
+  <div id="quick-contact-popover" class="popover-panel popover-sheet" popover>
+    <div class="popover-title" data-i18n="contact.quickTitle">تواصل سريع مع م. عامر</div>
+    <div class="popover-list">
+      <a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="contact.quickWa">واتساب مباشر (+966 504667646)</span></span></a>
+      <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.quickTg">قناة البرامج (@pro3mer)</span></span></a>
+      <a href="https://t.me/+966504667646?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85.%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%84%D9%81%20%D8%A3%D9%88%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%3A%20" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-download"></use></svg><span data-i18n="contact.quickReq">طلب ملف أو برنامج</span></span></a>
+      <button type="button" class="popover-item" data-copy-page-url><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-copy"></use></svg><span data-i18n="contact.copyPage">نسخ رابط الصفحة الحالية</span></span></button>
     </div>
   </div>
 
-  <button id="backToTopBtn" class="back-to-top" title="العودة لأعلى" aria-label="أعلى"><i class="fas fa-arrow-up"></i></button>
+  <dialog id="site-search-dialog" class="site-dialog" aria-labelledby="global-search-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="global-search-title" class="dialog-title" data-i18n="search.dialogTitle">بحث شامل في الموقع</h2>
+        <button type="button" class="btn btn-ghost btn-icon" data-close-dialog aria-label="إغلاق البحث"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      </div>
+      <div class="dialog-body">
+        <div class="search-field">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+          <input type="search" id="global-search-input" class="search-input" placeholder="ابحث عن ليسب، مشروع، برنامج، نسخة ويندوز، مقال، أو فيديو..." data-i18n-placeholder="search.placeholder" autocomplete="off">
+        </div>
+        <p id="global-search-count" class="results-count" aria-live="polite" data-i18n="search.prompt">اكتب للبحث في جميع أقسام الموقع</p>
+        <div id="global-search-results" class="search-results-list"></div>
+      </div>
+    </div>
+  </dialog>
 
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <dialog id="details-dialog" class="site-dialog" aria-labelledby="details-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="details-dialog-title" class="dialog-title" data-i18n="details.title">تفاصيل</h2>
+        <button type="button" class="btn btn-ghost btn-icon" data-close-dialog aria-label="إغلاق النافذة"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      </div>
+      <div id="details-dialog-body" class="dialog-body"></div>
+      <div id="details-dialog-footer" class="dialog-footer"></div>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

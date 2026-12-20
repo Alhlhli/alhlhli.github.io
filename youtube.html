@@ -1,205 +1,996 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شروحات وفيديوهات اليوتيوب (@hlhli) | م. عامر الحلحلي</title>
-  
-  <meta name="description" content="مكتبة الفيديوهات والشروحات المرئية للمهندس عامر الحلحلي على يوتيوب (@hlhli) - أسرار الأوتوكاد، إضافات 1001bit سكتش اب، تعريب لوميون، وحلول تقنية وصيانة الحاسب.">
-  <meta name="keywords" content="عامر الحلحلي, يوتيوب, hlhli, أوتوكاد, سكتش اب, لوميون, 1001bit pro, شروحات معمارية, تعريب mi band, تسريع كاد">
+  <meta name="description" content="مكتبة مرئية تضم 30 فيديو و4 قوائم تشغيل رسمية للمهندس عامر الحلحلي على يوتيوب (@hlhli): أوتوكاد، سكتش اب 1001bit pro، لوميون، وصيانة النظام.">
+  <meta name="keywords" content="يوتيوب عامر الحلحلي, hlhli, شرح أوتوكاد, 1001bit pro سكتش اب, تعريب لوميون">
+  <meta name="author" content="م. عامر الحلحلي (Amer Al-Hlhli)">
+  <meta name="theme-color" content="#0c1118" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f9ff" media="(prefers-color-scheme: light)">
   <link rel="canonical" href="https://alhlhli.github.io/youtube.html">
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>▶️</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="م. عامر الحلحلي | AL3MER">
+  <meta property="og:url" content="https://alhlhli.github.io/youtube.html">
+  <meta property="og:title" content="شروحات وفيديوهات اليوتيوب (@hlhli) | م. عامر الحلحلي">
+  <meta property="og:description" content="مكتبة مرئية تضم 30 فيديو و4 قوائم تشغيل رسمية للمهندس عامر الحلحلي على يوتيوب (@hlhli): أوتوكاد، سكتش اب 1001bit pro، لوميون، وصيانة النظام.">
+  <meta property="og:image" content="https://alhlhli.github.io/assets/og/og-youtube.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="شروحات وفيديوهات اليوتيوب (@hlhli) | م. عامر الحلحلي">
+  <meta name="twitter:description" content="مكتبة مرئية تضم 30 فيديو و4 قوائم تشغيل رسمية للمهندس عامر الحلحلي على يوتيوب (@hlhli): أوتوكاد، سكتش اب 1001bit pro، لوميون، وصيانة النظام.">
+  <meta name="twitter:image" content="https://alhlhli.github.io/assets/og/og-youtube.png">
 
-  <!-- الهيدر الموحد -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+  <!-- Preload critical Arabic variable fonts -->
+  <link rel="preload" href="assets/fonts/readex-pro-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Prevent theme & language direction flash before paint -->
+  <script>
+    (function(){try{var t=localStorage.getItem('alhlhli-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var l=localStorage.getItem('alhlhli-lang');if(l==='en'){document.documentElement.setAttribute('lang','en');document.documentElement.setAttribute('dir','ltr');}}catch(e){}})();
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/studio.css">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alhlhli.github.io/#website","url":"https://alhlhli.github.io/","name":"م. عامر الحلحلي | AL3MER","inLanguage":"ar","publisher":{"@id":"https://alhlhli.github.io/#person"}},{"@type":"Person","@id":"https://alhlhli.github.io/#person","name":"م. عامر الحلحلي","alternateName":["عامر عبده محمد عامر الحلحلي","Amer Al-Hlhli","AL3MER","pro3mer"],"jobTitle":"مهندس معماري أول ومدير مشاريع ومدير المكتب الفني","url":"https://alhlhli.github.io/","image":"https://alhlhli.github.io/assets/amer_profile.jpg","email":"mailto:alhlhli@gmail.com","telephone":"+966 504667646","sameAs":["https://github.com/alhlhli","https://www.youtube.com/@hlhli","https://t.me/pro3mer","https://t.me/alhlhli","https://wa.me/966504667646"],"memberOf":[{"@type":"Organization","name":"الهيئة السعودية للمهندسين","identifier":"422384"},{"@type":"Organization","name":"نقابة المهندسين اليمنيين"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"جامعة صنعاء"},{"@type":"CollegeOrUniversity","name":"جامعة العلوم والتكنولوجيا"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما أبرز المواضيع في قناة اليوتيوب @hlhli؟","acceptedAnswer":{"@type":"Answer","text":"تركز القناة على أسرار تسريع العمل في الأوتوكاد، سلسلة إضافات 1001bit pro لبرنامج SketchUp، تثبيت وتعريب لوميون، وحلول تقنية وصيانة الحاسوب."}},{"@type":"Question","name":"هل يمكن مشاهدة الفيديوهات دون مغادرة الموقع؟","acceptedAnswer":{"@type":"Answer","text":"نعم، اضغط زر «مشاهدة هنا» ليُفتح المشغل المدمج الصديق للخصوصية (youtube-nocookie.com) أو انتقل مباشرة إلى يوتيوب."}}]}]}</script>
+</head>
+<body data-page="youtube">
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">تخطَّ إلى المحتوى الرئيسي</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo-area">
-        <div class="logo-badge">AH</div>
-        <div class="logo-text">
-          <span class="logo-title">م. عامر الحلحلي</span>
-          <span class="logo-subtitle">Amer Al-Hlhli</span>
-        </div>
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="العودة إلى الرئيسية — م. عامر الحلحلي">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M3 42V16L23 4v38h-6V15l-8 5v22zm24-38 18 12v26h-6V20l-6-4v26h-6z"/><path d="M8 30l12-7v7L8 37zm22-7 12 7v7l-12-7z"/></svg></span>
+        <span class="brand-copy">
+          <span class="brand-title" data-i18n="brand.name">م. عامر الحلحلي</span>
+          <span class="brand-sub" data-i18n="brand.sub">AL3MER / pro3mer</span>
+        </span>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a>
-        <a href="engineering.html" class="nav-link"><i class="fas fa-building"></i> المشاريع الهندسية</a>
-        <a href="islamic.html" class="nav-link"><i class="fas fa-quran"></i> صفحات إسلامية</a>
-        <a href="lisps.html" class="nav-link"><i class="fas fa-drafting-compass"></i> ليسبات كاد</a>
-        <a href="windows.html" class="nav-link"><i class="fab fa-windows"></i> نسخ الويندوز</a>
-        <a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> البرامج والمشاريع</a>
-        <a href="localization.html" class="nav-link"><i class="fas fa-language"></i> تعريب البرامج</a>
-        <a href="telegram.html" class="nav-link"><i class="fab fa-telegram-plane"></i> قنوات التليجرام</a>
-        <a href="articles.html" class="nav-link"><i class="fas fa-newspaper"></i> المقالات</a>
-        <a href="youtube.html" class="nav-link active"><i class="fab fa-youtube"></i> شروحات اليوتيوب</a>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></a>
+        <a href="engineering.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></a>
+        <a href="lisps.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></a>
+        <a href="windows.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></a>
+        <a href="programs.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></a>
+        <button type="button" class="nav-link more-trigger" popovertarget="nav-more-popover" aria-haspopup="true">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layers"></use></svg><span data-i18n="nav.more">المزيد</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg>
+        </button>
       </nav>
 
-      <div class="nav-actions">
-        <button id="themeToggleBtn" class="btn-icon" title="تبديل المظهر" aria-label="تبديل المظهر">
-          <i class="fas fa-sun"></i>
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="btn lang-pill" data-lang-toggle aria-label="Switch language to English" aria-pressed="false" title="English (LTR)">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span class="lang-label">EN</span>
         </button>
-        <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-youtube btn-sm" title="الاشتراك بقناة يوتيوب @hlhli">
-          <i class="fab fa-youtube"></i> اشتراك باليوتيوب
-        </a>
-        <button id="mobileMenuToggle" class="btn-icon mobile-menu-toggle" aria-label="القائمة">
-          <i class="fas fa-bars"></i>
+        <button type="button" id="theme-toggle" class="btn theme-pill" aria-label="تبديل المظهر" aria-pressed="false" title="تبديل المظهر">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg><span class="theme-label">فاتح</span>
+        </button>
+        <button type="button" class="btn btn-ghost btn-icon" data-open-search aria-label="بحث شامل في الموقع" title="بحث (/)">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+        </button>
+        <button type="button" class="btn btn-ghost btn-icon menu-trigger" popovertarget="mobile-nav-popover" aria-label="فتح قائمة الأقسام" title="القائمة">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- الترويسة الرئيسية للقناة -->
-  <section class="section-wrapper" style="padding: 2.5rem 0 1.5rem;">
-    <div class="container">
-      <div class="yt-channel-hero">
-        <div class="yt-hero-content">
-          <div class="yt-channel-badge">
-            <i class="fab fa-youtube"></i> القناة الرسمية على YouTube: @hlhli
-          </div>
-          <h1 class="yt-hero-title">
-            شروحات وأسرار الأوتوكاد، سكتش اب، لوميون والتقنية
-          </h1>
-          <p class="yt-hero-desc">
-            مكتبة مرئية شاملة تضم أكثر من 30 درساً وفيديو تعليمياً تطبيقياً من إعداد المهندس عامر الحلحلي، تركز على أسرار تسريع الرسم الهندسي، سلسلة إضافات 1001bit pro للنمذجة السريعة، تعريب برامج الرندر، وحلول الصيانة والتقنية.
-          </p>
+  <div id="nav-more-popover" class="popover-panel popover-more" popover>
+    <div class="popover-title" data-i18n="nav.moreTitle">أقسام إضافية</div>
+    <nav class="popover-list" aria-label="أقسام إضافية">
+      <a href="localization.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
+      <a href="islamic.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
+      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
+      <a href="articles.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
+      <a href="youtube.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    </nav>
+  </div>
 
-          <div class="yt-stats-row">
-            <div class="yt-stat-item">
-              <span class="yt-stat-num">+30</span>
-              <span class="yt-stat-label"><i class="fas fa-video"></i> فيديو تطبيقي</span>
-            </div>
-            <div class="yt-stat-item">
-              <span class="yt-stat-num">4</span>
-              <span class="yt-stat-label"><i class="fas fa-layer-group"></i> قوائم تشغيل متخصصة</span>
-            </div>
-            <div class="yt-stat-item">
-              <span class="yt-stat-num">+240K</span>
-              <span class="yt-stat-label"><i class="fas fa-eye"></i> إجمالي المشاهدات</span>
-            </div>
-            <div class="yt-stat-item">
-              <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-youtube">
-                <i class="fab fa-youtube"></i> متابعة واشتراك في القناة
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- قسم قوائم التشغيل الرسمية -->
-      <div class="section-header" style="margin-top: 3rem;">
-        <div>
-          <span class="section-badge" style="background: rgba(239, 68, 68, 0.15); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.3);">
-            <i class="fas fa-folder-open"></i> مسارات تعليمية متكاملة
-          </span>
-          <h2 style="font-size: 1.8rem; font-weight: 800; margin-top: 0.5rem; color: var(--text-main);">
-            قوائم التشغيل الرسمية (Playlists)
-          </h2>
-          <p style="color: var(--text-muted); font-size: 0.95rem;">
-            سلاسل فيديو مرتبة ومصنفة لتيسير المتابعة والتعلم خطوة بخطوة في بيئات العمل الهندسية والتقنية.
-          </p>
-        </div>
-      </div>
-
-      <!-- شبكة عرض قوائم التشغيل -->
-      <div id="youtubePlaylistsGrid" class="cards-grid" style="margin-bottom: 3.5rem;">
-        <!-- يتم الحقن تلقائياً عبر app.js -->
-      </div>
-
-      <!-- قسم الفيديوهات والشروحات الفردية -->
-      <div class="section-header">
-        <div>
-          <span class="section-badge" style="background: rgba(56, 189, 248, 0.15); color: var(--accent-cyan); border: 1px solid var(--border-glow);">
-            <i class="fas fa-film"></i> كافة الفيديوهات
-          </span>
-          <h2 style="font-size: 1.8rem; font-weight: 800; margin-top: 0.5rem; color: var(--text-main);">
-            مكتبة الفيديوهات والشروحات الكاملة (30 فيديو)
-          </h2>
-          <p style="color: var(--text-muted); font-size: 0.95rem;">
-            استعرض كافة الفيديوهات مع الصور المصغرة والوصف المختص، مع إمكانية المشاهدة المباشرة هنا أو الانتقال ليوتيوب.
-          </p>
-        </div>
-      </div>
-
-      <!-- شريط البحث والفلترة -->
-      <div class="toolbar-wrapper" style="margin-bottom: 2rem;">
-        <div class="search-box">
-          <i class="fas fa-search"></i>
-          <input type="text" id="pageSearchInput" class="search-input" placeholder="ابحث في فيديوهات اليوتيوب (مثلاً: أوتوكاد، سكتش اب، لوميون، ترقيم، أبعاد، 1001bit)..." autocomplete="off">
-        </div>
-
-        <div class="filter-pills">
-          <button class="filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> كافة الفيديوهات</button>
-          <button class="filter-btn" data-filter="أوتوكاد,كاد,autocad"><i class="fas fa-drafting-compass"></i> شروحات الأوتوكاد</button>
-          <button class="filter-btn" data-filter="سكتش اب,sketchup,1001bit"><i class="fas fa-cube"></i> سكتش اب و1001bit</button>
-          <button class="filter-btn" data-filter="لوميون,lumion,رندر"><i class="fas fa-paint-brush"></i> لوميون ورندر</button>
-          <button class="filter-btn" data-filter="كمبيوتر,تقنية,ويندوز,تعريب,band"><i class="fas fa-laptop"></i> كمبيوتر وصيانة وتعريب</button>
-          <button class="filter-btn" data-filter="هندسة,مشاريع,تصميم"><i class="fas fa-city"></i> هندسة وتصميم</button>
-        </div>
-      </div>
-
-      <!-- شبكة عرض الفيديوهات -->
-      <div id="youtubeVideosGrid" class="cards-grid">
-        <!-- يتم الحقن تلقائياً عبر app.js -->
-      </div>
-      <div class="no-results" style="display:none;"><i class="fas fa-search"></i><h3>لم يتم العثور على فيديوهات تطابق البحث</h3></div>
-
-      <!-- صندوق الاشتراك والدعم -->
-      <div class="contact-box" style="margin-top: 3.5rem; text-align: center;">
-        <div style="font-size: 3rem; color: #ff0000; margin-bottom: 0.5rem;">
-          <i class="fab fa-youtube"></i>
-        </div>
-        <h3 style="color: var(--text-main); font-size: 1.5rem; margin-bottom: 0.5rem;">
-          اشترك في قناة المهندس عامر الحلحلي على YouTube
-        </h3>
-        <p style="color: var(--text-muted); max-width: 650px; margin: 0 auto 1.5rem; line-height: 1.8;">
-          كن أول من يصله جديد الشروحات المعمارية والهندسية، أسرار الأوتوكاد وسكتش اب، وتعريبات البرمجيات العالمية عبر تفعيل زر الجرس والاشتراك في القناة.
-        </p>
-        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-          <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-youtube">
-            <i class="fab fa-youtube"></i> اشتراك مباشر في القناة @hlhli
-          </a>
-          <a href="https://t.me/pro3mer" target="_blank" rel="noopener" class="btn btn-telegram">
-            <i class="fab fa-telegram-plane"></i> قناة البرامج على تيليجرام
-          </a>
-        </div>
-      </div>
-
+  <div id="mobile-nav-popover" class="popover-panel" popover>
+    <div class="popover-controls">
+      <button type="button" class="btn theme-pill" data-theme-toggle aria-label="تبديل المظهر" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg><span class="theme-label" style="display:inline;">فاتح</span>
+      </button>
+      <button type="button" class="btn lang-pill" data-lang-toggle aria-label="Switch language to English" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span class="lang-label">EN</span>
+      </button>
     </div>
-  </section>
+    <div class="popover-title" data-i18n="nav.mobileTitle">جميع أقسام الموقع</div>
+    <nav class="popover-list" aria-label="قائمة الجوال">
+      <a href="index.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></span></a>
+      <a href="engineering.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></span></a>
+      <a href="lisps.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></span></a>
+      <a href="windows.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></span></a>
+      <a href="programs.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></span></a>
+      <a href="localization.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
+      <a href="islamic.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
+      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
+      <a href="articles.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
+      <a href="youtube.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    </nav>
+  </div>
 
-  <!-- الفوتر الموحد -->
+  <main id="main-content">
+    
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="مسار التنقل"><a href="index.html" data-i18n="nav.index">الرئيسية</a><span>/</span><span data-i18n="nav.youtube">شروحات اليوتيوب</span></nav>
+        <span class="badge badge-youtube"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="yt.badge">القناة الرسمية: @hlhli</span></span>
+        <h1 data-i18n="yt.title">شروحات الأوتوكاد وسكتش اب ولوميون والتقنية</h1>
+        <p class="lead" data-i18n="yt.lead">مكتبة مرئية تضم 30 فيديو و4 قوائم تشغيل متخصصة من إعدادي على يوتيوب بإجمالي يتجاوز 240K مشاهدة.</p>
+        <div class="cluster" style="margin-block-start: var(--space-2);">
+          <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-youtube"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="yt.subBtn">الاشتراك في القناة @hlhli</span></a>
+          <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="yt.tgBtn">قناة البرامج @pro3mer</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stack-lg">
+        <div>
+          <div class="section-head">
+            <div class="section-head-copy">
+              <h2 data-i18n="yt.plHeading">قوائم التشغيل الرسمية (4)</h2>
+              <p class="small muted" data-i18n="yt.plSub">سلاسل تعليمية مرتبة لمتابعة الدروس خطوة بخطوة.</p>
+            </div>
+          </div>
+          <div class="catalog-grid">
+            
+      <div class="card-slot" id="PLmjZaEyfhfOE6qcF0P8rQ-9ac72z1Lox-">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOE6qcF0P8rQ-9ac72z1Lox-" target="_blank" rel="noopener noreferrer" class="card-media">
+            <img src="https://i.ytimg.com/vi/up4q7tD7Hqw/hqdefault.jpg" alt="سلسلة شروحات إضافات 1001bit pro للأسكتش اب" width="480" height="360" loading="lazy">
+            <span class="yt-duration">5 فيديوهات</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سلسلة معمارية كاملة</span>
+              <span class="badge badge-neutral">5 فيديوهات</span>
+            </div>
+            <h3 class="card-title">سلسلة شروحات إضافات 1001bit pro للأسكتش اب</h3>
+            <p class="card-desc">سلسلة دروس معمارية متخصصة لشرح حزمة إضافات 1001bit Pro لبرنامج SketchUp، لإنشاء السلالم، الفتحات، الجدران، والنوافذ والقواطع بنقرة زر.</p>
+            <div class="card-actions">
+              <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOE6qcF0P8rQ-9ac72z1Lox-" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.openPlaylist">فتح القائمة في YouTube</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" id="PLmjZaEyfhfOFKtiXiL1Jop490XebArSZs">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOFKtiXiL1Jop490XebArSZs" target="_blank" rel="noopener noreferrer" class="card-media">
+            <img src="https://i.ytimg.com/vi/Zf0pGCzSAcM/hqdefault.jpg" alt="شروحات وأسرار الأوتوكاد (AutoCAD Lessons &amp; Lisps)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">7 فيديوهات</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أسرار الكاد</span>
+              <span class="badge badge-neutral">7 فيديوهات</span>
+            </div>
+            <h3 class="card-title">شروحات وأسرار الأوتوكاد (AutoCAD Lessons &amp; Lisps)</h3>
+            <p class="card-desc">شروحات تقنية وأسرار احترافية في برنامج الأوتوكاد، شملت ليسبات حصر وتجميع الأبعاد، كتابة وجداول الإحداثيات، المصفوفات، وتخفيف الملفات.</p>
+            <div class="card-actions">
+              <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOFKtiXiL1Jop490XebArSZs" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.openPlaylist">فتح القائمة في YouTube</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" id="PLmjZaEyfhfOFMdDVNUxOMMv_7H8n6Rd8k">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOFMdDVNUxOMMv_7H8n6Rd8k" target="_blank" rel="noopener noreferrer" class="card-media">
+            <img src="https://i.ytimg.com/vi/MT4M2ngFFw4/hqdefault.jpg" alt="دروس ونمذجة ثلاثية الأبعاد سكتش اب (SketchUp 3D)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">13 فيديو</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">نمذجة ورندر</span>
+              <span class="badge badge-neutral">13 فيديو</span>
+            </div>
+            <h3 class="card-title">دروس ونمذجة ثلاثية الأبعاد سكتش اب (SketchUp 3D)</h3>
+            <p class="card-desc">دروس ونماذج تطبيقية في برنامج SketchUp، رفع مشاريع وفلل وشاليهات، حل مشكلة تكسير الخطوط العربية، والتكامل مع محركات الرندر.</p>
+            <div class="card-actions">
+              <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOFMdDVNUxOMMv_7H8n6Rd8k" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.openPlaylist">فتح القائمة في YouTube</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" id="PLmjZaEyfhfOHPQ8-zP5Qmj_qcV5t8wfv4">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOHPQ8-zP5Qmj_qcV5t8wfv4" target="_blank" rel="noopener noreferrer" class="card-media">
+            <img src="https://i.ytimg.com/vi/vvTLXD4mDlw/hqdefault.jpg" alt="شروحات الكمبيوتر والتقنية والصيانة (Computer &amp; Tech)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">3 فيديوهات</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">صيانة وتقنية</span>
+              <span class="badge badge-neutral">3 فيديوهات</span>
+            </div>
+            <h3 class="card-title">شروحات الكمبيوتر والتقنية والصيانة (Computer &amp; Tech)</h3>
+            <p class="card-desc">تجارب وشروحات عتادية وتقنية لأنظمة الويندوز، مقارنات سرعة الفلاش ميموري USB 2 مقابل USB 3، ودعم اللغة العربية للأجهزة الذكية.</p>
+            <div class="card-actions">
+              <a href="https://www.youtube.com/playlist?list=PLmjZaEyfhfOHPQ8-zP5Qmj_qcV5t8wfv4" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.openPlaylist">فتح القائمة في YouTube</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+          </div>
+        </div>
+
+        <div class="stack-md">
+          <div class="section-head">
+            <div class="section-head-copy">
+              <h2 data-i18n="yt.vidHeading">مكتبة الفيديوهات الكاملة (30)</h2>
+              <p class="small muted" data-i18n="yt.vidSub">ابحث وفلتر الدروس حسب البرنامج أو الموضوع.</p>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <div class="search-field">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+              <input type="search" id="catalog-search" class="search-input" placeholder="ابحث في الفيديوهات (أوتوكاد، سكتش اب، لوميون، 1001bit، ترقيم)..." data-i18n-placeholder="yt.searchPh">
+            </div>
+            <div class="filter-bar" role="group" aria-label="تصفية الفيديوهات">
+              <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">كافة الفيديوهات (30)</button>
+              <button type="button" class="filter-pill" data-filter="أوتوكاد,كاد,autocad" aria-pressed="false">أوتوكاد</button>
+              <button type="button" class="filter-pill" data-filter="سكتش اب,sketchup,1001bit" aria-pressed="false">سكتش اب و1001bit</button>
+              <button type="button" class="filter-pill" data-filter="لوميون,lumion,رندر" aria-pressed="false">لوميون ورندر</button>
+              <button type="button" class="filter-pill" data-filter="كمبيوتر,تقنية,ويندوز,تعريب,band" aria-pressed="false">كمبيوتر وتعريب</button>
+              <button type="button" class="filter-pill" data-filter="هندسة,مشاريع,تصميم" aria-pressed="false">هندسة وتصميم</button>
+            </div>
+            <p id="catalog-count" class="results-count" aria-live="polite">عرض 30 من أصل 30</p>
+          </div>
+
+          <div class="catalog-grid" data-catalog="youtube-videos" data-json="data/youtube.json">
+            
+      <div class="card-slot" data-item data-tags="" data-search="تنزيل وتثبيت وتفـــعيل وتعريب لوميون 2025.2.2 شرح كامل وخطوة بخطوة لكيفية تحميل وتثبيت أحدث إصدار من برنامج الرندر المعماري العملاق lumion 2025 مع طريقة التفعيل الدائم وتطبيق حزمة التعريب الحصرية لم/عامر. لوميون ورندر" id="q7n5H21bgdQ">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=q7n5H21bgdQ" class="card-media" data-open-youtube="q7n5H21bgdQ" aria-label="تشغيل تنزيل وتثبيت وتفـــعيل وتعريب لوميون 2025.2.2">
+            <img src="https://i.ytimg.com/vi/q7n5H21bgdQ/hqdefault.jpg" alt="تنزيل وتثبيت وتفـــعيل وتعريب لوميون 2025.2.2" width="480" height="360" loading="lazy">
+            <span class="yt-duration">4:12</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">لوميون ورندر</span>
+              <span class="badge badge-neutral">7.5K • 7 أشهر</span>
+            </div>
+            <h3 class="card-title">تنزيل وتثبيت وتفـــعيل وتعريب لوميون 2025.2.2</h3>
+            <p class="card-desc">شرح كامل وخطوة بخطوة لكيفية تحميل وتثبيت أحدث إصدار من برنامج الرندر المعماري العملاق Lumion 2025 مع طريقة التفعيل الدائم وتطبيق حزمة التعريب الحصرية لم/عامر.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="q7n5H21bgdQ"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=q7n5H21bgdQ" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="lisp autocad asd رسم الأبعاد والزوايا | ترقيم النقاط | عمل جدول احداثيات استعراض ليسب asd الاحترافي للأوتوكاد لترقيم النقاط ورسم الأبعاد والزوايا على المخطط تلقائياً وتوليد جدول إحداثيات فوري ودقيق للمشاريع المساحية والهندسية. أوتوكاد" id="f5-W02VxRIQ">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=f5-W02VxRIQ" class="card-media" data-open-youtube="f5-W02VxRIQ" aria-label="تشغيل Lisp Autocad Asd رسم الأبعاد والزوايا | ترقيم النقاط | عمل جدول احداثيات">
+            <img src="https://i.ytimg.com/vi/f5-W02VxRIQ/hqdefault.jpg" alt="Lisp Autocad Asd رسم الأبعاد والزوايا | ترقيم النقاط | عمل جدول احداثيات" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:04</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">215 • سنة</span>
+            </div>
+            <h3 class="card-title">Lisp Autocad Asd رسم الأبعاد والزوايا | ترقيم النقاط | عمل جدول احداثيات</h3>
+            <p class="card-desc">استعراض ليسب ASD الاحترافي للأوتوكاد لترقيم النقاط ورسم الأبعاد والزوايا على المخطط تلقائياً وتوليد جدول إحداثيات فوري ودقيق للمشاريع المساحية والهندسية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="f5-W02VxRIQ"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=f5-W02VxRIQ" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="إضافات اسكتش اب وضع العناصر المستقيمة على شكل مائل شرح استخدام إضافات sketchup المتقدمة لتعديل وميلان العناصر الهندسية المستقيمة ومحاذاتها بدقة على الأسطح المائلة في التصميم المعماري والديكور. سكتش اب" id="Zd_Fn8y-OYY">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=Zd_Fn8y-OYY" class="card-media" data-open-youtube="Zd_Fn8y-OYY" aria-label="تشغيل إضافات اسكتش اب وضع العناصر المستقيمة على شكل مائل">
+            <img src="https://i.ytimg.com/vi/Zd_Fn8y-OYY/hqdefault.jpg" alt="إضافات اسكتش اب وضع العناصر المستقيمة على شكل مائل" width="480" height="360" loading="lazy">
+            <span class="yt-duration">3:41</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">2.6K • 5 سنوات</span>
+            </div>
+            <h3 class="card-title">إضافات اسكتش اب وضع العناصر المستقيمة على شكل مائل</h3>
+            <p class="card-desc">شرح استخدام إضافات SketchUp المتقدمة لتعديل وميلان العناصر الهندسية المستقيمة ومحاذاتها بدقة على الأسطح المائلة في التصميم المعماري والديكور.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="Zd_Fn8y-OYY"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=Zd_Fn8y-OYY" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="الكتابة بالعربي بسهولة في برنامج الاسكتش اب أو البرامج التي تكسر الكلمات العربية حل نهائي وسريع لمشكلة تكسير الحروف والخطوط العربية المعكوسة داخل برنامج sketchup وكافة برامج الثري دي بدون تعقيدات. سكتش اب" id="MT4M2ngFFw4">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=MT4M2ngFFw4" class="card-media" data-open-youtube="MT4M2ngFFw4" aria-label="تشغيل الكتابة بالعربي بسهولة في برنامج الاسكتش اب أو البرامج التي تكسر الكلمات العربية">
+            <img src="https://i.ytimg.com/vi/MT4M2ngFFw4/hqdefault.jpg" alt="الكتابة بالعربي بسهولة في برنامج الاسكتش اب أو البرامج التي تكسر الكلمات العربية" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:57</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">33K • 6 سنوات</span>
+            </div>
+            <h3 class="card-title">الكتابة بالعربي بسهولة في برنامج الاسكتش اب أو البرامج التي تكسر الكلمات العربية</h3>
+            <p class="card-desc">حل نهائي وسريع لمشكلة تكسير الحروف والخطوط العربية المعكوسة داخل برنامج SketchUp وكافة برامج الثري دي بدون تعقيدات.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="MT4M2ngFFw4"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=MT4M2ngFFw4" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="عمل السهم في الاوتوكاد بطريقة سريعه طريقة ذكية وفائقة السرعة لرسم أسهم الإشارة والاتجاهات والمناسيب داخل الأوتوكاد بأمر سريع وبدون الحاجة لإعدادات dimension المعقدة. أوتوكاد" id="b8DD_t3NoJY">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=b8DD_t3NoJY" class="card-media" data-open-youtube="b8DD_t3NoJY" aria-label="تشغيل عمل السهم في الاوتوكاد بطريقة سريعه">
+            <img src="https://i.ytimg.com/vi/b8DD_t3NoJY/hqdefault.jpg" alt="عمل السهم في الاوتوكاد بطريقة سريعه" width="480" height="360" loading="lazy">
+            <span class="yt-duration">0:41</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">40K • 6 سنوات</span>
+            </div>
+            <h3 class="card-title">عمل السهم في الاوتوكاد بطريقة سريعه</h3>
+            <p class="card-desc">طريقة ذكية وفائقة السرعة لرسم أسهم الإشارة والاتجاهات والمناسيب داخل الأوتوكاد بأمر سريع وبدون الحاجة لإعدادات Dimension المعقدة.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="b8DD_t3NoJY"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=b8DD_t3NoJY" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="تعريب ساعة شاومي الذكية mi band 4 بالكامل طريقة تفليش وتعريب واجهة ساعة xiaomi mi band 4 الذكية لدعم الإشعارات والقوائم باللغة العربية الصحيحة وبدون أخطاء. كمبيوتر وتقنية" id="90aOv3PHbeU">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=90aOv3PHbeU" class="card-media" data-open-youtube="90aOv3PHbeU" aria-label="تشغيل تعريب ساعة شاومي الذكية Mi Band 4 بالكامل">
+            <img src="https://i.ytimg.com/vi/90aOv3PHbeU/hqdefault.jpg" alt="تعريب ساعة شاومي الذكية Mi Band 4 بالكامل" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:45</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">كمبيوتر وتقنية</span>
+              <span class="badge badge-neutral">9.4K • 6 سنوات</span>
+            </div>
+            <h3 class="card-title">تعريب ساعة شاومي الذكية Mi Band 4 بالكامل</h3>
+            <p class="card-desc">طريقة تفليش وتعريب واجهة ساعة Xiaomi Mi Band 4 الذكية لدعم الإشعارات والقوائم باللغة العربية الصحيحة وبدون أخطاء.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="90aOv3PHbeU"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=90aOv3PHbeU" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="sum dimension طريقة سريعة لتجميع الأبعاد في الاوتوكاد شرح كيفية جمع وحساب مجموع أطوال وخطوط الأبعاد (dimensions) دفعة واحدة داخل الأوتوكاد لتسريع أعمال حصر الكميات والمقايسات. أوتوكاد" id="vvVQsKTGH6I">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=vvVQsKTGH6I" class="card-media" data-open-youtube="vvVQsKTGH6I" aria-label="تشغيل sum dimension طريقة سريعة لتجميع الأبعاد في الاوتوكاد">
+            <img src="https://i.ytimg.com/vi/vvVQsKTGH6I/hqdefault.jpg" alt="sum dimension طريقة سريعة لتجميع الأبعاد في الاوتوكاد" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:24</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">2.9K • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">sum dimension طريقة سريعة لتجميع الأبعاد في الاوتوكاد</h3>
+            <p class="card-desc">شرح كيفية جمع وحساب مجموع أطوال وخطوط الأبعاد (Dimensions) دفعة واحدة داخل الأوتوكاد لتسريع أعمال حصر الكميات والمقايسات.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="vvVQsKTGH6I"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=vvVQsKTGH6I" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="تخفيف ملف الاوتوكاد وازالة الخطوط المخفية والمهملة خطوات هندسية لتنظيف ملفات dwg الثقيلة، وحذف البلوكات والطبقات الفارغة والخطوط المتراكبة لتقليل حجم الملف ومنع تعليق البرنامج. أوتوكاد" id="cQjxYh3n3Lc">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=cQjxYh3n3Lc" class="card-media" data-open-youtube="cQjxYh3n3Lc" aria-label="تشغيل تخفيف ملف الاوتوكاد وازالة الخطوط المخفية والمهملة">
+            <img src="https://i.ytimg.com/vi/cQjxYh3n3Lc/hqdefault.jpg" alt="تخفيف ملف الاوتوكاد وازالة الخطوط المخفية والمهملة" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:50</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">7.2K • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">تخفيف ملف الاوتوكاد وازالة الخطوط المخفية والمهملة</h3>
+            <p class="card-desc">خطوات هندسية لتنظيف ملفات DWG الثقيلة، وحذف البلوكات والطبقات الفارغة والخطوط المتراكبة لتقليل حجم الملف ومنع تعليق البرنامج.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="cQjxYh3n3Lc"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=cQjxYh3n3Lc" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="جولة بانورامية تفاعلية معمارية 360 درجة استعراض لقطة بانورامية معمارية تفاعلية بزاوية 360 درجة تم إخراجها بالكامل للمشاريع السكنية لعرض الواقع الافتراضي للعميل. لوميون ورندر" id="9HYW7ysP270">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=9HYW7ysP270" class="card-media" data-open-youtube="9HYW7ysP270" aria-label="تشغيل جولة بانورامية تفاعلية معمارية 360 درجة">
+            <img src="https://i.ytimg.com/vi/9HYW7ysP270/hqdefault.jpg" alt="جولة بانورامية تفاعلية معمارية 360 درجة" width="480" height="360" loading="lazy">
+            <span class="yt-duration">0:31</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">لوميون ورندر</span>
+              <span class="badge badge-neutral">239 • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">جولة بانورامية تفاعلية معمارية 360 درجة</h3>
+            <p class="card-desc">استعراض لقطة بانورامية معمارية تفاعلية بزاوية 360 درجة تم إخراجها بالكامل للمشاريع السكنية لعرض الواقع الافتراضي للعميل.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="9HYW7ysP270"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=9HYW7ysP270" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="الفرق في سرعة النسخ بين فلاش نوع 2 وفلاش نوع 3 (usb 2.0 vs usb 3.0) مقارنة عملية لاختبار سرعة نقل ونسخ الملفات الضخمة ومخططات الكاد بين منافذ وفلاشات usb 2.0 و usb 3.0 وتوضيح الفروقات الحقيقية. كمبيوتر وتقنية" id="vvTLXD4mDlw">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=vvTLXD4mDlw" class="card-media" data-open-youtube="vvTLXD4mDlw" aria-label="تشغيل الفرق في سرعة النسخ بين فلاش نوع 2 وفلاش نوع 3 (USB 2.0 vs USB 3.0)">
+            <img src="https://i.ytimg.com/vi/vvTLXD4mDlw/hqdefault.jpg" alt="الفرق في سرعة النسخ بين فلاش نوع 2 وفلاش نوع 3 (USB 2.0 vs USB 3.0)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:21</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">كمبيوتر وتقنية</span>
+              <span class="badge badge-neutral">186 • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">الفرق في سرعة النسخ بين فلاش نوع 2 وفلاش نوع 3 (USB 2.0 vs USB 3.0)</h3>
+            <p class="card-desc">مقارنة عملية لاختبار سرعة نقل ونسخ الملفات الضخمة ومخططات الكاد بين منافذ وفلاشات USB 2.0 و USB 3.0 وتوضيح الفروقات الحقيقية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="vvTLXD4mDlw"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=vvTLXD4mDlw" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="الترقيم التلقائي المتسلسل في الاوتوكاد (auto-numbering) طريقة ترقيم المحاور والأعمدة والغرف والفتحات بأرقام متسلسلة أوتوماتيكياً في ثوانٍ بدلاً من التعديل اليدوي المرهق. أوتوكاد" id="eyzEo7zXehw">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=eyzEo7zXehw" class="card-media" data-open-youtube="eyzEo7zXehw" aria-label="تشغيل الترقيم التلقائي المتسلسل في الاوتوكاد (Auto-Numbering)">
+            <img src="https://i.ytimg.com/vi/eyzEo7zXehw/hqdefault.jpg" alt="الترقيم التلقائي المتسلسل في الاوتوكاد (Auto-Numbering)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:01</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">22K • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">الترقيم التلقائي المتسلسل في الاوتوكاد (Auto-Numbering)</h3>
+            <p class="card-desc">طريقة ترقيم المحاور والأعمدة والغرف والفتحات بأرقام متسلسلة أوتوماتيكياً في ثوانٍ بدلاً من التعديل اليدوي المرهق.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="eyzEo7zXehw"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=eyzEo7zXehw" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="كيفية حساب تقسيم الحديد القطعيات وتقليل الهالك منه إلى أقل مستوى شرح تطبيقي لمهندسي التنفيذ والمكتب الفني لتقسيم أطوال حديد التسليح وحساب تفريد وتوزيع القطعيات بطريقة اقتصادية تقلل الهالك إلى أدنى حد. هندسة ومشاريع" id="wz8nBHkGuZc">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=wz8nBHkGuZc" class="card-media" data-open-youtube="wz8nBHkGuZc" aria-label="تشغيل كيفية حساب تقسيم الحديد القطعيات وتقليل الهالك منه إلى أقل مستوى">
+            <img src="https://i.ytimg.com/vi/wz8nBHkGuZc/hqdefault.jpg" alt="كيفية حساب تقسيم الحديد القطعيات وتقليل الهالك منه إلى أقل مستوى" width="480" height="360" loading="lazy">
+            <span class="yt-duration">5:48</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">هندسة ومشاريع</span>
+              <span class="badge badge-neutral">538 • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">كيفية حساب تقسيم الحديد القطعيات وتقليل الهالك منه إلى أقل مستوى</h3>
+            <p class="card-desc">شرح تطبيقي لمهندسي التنفيذ والمكتب الفني لتقسيم أطوال حديد التسليح وحساب تفريد وتوزيع القطعيات بطريقة اقتصادية تقلل الهالك إلى أدنى حد.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="wz8nBHkGuZc"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=wz8nBHkGuZc" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="تصغير او تكبير الابعاد في الاوتوكاد وحل مشكلة مقياس الرسم الفيديو الأكثر مشاهدة بقناة اليوتيوب: شرح سريع ودقيق لضبط مقياس رسم الأبعاد والتكبير والتصغير وتوحيد الـ dim scale في اللوحات. أوتوكاد" id="Zf0pGCzSAcM">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=Zf0pGCzSAcM" class="card-media" data-open-youtube="Zf0pGCzSAcM" aria-label="تشغيل تصغير او تكبير الابعاد في الاوتوكاد وحل مشكلة مقياس الرسم">
+            <img src="https://i.ytimg.com/vi/Zf0pGCzSAcM/hqdefault.jpg" alt="تصغير او تكبير الابعاد في الاوتوكاد وحل مشكلة مقياس الرسم" width="480" height="360" loading="lazy">
+            <span class="yt-duration">0:45</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">146K • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">تصغير او تكبير الابعاد في الاوتوكاد وحل مشكلة مقياس الرسم</h3>
+            <p class="card-desc">الفيديو الأكثر مشاهدة بقناة اليوتيوب: شرح سريع ودقيق لضبط مقياس رسم الأبعاد والتكبير والتصغير وتوحيد الـ Dim Scale في اللوحات.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="Zf0pGCzSAcM"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=Zf0pGCzSAcM" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="استيراد ملفات الكاد للاسكتش واضافات غلق الأسطح make face طريقة تصدير مخططات 2d dwg من الأوتوكاد واستيرادها في sketchup مع استخدام إضافة make face لتوليد الأسطح المغلقة تمهيداً لرفعها 3d. سكتش اب" id="DxUcNT9S2Ys">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=DxUcNT9S2Ys" class="card-media" data-open-youtube="DxUcNT9S2Ys" aria-label="تشغيل استيراد ملفات الكاد للاسكتش واضافات غلق الأسطح Make Face">
+            <img src="https://i.ytimg.com/vi/DxUcNT9S2Ys/hqdefault.jpg" alt="استيراد ملفات الكاد للاسكتش واضافات غلق الأسطح Make Face" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:42</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">8.3K • 7 سنوات</span>
+            </div>
+            <h3 class="card-title">استيراد ملفات الكاد للاسكتش واضافات غلق الأسطح Make Face</h3>
+            <p class="card-desc">طريقة تصدير مخططات 2D DWG من الأوتوكاد واستيرادها في SketchUp مع استخدام إضافة Make Face لتوليد الأسطح المغلقة تمهيداً لرفعها 3D.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="DxUcNT9S2Ys"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=DxUcNT9S2Ys" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="رفع ونمذجة سريعة لشاليه معماري مودرن في سكتش اب تطبيق عملي لرفع كتلة شاليه ومنتجع استجمامي متكامل في سكتش اب وإضافة المسابح والفرش والواجهات الزجاجية الخارجية. سكتش اب" id="D86kluoqJpY">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=D86kluoqJpY" class="card-media" data-open-youtube="D86kluoqJpY" aria-label="تشغيل رفع ونمذجة سريعة لشاليه معماري مودرن في سكتش اب">
+            <img src="https://i.ytimg.com/vi/D86kluoqJpY/hqdefault.jpg" alt="رفع ونمذجة سريعة لشاليه معماري مودرن في سكتش اب" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:05</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">225 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">رفع ونمذجة سريعة لشاليه معماري مودرن في سكتش اب</h3>
+            <p class="card-desc">تطبيق عملي لرفع كتلة شاليه ومنتجع استجمامي متكامل في سكتش اب وإضافة المسابح والفرش والواجهات الزجاجية الخارجية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="D86kluoqJpY"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=D86kluoqJpY" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="محاكاة سريعة لتمثال الجندي المجهول - صنعاء - اسكتش اب ملخص سريع لخطوات نمذجة وبناء مجسم صرح الجندي المجهول التذكاري في العاصمة صنعاء باستخدام أدوات النمذجة ثلاثية الأبعاد. سكتش اب" id="h5avOyL9gB4">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=h5avOyL9gB4" class="card-media" data-open-youtube="h5avOyL9gB4" aria-label="تشغيل محاكاة سريعة لتمثال الجندي المجهول - صنعاء - اسكتش اب">
+            <img src="https://i.ytimg.com/vi/h5avOyL9gB4/hqdefault.jpg" alt="محاكاة سريعة لتمثال الجندي المجهول - صنعاء - اسكتش اب" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:05</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">274 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">محاكاة سريعة لتمثال الجندي المجهول - صنعاء - اسكتش اب</h3>
+            <p class="card-desc">ملخص سريع لخطوات نمذجة وبناء مجسم صرح الجندي المجهول التذكاري في العاصمة صنعاء باستخدام أدوات النمذجة ثلاثية الأبعاد.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="h5avOyL9gB4"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=h5avOyL9gB4" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="محاكاة تفصيلية كاملة لتمثال الجندي المجهول - صنعاء - اسكتش اب ورشة عمل متكاملة مدتها 20 دقيقة تشرح النمذجة المتقدمة للمعالم والصروح المعمارية المعقدة والمنحنيات والنسب الدقيقة في سكتش اب. سكتش اب" id="Rcx5sGK_8zs">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=Rcx5sGK_8zs" class="card-media" data-open-youtube="Rcx5sGK_8zs" aria-label="تشغيل محاكاة تفصيلية كاملة لتمثال الجندي المجهول - صنعاء - اسكتش اب">
+            <img src="https://i.ytimg.com/vi/Rcx5sGK_8zs/hqdefault.jpg" alt="محاكاة تفصيلية كاملة لتمثال الجندي المجهول - صنعاء - اسكتش اب" width="480" height="360" loading="lazy">
+            <span class="yt-duration">20:31</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">534 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">محاكاة تفصيلية كاملة لتمثال الجندي المجهول - صنعاء - اسكتش اب</h3>
+            <p class="card-desc">ورشة عمل متكاملة مدتها 20 دقيقة تشرح النمذجة المتقدمة للمعالم والصروح المعمارية المعقدة والمنحنيات والنسب الدقيقة في سكتش اب.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="Rcx5sGK_8zs"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=Rcx5sGK_8zs" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="دروس مبسطة في الاوتوكاد: رسم الأبواب، أوامر التقسيم، الهاتش والانعكاس درس تعليمي يوضح رسم الأبواب المعمارية ورموز الفتحات وتطبيق أوامر divide و hatch و mirror بكفاءة عالية واحترافية. أوتوكاد" id="JWCfMzCwfcE">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=JWCfMzCwfcE" class="card-media" data-open-youtube="JWCfMzCwfcE" aria-label="تشغيل دروس مبسطة في الاوتوكاد: رسم الأبواب، أوامر التقسيم، الهاتش والانعكاس">
+            <img src="https://i.ytimg.com/vi/JWCfMzCwfcE/hqdefault.jpg" alt="دروس مبسطة في الاوتوكاد: رسم الأبواب، أوامر التقسيم، الهاتش والانعكاس" width="480" height="360" loading="lazy">
+            <span class="yt-duration">4:51</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">247 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">دروس مبسطة في الاوتوكاد: رسم الأبواب، أوامر التقسيم، الهاتش والانعكاس</h3>
+            <p class="card-desc">درس تعليمي يوضح رسم الأبواب المعمارية ورموز الفتحات وتطبيق أوامر Divide و Hatch و Mirror بكفاءة عالية واحترافية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="JWCfMzCwfcE"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=JWCfMzCwfcE" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="تحويل ورفع المشروع 3d to 2d واستخراج المساقط من المجسم كيفية أخذ قطاعات أفقية ورأسية من المجسم ثلاثي الأبعاد وتحويلها إلى لوحات ومساقط كاد ثنائية الأبعاد بدقة هندسية. سكتش اب" id="HU9i_A79VS0">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=HU9i_A79VS0" class="card-media" data-open-youtube="HU9i_A79VS0" aria-label="تشغيل تحويل ورفع المشروع 3D to 2D واستخراج المساقط من المجسم">
+            <img src="https://i.ytimg.com/vi/HU9i_A79VS0/hqdefault.jpg" alt="تحويل ورفع المشروع 3D to 2D واستخراج المساقط من المجسم" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:44</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">838 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">تحويل ورفع المشروع 3D to 2D واستخراج المساقط من المجسم</h3>
+            <p class="card-desc">كيفية أخذ قطاعات أفقية ورأسية من المجسم ثلاثي الأبعاد وتحويلها إلى لوحات ومساقط كاد ثنائية الأبعاد بدقة هندسية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="HU9i_A79VS0"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=HU9i_A79VS0" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="النقشات والزخارف في الاسكتش اب والاستفادة منها في الديكور الداخلي شرح تطبيق الزخارف الإسلامية والنقشات التراثية على القواطع الجدارية والأسقف المستعارة والمشربيات في التصميم الداخلي. سكتش اب" id="zMA-FHQoPsw">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=zMA-FHQoPsw" class="card-media" data-open-youtube="zMA-FHQoPsw" aria-label="تشغيل النقشات والزخارف في الاسكتش اب والاستفادة منها في الديكور الداخلي">
+            <img src="https://i.ytimg.com/vi/zMA-FHQoPsw/hqdefault.jpg" alt="النقشات والزخارف في الاسكتش اب والاستفادة منها في الديكور الداخلي" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:21</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">1.1K • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">النقشات والزخارف في الاسكتش اب والاستفادة منها في الديكور الداخلي</h3>
+            <p class="card-desc">شرح تطبيق الزخارف الإسلامية والنقشات التراثية على القواطع الجدارية والأسقف المستعارة والمشربيات في التصميم الداخلي.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="zMA-FHQoPsw"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=zMA-FHQoPsw" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="البلوك في الاوتوكاد وتطبيقاته العملية للمهندسين شرح إنشاء البلوكات المعمارية وإعادة تعريفها واستخدام نقاط الارتكاز لحفظ الوقت وسهولة تعديل عشرات النسخ المتطابقة بضغطة زر. أوتوكاد" id="craNfqYWG_I">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=craNfqYWG_I" class="card-media" data-open-youtube="craNfqYWG_I" aria-label="تشغيل البلوك في الاوتوكاد وتطبيقاته العملية للمهندسين">
+            <img src="https://i.ytimg.com/vi/craNfqYWG_I/hqdefault.jpg" alt="البلوك في الاوتوكاد وتطبيقاته العملية للمهندسين" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:51</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">516 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">البلوك في الاوتوكاد وتطبيقاته العملية للمهندسين</h3>
+            <p class="card-desc">شرح إنشاء البلوكات المعمارية وإعادة تعريفها واستخدام نقاط الارتكاز لحفظ الوقت وسهولة تعديل عشرات النسخ المتطابقة بضغطة زر.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="craNfqYWG_I"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=craNfqYWG_I" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="الاوتوكاد - المصفوفات وتطبيقات رائعة (array command) شرح مفصل وموسع لأمر المصفوفات المستطيلة والدائرية والمسارية (array) في توزيع الأعمدة، الكراسي، والإضاءات الدائرية بدقة. أوتوكاد" id="YuejHbJJsHw">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=YuejHbJJsHw" class="card-media" data-open-youtube="YuejHbJJsHw" aria-label="تشغيل الاوتوكاد - المصفوفات وتطبيقات رائعة (Array Command)">
+            <img src="https://i.ytimg.com/vi/YuejHbJJsHw/hqdefault.jpg" alt="الاوتوكاد - المصفوفات وتطبيقات رائعة (Array Command)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">10:39</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">أوتوكاد</span>
+              <span class="badge badge-neutral">2.1K • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">الاوتوكاد - المصفوفات وتطبيقات رائعة (Array Command)</h3>
+            <p class="card-desc">شرح مفصل وموسع لأمر المصفوفات المستطيلة والدائرية والمسارية (Array) في توزيع الأعمدة، الكراسي، والإضاءات الدائرية بدقة.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="YuejHbJJsHw"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=YuejHbJJsHw" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="رفع سريع لنموذج فيلا سكنية 12م × 15م في سكتش اب نمذجة سريعة لفيلا سكنية دورين بأبعاد 12×15 متر، رفع الجدران، فتح النوافذ والأبواب، وتكوين الكتل والبروزات المعمارية الحديثة. سكتش اب" id="gvrcVPpg9WU">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=gvrcVPpg9WU" class="card-media" data-open-youtube="gvrcVPpg9WU" aria-label="تشغيل رفع سريع لنموذج فيلا سكنية 12م × 15م في سكتش اب">
+            <img src="https://i.ytimg.com/vi/gvrcVPpg9WU/hqdefault.jpg" alt="رفع سريع لنموذج فيلا سكنية 12م × 15م في سكتش اب" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:51</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">293 • 8 سنوات</span>
+            </div>
+            <h3 class="card-title">رفع سريع لنموذج فيلا سكنية 12م × 15م في سكتش اب</h3>
+            <p class="card-desc">نمذجة سريعة لفيلا سكنية دورين بأبعاد 12×15 متر، رفع الجدران، فتح النوافذ والأبواب، وتكوين الكتل والبروزات المعمارية الحديثة.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="gvrcVPpg9WU"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=gvrcVPpg9WU" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="تصميم وتخطيط القرى السياحية والمنتجعات استعراض مشروع تخرج وتصميم قرية سياحية متكاملة، توزيع الشاليهات، المبنى الرئيسي، الخدمات، والمساحات الخضراء والمسطحات المائية. هندسة ومشاريع" id="RWwKFSLtKBU">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=RWwKFSLtKBU" class="card-media" data-open-youtube="RWwKFSLtKBU" aria-label="تشغيل تصميم وتخطيط القرى السياحية والمنتجعات">
+            <img src="https://i.ytimg.com/vi/RWwKFSLtKBU/hqdefault.jpg" alt="تصميم وتخطيط القرى السياحية والمنتجعات" width="480" height="360" loading="lazy">
+            <span class="yt-duration">7:52</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">هندسة ومشاريع</span>
+              <span class="badge badge-neutral">16 • 10 سنوات</span>
+            </div>
+            <h3 class="card-title">تصميم وتخطيط القرى السياحية والمنتجعات</h3>
+            <p class="card-desc">استعراض مشروع تخرج وتصميم قرية سياحية متكاملة، توزيع الشاليهات، المبنى الرئيسي، الخدمات، والمساحات الخضراء والمسطحات المائية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="RWwKFSLtKBU"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=RWwKFSLtKBU" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="م. عامر الحلحلي - نبذة تعريفية ونماذج أعمال هندسية فيديو تعريفي يستعرض لمحات من الأعمال المعمارية والمشاريع المنفذة للمهندس عامر الحلحلي وتطور مسيرته المهنية. هندسة ومشاريع" id="x7xZmjn3ePM">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=x7xZmjn3ePM" class="card-media" data-open-youtube="x7xZmjn3ePM" aria-label="تشغيل م. عامر الحلحلي - نبذة تعريفية ونماذج أعمال هندسية">
+            <img src="https://i.ytimg.com/vi/x7xZmjn3ePM/hqdefault.jpg" alt="م. عامر الحلحلي - نبذة تعريفية ونماذج أعمال هندسية" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:14</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">هندسة ومشاريع</span>
+              <span class="badge badge-neutral">525 • 10 سنوات</span>
+            </div>
+            <h3 class="card-title">م. عامر الحلحلي - نبذة تعريفية ونماذج أعمال هندسية</h3>
+            <p class="card-desc">فيديو تعريفي يستعرض لمحات من الأعمال المعمارية والمشاريع المنفذة للمهندس عامر الحلحلي وتطور مسيرته المهنية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="x7xZmjn3ePM"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=x7xZmjn3ePM" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="اضافات السكتش آب 1001bit tools - القسم التاسع (سلالم حلزونية ودائرية) شرح أدوات توليد السلالم الدائرية والحلزونية التلقائية داخل سكتش اب بضغطة زر وتحديد القائم والنائم وارتفاع الدرجات. سكتش اب" id="pvspMl_owb0">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=pvspMl_owb0" class="card-media" data-open-youtube="pvspMl_owb0" aria-label="تشغيل اضافات السكتش آب 1001bit Tools - القسم التاسع (سلالم حلزونية ودائرية)">
+            <img src="https://i.ytimg.com/vi/pvspMl_owb0/hqdefault.jpg" alt="اضافات السكتش آب 1001bit Tools - القسم التاسع (سلالم حلزونية ودائرية)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">2:42</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">2.3K • 11 سنة</span>
+            </div>
+            <h3 class="card-title">اضافات السكتش آب 1001bit Tools - القسم التاسع (سلالم حلزونية ودائرية)</h3>
+            <p class="card-desc">شرح أدوات توليد السلالم الدائرية والحلزونية التلقائية داخل سكتش اب بضغطة زر وتحديد القائم والنائم وارتفاع الدرجات.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="pvspMl_owb0"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=pvspMl_owb0" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="اضافات السكتش آب 1001bit tools - القسم الأخير (الكورنيشات والإطارات) القسم الأخير من السلسلة لشرح توليد الكورنيشات الجبسية، حليات الواجهات، والسكك والبانوهات على المسارات المعمارية. سكتش اب" id="gWy7BKXWQf8">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=gWy7BKXWQf8" class="card-media" data-open-youtube="gWy7BKXWQf8" aria-label="تشغيل اضافات السكتش آب 1001bit Tools - القسم الأخير (الكورنيشات والإطارات)">
+            <img src="https://i.ytimg.com/vi/gWy7BKXWQf8/hqdefault.jpg" alt="اضافات السكتش آب 1001bit Tools - القسم الأخير (الكورنيشات والإطارات)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">6:30</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">2.3K • 11 سنة</span>
+            </div>
+            <h3 class="card-title">اضافات السكتش آب 1001bit Tools - القسم الأخير (الكورنيشات والإطارات)</h3>
+            <p class="card-desc">القسم الأخير من السلسلة لشرح توليد الكورنيشات الجبسية، حليات الواجهات، والسكك والبانوهات على المسارات المعمارية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="gWy7BKXWQf8"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=gWy7BKXWQf8" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="اضافات السكتش اب 1001bit tools - القسم الثامن (السلالم المستقيمة) شرح بناء السلالم الخرسانية والمعدنية المستقيمة والسلالم ذات القلبتين مع الهاندريل والدرابزين التلقائي. سكتش اب" id="8wJezKrUyIs">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=8wJezKrUyIs" class="card-media" data-open-youtube="8wJezKrUyIs" aria-label="تشغيل اضافات السكتش اب 1001bit Tools - القسم الثامن (السلالم المستقيمة)">
+            <img src="https://i.ytimg.com/vi/8wJezKrUyIs/hqdefault.jpg" alt="اضافات السكتش اب 1001bit Tools - القسم الثامن (السلالم المستقيمة)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">5:25</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">3.5K • 11 سنة</span>
+            </div>
+            <h3 class="card-title">اضافات السكتش اب 1001bit Tools - القسم الثامن (السلالم المستقيمة)</h3>
+            <p class="card-desc">شرح بناء السلالم الخرسانية والمعدنية المستقيمة والسلالم ذات القلبتين مع الهاندريل والدرابزين التلقائي.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="8wJezKrUyIs"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=8wJezKrUyIs" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="اضافات السكتش اب 1001bit tools - القسم السابع (الفتحات والأبواب) طريقة تفريغ الجدران وعمل فتحات الأبواب والنوافذ آلياً وتركيب الحلق والإطارات بدون عمليات الطرح اليدوية. سكتش اب" id="IdUbaPYCiIM">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=IdUbaPYCiIM" class="card-media" data-open-youtube="IdUbaPYCiIM" aria-label="تشغيل اضافات السكتش اب 1001bit Tools - القسم السابع (الفتحات والأبواب)">
+            <img src="https://i.ytimg.com/vi/IdUbaPYCiIM/hqdefault.jpg" alt="اضافات السكتش اب 1001bit Tools - القسم السابع (الفتحات والأبواب)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">1:50</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">2.3K • 11 سنة</span>
+            </div>
+            <h3 class="card-title">اضافات السكتش اب 1001bit Tools - القسم السابع (الفتحات والأبواب)</h3>
+            <p class="card-desc">طريقة تفريغ الجدران وعمل فتحات الأبواب والنوافذ آلياً وتركيب الحلق والإطارات بدون عمليات الطرح اليدوية.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="IdUbaPYCiIM"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=IdUbaPYCiIM" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="" data-search="اضافات اسكتش اب 1001bit tools - القسم الثالث (الجدران والقواطع) شرح رسم الجدران المعمارية المفردة والمزدوجة وتحديد السماكات والارتفاعات مباشرة على خطوط المسقط الأفقي. سكتش اب" id="up4q7tD7Hqw">
+        <article class="card interactive-card">
+          <a href="https://www.youtube.com/watch?v=up4q7tD7Hqw" class="card-media" data-open-youtube="up4q7tD7Hqw" aria-label="تشغيل اضافات اسكتش اب 1001bit Tools - القسم الثالث (الجدران والقواطع)">
+            <img src="https://i.ytimg.com/vi/up4q7tD7Hqw/hqdefault.jpg" alt="اضافات اسكتش اب 1001bit Tools - القسم الثالث (الجدران والقواطع)" width="480" height="360" loading="lazy">
+            <span class="yt-duration">5:15</span>
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-youtube">سكتش اب</span>
+              <span class="badge badge-neutral">5.3K • 11 سنة</span>
+            </div>
+            <h3 class="card-title">اضافات اسكتش اب 1001bit Tools - القسم الثالث (الجدران والقواطع)</h3>
+            <p class="card-desc">شرح رسم الجدران المعمارية المفردة والمزدوجة وتحديد السماكات والارتفاعات مباشرة على خطوط المسقط الأفقي.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-youtube="up4q7tD7Hqw"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="card.watchHere">مشاهدة هنا</span></button>
+              <a href="https://www.youtube.com/watch?v=up4q7tD7Hqw" target="_blank" rel="noopener noreferrer" class="btn btn-youtube btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="card.onYt">على يوتيوب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+          </div>
+          <div id="catalog-empty" class="empty-state" hidden><p data-i18n="yt.empty">لم يتم العثور على فيديوهات تطابق البحث الحالي.</p></div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="section" data-reveal aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 id="faq-heading" data-i18n="faq.heading">أسئلة شائعة</h2>
+            <p class="small muted" data-i18n="faq.sub">إجابات مباشرة وواضحة عن أكثر الأسئلة تداولًا حول هذا القسم.</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary><span>ما أبرز المواضيع في قناة اليوتيوب @hlhli؟</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg></summary>
+              <div class="faq-body"><p>تركز القناة على أسرار تسريع العمل في الأوتوكاد، سلسلة إضافات 1001bit pro لبرنامج SketchUp، تثبيت وتعريب لوميون، وحلول تقنية وصيانة الحاسوب.</p></div>
+            </details>
+          
+            <details class="faq-item">
+              <summary><span>هل يمكن مشاهدة الفيديوهات دون مغادرة الموقع؟</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg></summary>
+              <div class="faq-body"><p>نعم، اضغط زر «مشاهدة هنا» ليُفتح المشغل المدمج الصديق للخصوصية (youtube-nocookie.com) أو انتقل مباشرة إلى يوتيوب.</p></div>
+            </details>
+          
+        </div>
+      </div>
+    </section>
+    
+    <section id="contact" class="section" data-reveal aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-band interactive-card">
+          <div class="stack-sm">
+            <span class="badge badge-brass" data-i18n="contact.badge">تواصل مباشر</span>
+            <h2 id="contact-heading" data-i18n="contact.heading">كيف تتواصل مع م. عامر الحلحلي؟</h2>
+            <p data-i18n="contact.desc">يمكنك التواصل مباشرة للاستفسارات الهندسية، إدارة المشاريع والمناقصات، طلبات أنظمة الويندوز، أو تطوير ليسبات الأوتوكاد المخصصة عبر واتساب أو تليجرام أو البريد الإلكتروني.</p>
+          </div>
+          <div class="cluster">
+            <a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="contact.wa">واتساب: @alhlhli (+966 504667646)</span></a>
+            <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.tgPro">قناة البرامج: @pro3mer</span></a>
+            <a href="https://t.me/alhlhli" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.tgMain">حساب تليجرام: @alhlhli</span></a>
+            <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-youtube"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="contact.yt">قناة اليوتيوب: @hlhli</span></a>
+            <a href="mailto:alhlhli@gmail.com" class="btn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-mail"></use></svg><span>alhlhli@gmail.com</span></a>
+            <a href="https://github.com/alhlhli" target="_blank" rel="noopener noreferrer" class="btn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-github"></use></svg><span data-i18n="contact.gh">GitHub: alhlhli</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-copy">
-          جميع الحقوق محفوظة &copy; 2026 للمهندس <strong>عامر الحلحلي (Amer Al-Hlhli)</strong>
+      <div class="footer-grid">
+        <div class="stack-sm">
+          <strong style="font-family: var(--font-display); font-size: var(--text-lg);" data-i18n="brand.footerTitle">م. عامر الحلحلي (AL3MER)</strong>
+          <p class="small" data-i18n="brand.footerDesc">مهندس معماري أول ومدير مشاريع ومدير المكتب الفني • عضو الهيئة السعودية للمهندسين (422384) ونقابة المهندسين اليمنيين.</p>
+          <p class="small muted"><a href="tel:+966504667646" class="mono" style="direction:ltr;unicode-bidi:isolate;">+966 504667646</a> • <a href="mailto:alhlhli@gmail.com">alhlhli@gmail.com</a></p>
         </div>
-        <div class="footer-links">
-          <a href="index.html">الرئيسية</a>
-          <a href="engineering.html">المشاريع الهندسية</a>
-          <a href="islamic.html">صفحات إسلامية</a>
-          <a href="lisps.html">ليسبات كاد</a>
-          <a href="windows.html">نسخ الويندوز</a>
-          <a href="programs.html">البرامج والمشاريع</a>
-          <a href="localization.html">تعريب البرامج</a>
-          <a href="telegram.html">قنوات التليجرام</a>
-          <a href="articles.html">المقالات</a>
-          <a href="youtube.html">شروحات اليوتيوب</a>
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.quickLinks">روابط سريعة</h3>
+          <ul class="footer-list">
+            <li><a href="engineering.html" data-i18n="nav.engineering">المشاريع الهندسية</a></li>
+            <li><a href="lisps.html" data-i18n="nav.lisps">مكتبة ليسبات الأوتوكاد</a></li>
+            <li><a href="windows.html" data-i18n="nav.windows">نسخ الويندوز</a></li>
+            <li><a href="programs.html" data-i18n="nav.programs">البرامج ومشاريع GitHub</a></li>
+            <li><a href="islamic.html" data-i18n="nav.islamic">الصفحات والمنصات الإسلامية</a></li>
+          </ul>
         </div>
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.channels">القنوات والموارد</h3>
+          <ul class="footer-list">
+            <li><a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer">WhatsApp: @alhlhli</a></li>
+            <li><a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer">Telegram: @pro3mer</a></li>
+            <li><a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer">YouTube: @hlhli</a></li>
+            <li><a href="https://github.com/alhlhli" target="_blank" rel="noopener noreferrer">GitHub: alhlhli</a></li>
+            <li><a href="telegram.html" data-i18n="nav.telegram">جميع قنوات التليجرام</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">جميع الحقوق محفوظة &copy; 2026 — م. عامر عبده محمد عامر الحلحلي</span>
+        <span><span data-i18n="footer.hosted">مستضاف عبر GitHub Pages —</span> <a href="https://alhlhli.github.io/">alhlhli.github.io</a></span>
       </div>
     </div>
   </footer>
 
-  <button id="backToTopBtn" class="back-to-top" title="العودة لأعلى" aria-label="أعلى"><i class="fas fa-arrow-up"></i></button>
+  <nav class="mobile-bottom-nav" aria-label="تنقل الجوال السريع">
+    <a href="index.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="bnav.index">الرئيسية</span></a>
+    <a href="engineering.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="bnav.engineering">المشاريع</span></a>
+    <a href="lisps.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="bnav.lisps">الليسبات</span></a>
+    <a href="programs.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="bnav.programs">البرامج</span></a>
+    <button type="button" class="bottom-nav-item" popovertarget="mobile-nav-popover" aria-label="المزيد من الأقسام"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg><span data-i18n="bnav.more">المزيد</span></button>
+  </nav>
 
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <div class="floating-contact">
+    <button type="button" id="back-to-top" class="fab-top" aria-label="العودة لأعلى الصفحة" title="العودة لأعلى"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-arrow-up"></use></svg></button>
+    <button type="button" class="fab-contact" popovertarget="quick-contact-popover" aria-label="تواصل سريع عبر واتساب أو تليجرام" title="تواصل سريع"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg></button>
+  </div>
+  <div id="quick-contact-popover" class="popover-panel popover-sheet" popover>
+    <div class="popover-title" data-i18n="contact.quickTitle">تواصل سريع مع م. عامر</div>
+    <div class="popover-list">
+      <a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="contact.quickWa">واتساب مباشر (+966 504667646)</span></span></a>
+      <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.quickTg">قناة البرامج (@pro3mer)</span></span></a>
+      <a href="https://t.me/+966504667646?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85.%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%84%D9%81%20%D8%A3%D9%88%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%3A%20" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-download"></use></svg><span data-i18n="contact.quickReq">طلب ملف أو برنامج</span></span></a>
+      <button type="button" class="popover-item" data-copy-page-url><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-copy"></use></svg><span data-i18n="contact.copyPage">نسخ رابط الصفحة الحالية</span></span></button>
+    </div>
+  </div>
+
+  <dialog id="site-search-dialog" class="site-dialog" aria-labelledby="global-search-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="global-search-title" class="dialog-title" data-i18n="search.dialogTitle">بحث شامل في الموقع</h2>
+        <button type="button" class="btn btn-ghost btn-icon" data-close-dialog aria-label="إغلاق البحث"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      </div>
+      <div class="dialog-body">
+        <div class="search-field">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+          <input type="search" id="global-search-input" class="search-input" placeholder="ابحث عن ليسب، مشروع، برنامج، نسخة ويندوز، مقال، أو فيديو..." data-i18n-placeholder="search.placeholder" autocomplete="off">
+        </div>
+        <p id="global-search-count" class="results-count" aria-live="polite" data-i18n="search.prompt">اكتب للبحث في جميع أقسام الموقع</p>
+        <div id="global-search-results" class="search-results-list"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="details-dialog" class="site-dialog" aria-labelledby="details-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="details-dialog-title" class="dialog-title" data-i18n="details.title">تفاصيل</h2>
+        <button type="button" class="btn btn-ghost btn-icon" data-close-dialog aria-label="إغلاق النافذة"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      </div>
+      <div id="details-dialog-body" class="dialog-body"></div>
+      <div id="details-dialog-footer" class="dialog-footer"></div>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

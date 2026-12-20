@@ -1,0 +1,1283 @@
+[
+  {
+    "id": "advanced-office-manager",
+    "name": "العملاق Advanced Office Manager v1.4 | الأداة الشاملة لتخصيص وتحميل وتثبيت وتفعيل Office و Windows",
+    "title": "العملاق Advanced Office Manager v1.4 | الأداة الشاملة لتخصيص وتحميل وتثبيت وتفعيل Office و Windows",
+    "summary": "أداة متطورة وحصرية بنقرة واحدة تتيح تحميل وتخصيص وتثبيت حزم مايكروسوفت أوفيس وويندوز وتفعيلها تلقائياً بدون تعقيد.",
+    "description": "أداة متطورة وحصرية بنقرة واحدة تتيح تحميل وتخصيص وتثبيت حزم مايكروسوفت أوفيس وويندوز وتفعيلها تلقائياً بدون تعقيد.",
+    "category": "أدوات الأنظمة والأوفيس",
+    "programType": "created",
+    "typeLabel": "إنشاء وتطوير م/عامر",
+    "tech": "PowerShell & Windows Batch Scripting",
+    "badge": "أداة حصرية جديدة",
+    "version": "v1.4",
+    "tags": [
+      "أدوات الأنظمة والأوفيس",
+      "مطور",
+      "أداة حصرية جديدة"
+    ],
+    "image": "image/webp/advanced-office-manager.webp",
+    "imageFallback": "image/advanced-office-manager.png",
+    "features": [
+      "اختيار وتخصيص تطبيقات Office المطلوبة وتنزيلها صامتاً",
+      "تفعيل رقمي مدمج لويندوز وأوفيس بنقرة واحدة",
+      "واجهة سريعة وخفيفة وتحديثات مباشرة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/252852/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/252852/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/252852/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "mas-cmd-activator",
+    "name": "أداة تفعيل ويندوز وأوفيس 2026 | MAS v3.11 + كود CMD بضغطة واحدة",
+    "title": "أداة تفعيل ويندوز وأوفيس 2026 | MAS v3.11 + كود CMD بضغطة واحدة",
+    "summary": "أفضل وأأمن طريقة لتفعيل كافة إصدارات الويندوز والأوفيس برخص رقمية رسمية دائمة HWID بدون تحميل كراكات أو إيقاف برنامج الحماية.",
+    "description": "أفضل وأأمن طريقة لتفعيل كافة إصدارات الويندوز والأوفيس برخص رقمية رسمية دائمة HWID بدون تحميل كراكات أو إيقاف برنامج الحماية.",
+    "category": "أدوات التفعيل والصيانة",
+    "programType": "created",
+    "typeLabel": "تطوير وبرمجة م/عامر",
+    "tech": "CMD / Batch Scripts (HWID)",
+    "badge": "بدون إيقاف المكافح",
+    "version": "2026",
+    "tags": [
+      "أدوات التفعيل والصيانة",
+      "مطور",
+      "بدون إيقاف المكافح"
+    ],
+    "image": "image/webp/mas-activator.webp",
+    "imageFallback": "image/mas-activator.png",
+    "features": [
+      "تفعيل رقمي دائم مدى الحياة (Digital HWID License)",
+      "بدون الحاجة لتعطيل Windows Defender أو أي مكافح فيروسات",
+      "كود CMD مباشر وسريع وموثوق بنسبة 100%"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/225679/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/225679/",
+      "zyzoom": "https://zyzoom.net/threads/429605/",
+      "absba": "https://forum.absba.cc/threads/32808/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/225679/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "al3mer-post-format-suite",
+    "name": "أداة تثبيت أهم البرامج بعد الفورمات Al3mer Auto Installer Suite",
+    "title": "أداة تثبيت أهم البرامج بعد الفورمات Al3mer Auto Installer Suite",
+    "summary": "حزمة صامتة ذكية طوّرها م/عامر لتثبيت وتجهيز كافة البرامج الأساسية التي يحتاجها أي جهاز بعد الفورمات دفعة واحدة وبدون أي تدخل بشري.",
+    "description": "حزمة صامتة ذكية طوّرها م/عامر لتثبيت وتجهيز كافة البرامج الأساسية التي يحتاجها أي جهاز بعد الفورمات دفعة واحدة وبدون أي تدخل بشري.",
+    "category": "برامج التثبيت الصامت",
+    "programType": "created",
+    "typeLabel": "حزمة منشأة ومطورة",
+    "tech": "Auto Installer & Silent Suite",
+    "badge": "تثبيت تلقائي بنقرة واحدة",
+    "version": "مستقر",
+    "tags": [
+      "برامج التثبيت الصامت",
+      "مطور",
+      "تثبيت تلقائي بنقرة واحدة"
+    ],
+    "image": "image/webp/al3mer-suite.webp",
+    "imageFallback": "image/al3mer-suite.png",
+    "features": [
+      "تثبيت المتصفحات ومشغلات الميديا وحزم الخطوط والأدوات الأساسية",
+      "توفير ساعات من التحميل والتثبيت اليدوي بعد الفورمات",
+      "متوافقة مع ويندوز 10 و 11 بالنواتين 32 و 64 بت"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/217920/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/217920/",
+      "zyzoom": "https://zyzoom.net/threads/432379/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/217920/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "addon-autocad-full",
+    "name": "حزمة إضافات الأوتوكاد الشاملة ADDON-AUTOCAD (230 خط و31 ليسب)",
+    "title": "حزمة إضافات الأوتوكاد الشاملة ADDON-AUTOCAD (230 خط و31 ليسب)",
+    "summary": "مشروع GitHub الرائد: كشف تلقائي لإصدار الأوتوكاد، نسخ 230 خط عربي وزخرفي، 31 ليسب حصر كميات وأبعاد، و20 اختصار PGP لرفع الإنتاجية.",
+    "description": "مشروع GitHub الرائد: كشف تلقائي لإصدار الأوتوكاد، نسخ 230 خط عربي وزخرفي، 31 ليسب حصر كميات وأبعاد، و20 اختصار PGP لرفع الإنتاجية.",
+    "category": "إضافات وأدوات كاد",
+    "programType": "created",
+    "typeLabel": "مشروع منشأ ومطور",
+    "tech": "AutoLISP, PGP & Batch Engine",
+    "badge": "مشروع GitHub معتمد",
+    "version": "مستقر",
+    "tags": [
+      "إضافات وأدوات كاد",
+      "مطور",
+      "مشروع GitHub معتمد"
+    ],
+    "image": "image/webp/addon-autocad.webp",
+    "imageFallback": "image/addon-autocad.png",
+    "features": [
+      "كشف ذكي لكافة إصدارات AutoCAD المثبتة وتثبيت المسارات تلقائياً",
+      "تضمين 230 خط عربي وزخرفي يمنع تكسر النصوص بالطباعة",
+      "إضافة 31 ليسب لحساب المساحات والأطوال وتصدير الجداول"
+    ],
+    "source": "github",
+    "githubUrl": "https://github.com/Alhlhli/ADDON-AUTOCAD",
+    "forumUrl": "https://sharjahsoft.com/threads/130499/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/130499/",
+      "zyzoom": "https://zyzoom.net/threads/421499/"
+    },
+    "downloadUrl": "https://github.com/Alhlhli/ADDON-AUTOCAD",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "autocad-2026-bundle",
+    "name": "AutoCAD 2026 مع حزمة الخطوط والليسبات هدية",
+    "title": "AutoCAD 2026 مع حزمة الخطوط والليسبات هدية",
+    "summary": "نسخة أوتوكاد 2026 مجهزة للمهندسين مع حزمة الهدايا الحصرية من الخطوط العربية النادرة والليسبات المساعدة لتسريع العمل المكتبي.",
+    "description": "نسخة أوتوكاد 2026 مجهزة للمهندسين مع حزمة الهدايا الحصرية من الخطوط العربية النادرة والليسبات المساعدة لتسريع العمل المكتبي.",
+    "category": "برامج الهندسة والتصميم",
+    "programType": "tutorial",
+    "typeLabel": "شرح وموضوع برمجي",
+    "tech": "CAD Workstation Setup",
+    "badge": "إصدار كاد حديث",
+    "version": "2026",
+    "tags": [
+      "برامج الهندسة والتصميم",
+      "شرح",
+      "إصدار كاد حديث"
+    ],
+    "image": "image/webp/autocad-2026.webp",
+    "imageFallback": "image/autocad-2026.png",
+    "features": [
+      "تفعيل نظيف ومستقر خالي من رسائل التعطيل",
+      "مدمج معها مسبقاً حزمة الخطوط العربية لتفادي الكلمات المقلوبة",
+      "إعدادات طباعة Plot Styles جاهزة للاستخدام"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/130499/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/130499/",
+      "zyzoom": "https://zyzoom.net/threads/421499/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/130499/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "sketchup-enscape-bundle",
+    "name": "SketchUp 2026 + Enscape 4.13 للرندر المعماري الفوري",
+    "title": "SketchUp 2026 + Enscape 4.13 للرندر المعماري الفوري",
+    "summary": "التوليفة المعمارية الأقوى لمصممي الديكور والمعماريين: برنامج SketchUp بنسخته الحديثة مدمجاً معه محرك الرندر اللحظي السريع Enscape.",
+    "description": "التوليفة المعمارية الأقوى لمصممي الديكور والمعماريين: برنامج SketchUp بنسخته الحديثة مدمجاً معه محرك الرندر اللحظي السريع Enscape.",
+    "category": "الرندر والإظهار المعماري",
+    "programType": "tutorial",
+    "typeLabel": "موضوع وشرح برمجي",
+    "tech": "Real-time 3D Rendering",
+    "badge": "حزمة الرندر المعماري",
+    "version": "2026",
+    "tags": [
+      "الرندر والإظهار المعماري",
+      "شرح",
+      "حزمة الرندر المعماري"
+    ],
+    "image": "image/webp/sketchup-enscape.webp",
+    "imageFallback": "image/sketchup-enscape.png",
+    "features": [
+      "رندر فوري لقطات وواقع افتراضي بنقرة واحدة داخل SketchUp",
+      "مكتبة مسبقة للخامات والإضاءات والبلوكات المعمارية الجاهزة",
+      "تفعيل كامل وثابت بدون كراشات"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/179202/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/179202/",
+      "zyzoom": "https://zyzoom.net/threads/427536/",
+      "absba": "https://forum.absba.cc/threads/18215/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/179202/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "primavera-p6-v24",
+    "name": "برنامج إدارة المشاريع العالمي Primavera P6 V24.12 / V22",
+    "title": "برنامج إدارة المشاريع العالمي Primavera P6 V24.12 / V22",
+    "summary": "برنامج إدارة المشاريع وجداول الزمنية Primavera P6 بنسخة Repack مبسطة مع حل مشكلة قواعد بيانات SQLite والاتصال.",
+    "description": "برنامج إدارة المشاريع وجداول الزمنية Primavera P6 بنسخة Repack مبسطة مع حل مشكلة قواعد بيانات SQLite والاتصال.",
+    "category": "إدارة المشاريع الهندسية",
+    "programType": "tutorial",
+    "typeLabel": "شرح واستعراض البرنامج",
+    "tech": "Project Scheduling & DB",
+    "badge": "إدارة المشاريع",
+    "version": "V24.12",
+    "tags": [
+      "إدارة المشاريع الهندسية",
+      "شرح",
+      "إدارة المشاريع"
+    ],
+    "image": "image/webp/primavera-p6.webp",
+    "imageFallback": "image/primavera-p6.png",
+    "features": [
+      "تثبيت سهل ومباشر لقاعدة البيانات المدمجة بنقرة واحدة",
+      "مجهز للمكاتب الفنية لإعداد الجداول الزمنية ومستخلصات المشاريع",
+      "متوافق مع ويندوز 10 و 11"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/114337/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/114337/",
+      "absba": "https://forum.absba.cc/threads/33875/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/114337/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "lumion-2025",
+    "name": "Lumion 2025 الرندر المعماري الفائق للمشاريع والمجمعات",
+    "title": "Lumion 2025 الرندر المعماري الفائق للمشاريع والمجمعات",
+    "summary": "البرنامج المفضل للمكاتب الهندسية لإخراج مشاريع الفلل والمجمعات واللاندسكيب بجودة مذهلة مع مؤثرات الطقس والإضاءات الحية.",
+    "description": "البرنامج المفضل للمكاتب الهندسية لإخراج مشاريع الفلل والمجمعات واللاندسكيب بجودة مذهلة مع مؤثرات الطقس والإضاءات الحية.",
+    "category": "الرندر والإظهار المعماري",
+    "programType": "tutorial",
+    "typeLabel": "موضوع وشرح هندسي",
+    "tech": "Cinematic 3D Architecture",
+    "badge": "رندر سنمائي",
+    "version": "2025",
+    "tags": [
+      "الرندر والإظهار المعماري",
+      "شرح",
+      "رندر سنمائي"
+    ],
+    "image": "image/webp/lumion.webp",
+    "imageFallback": "image/lumion.png",
+    "features": [
+      "إخراج فيديو فائق الدقة 4K للمشاريع المعمارية",
+      "مكتبات لاندسكيب وخضرة ونباتات واقعية"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://forum.absba.cc/threads/18821/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/18821/"
+    },
+    "downloadUrl": "https://forum.absba.cc/threads/18821/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "priprinter-pro-custom",
+    "name": "priPrinter Pro 7.0.0.2560 by al3mer طابعة المخططات الذكية",
+    "title": "priPrinter Pro 7.0.0.2560 by al3mer طابعة المخططات الذكية",
+    "summary": "طابعة وهمية متطورة لتجميع ومعاينة وطباعة عشرات مخططات الكاد والـ PDF في ملف واحد بضغطة زر وتعديل الهوامش وحذف الصفحات الفارغة.",
+    "description": "طابعة وهمية متطورة لتجميع ومعاينة وطباعة عشرات مخططات الكاد والـ PDF في ملف واحد بضغطة زر وتعديل الهوامش وحذف الصفحات الفارغة.",
+    "category": "أدوات الطباعة الهندسية",
+    "programType": "created",
+    "typeLabel": "تعديل وتخصيص م/عامر",
+    "tech": "Virtual Print Preview Engine",
+    "badge": "تعديل م/عامر",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الطباعة الهندسية",
+      "مطور",
+      "تعديل م/عامر"
+    ],
+    "image": "image/webp/priprinter.webp",
+    "imageFallback": "image/priprinter.png",
+    "features": [
+      "طباعة عشرات اللوحات والمخططات في ملف واحد بسرعة مذهلة",
+      "توفير الحبر والورق وإزالة الإطارات والهوامش الزائدة",
+      "تكامل مباشر مع ليسب الطباعة TPL في الأوتوكاد"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/119296/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/119296/",
+      "absba": "https://forum.absba.cc/threads/30602/",
+      "zyzoom": "https://zyzoom.net/threads/419969/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/119296/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "pdf-xchange-repack-v11",
+    "name": "PDF-XChange Editor Plus+PRO v11.1 نسخة صامتة وخفيفة",
+    "title": "PDF-XChange Editor Plus+PRO v11.1 نسخة صامتة وخفيفة",
+    "summary": "أقوى برنامج لقياس الأبعاد وحساب المساحات والمحيطات على مخططات الـ PDF الهندسية مباشرة، نسخة Repack صامتة مفعلة بالكامل.",
+    "description": "أقوى برنامج لقياس الأبعاد وحساب المساحات والمحيطات على مخططات الـ PDF الهندسية مباشرة، نسخة Repack صامتة مفعلة بالكامل.",
+    "category": "برامج PDF الهندسية",
+    "programType": "tutorial",
+    "typeLabel": "شرح وموضوع برمجي",
+    "tech": "Silent Repack & Measurement",
+    "badge": "نسخة صامتة خفيفة",
+    "version": "v11.1",
+    "tags": [
+      "برامج PDF الهندسية",
+      "شرح",
+      "نسخة صامتة خفيفة"
+    ],
+    "image": "image/webp/pdf-xchange-editor.webp",
+    "imageFallback": "image/pdf-xchange-editor.png",
+    "features": [
+      "أخذ القياسات والمساحات وحساب الكميات على مخططات PDF مباشرة",
+      "نسخة صامتة خفيفة بدون أي قيود أو علامات مائية",
+      "أدوات متقدمة للدمج والتعديل والتعليقات المعمارية"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/165990/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/165990/",
+      "zyzoom": "https://zyzoom.net/threads/422634/",
+      "absba": "https://forum.absba.cc/threads/34631/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/165990/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "foxit-editor-custom",
+    "name": "نسخة مخففة ومعربة من Foxit برنامجي PDF Reader و PDF Editor (PhantomPDF)",
+    "title": "نسخة مخففة ومعربة من Foxit برنامجي PDF Reader و PDF Editor (PhantomPDF)",
+    "summary": "نسخة معدلة من م/عامر خالية من العمليات الزائدة وسريعة الفتح لقراءة وتحرير مستندات ومخططات PDF.",
+    "description": "نسخة معدلة من م/عامر خالية من العمليات الزائدة وسريعة الفتح لقراءة وتحرير مستندات ومخططات PDF.",
+    "category": "برامج PDF الصامتة",
+    "programType": "created",
+    "typeLabel": "تعريب وتعديل وتخفيف م/عامر",
+    "tech": "Foxit Custom Lite & Arabic Package",
+    "badge": "معرب ومخفف",
+    "version": "مستقر",
+    "tags": [
+      "برامج PDF الصامتة",
+      "مطور",
+      "معرب ومخفف"
+    ],
+    "image": "image/webp/foxit-translation.webp",
+    "imageFallback": "image/foxit-translation.png",
+    "features": [
+      "إقلاع سريع جداً للمستندات واللوحات المعمارية",
+      "أدوات كتابة ومسح وتوقيع إلكتروني مدمجة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/236508/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/236508/",
+      "absba": "https://forum.absba.cc/threads/46485/",
+      "zyzoom": "https://zyzoom.net/threads/422313/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/236508/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "camtasia-auto-activate",
+    "name": "تحديث وتفعيل تلقائي Camtasia Studio لتصوير الشاشة وتعديل الفيديوهات",
+    "title": "تحديث وتفعيل تلقائي Camtasia Studio لتصوير الشاشة وتعديل الفيديوهات",
+    "summary": "ابتكار برمجية لتفعيل برنامج Camtasia وتحديثه تلقائياً بدون كراكات معربة ومعالجة استقرار تصدير الفيديوهات عالية الدقة.",
+    "description": "ابتكار برمجية لتفعيل برنامج Camtasia وتحديثه تلقائياً بدون كراكات معربة ومعالجة استقرار تصدير الفيديوهات عالية الدقة.",
+    "category": "المونتاج وتصوير الشاشة",
+    "programType": "created",
+    "typeLabel": "ابتكار وسكربت م/عامر",
+    "tech": "Automated Activation & Setup",
+    "badge": "تفعيل دائم",
+    "version": "مستقر",
+    "tags": [
+      "المونتاج وتصوير الشاشة",
+      "مطور",
+      "تفعيل دائم"
+    ],
+    "image": "image/webp/camtasia.webp",
+    "imageFallback": "image/camtasia.png",
+    "features": [
+      "تفعيل دائم خالي من العلامة المائية المزعجة",
+      "دعم تصدير الفيديوهات والشروحات بجودة 4K",
+      "تعريب القوائم الأساسية للمستخدم العربي"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/243388/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/243388/",
+      "absba": "https://forum.absba.cc/threads/46797/",
+      "zyzoom": "https://zyzoom.net/threads/422478/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/243388/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "mpc-be-al3mer",
+    "name": "مشغل الفيديوهات والصوتيات المميز MPC-BE معدل ومحسن",
+    "title": "مشغل الفيديوهات والصوتيات المميز MPC-BE معدل ومحسن",
+    "summary": "نسخة مخصصة من مشغل الفيديو الشهير MPC-BE مجهزة بكافة الكوديكس والفلاتر لتشغيل أصعب صيغ الفيديو الهندسية والتسجيلات بسلاسة.",
+    "description": "نسخة مخصصة من مشغل الفيديو الشهير MPC-BE مجهزة بكافة الكوديكس والفلاتر لتشغيل أصعب صيغ الفيديو الهندسية والتسجيلات بسلاسة.",
+    "category": "مشغلات الوسائط",
+    "programType": "created",
+    "typeLabel": "تعديل وتخصيص م/عامر",
+    "tech": "Custom MPC-BE Media Build",
+    "badge": "نسخة مميزة",
+    "version": "مستقر",
+    "tags": [
+      "مشغلات الوسائط",
+      "مطور",
+      "نسخة مميزة"
+    ],
+    "image": "image/webp/mpc-be.webp",
+    "imageFallback": "image/mpc-be.png",
+    "features": [
+      "دعم فك تشفير العتاد للأجهزة الضعيفة والمتوسطة",
+      "تشغيل سلس لجميع صيغ الصوت والفيديو بدون تقطيع"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/179201/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/179201/",
+      "zyzoom": "https://zyzoom.net/threads/427595/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/179201/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "office-2024-2021-ar-en",
+    "name": "مايكروسوفت أوفيس OFFICE 2024+OFFICE2021 عربي وانجليزي",
+    "title": "مايكروسوفت أوفيس OFFICE 2024+OFFICE2021 عربي وانجليزي",
+    "summary": "تجميعة شاملة لأحدث إصدارات مايكروسوفت أوفيس 2024 و 2021 باللغتين العربية والإنجليزية مع أدوات تثبيت صامت وتفعيل فوري.",
+    "description": "تجميعة شاملة لأحدث إصدارات مايكروسوفت أوفيس 2024 و 2021 باللغتين العربية والإنجليزية مع أدوات تثبيت صامت وتفعيل فوري.",
+    "category": "حزم الأوفيس",
+    "programType": "tutorial",
+    "typeLabel": "شرح وموضوع الحزمة",
+    "tech": "Office Multi-Language C2R",
+    "badge": "محدث ومفعل",
+    "version": "2024",
+    "tags": [
+      "حزم الأوفيس",
+      "شرح",
+      "محدث ومفعل"
+    ],
+    "image": "image/webp/office-aio.webp",
+    "imageFallback": "image/office-aio.png",
+    "features": [
+      "تثبيت انتقائي للبرامج المطلوبة (Word, Excel, PowerPoint)",
+      "دعم اللغتين معاً والتبديل الفوري بينهما",
+      "تحديثات أمان وميزات 2024 الكاملة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/92677/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/92677/",
+      "absba": "https://forum.absba.cc/threads/31918/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/92677/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "kutools-excel-pro",
+    "name": "Ku tools for Excel 3.60 إضافات وأدوات الإكسل المتقدمة",
+    "title": "Ku tools for Excel 3.60 إضافات وأدوات الإكسل المتقدمة",
+    "summary": "إضافة أسطورية لبرنامج Excel تمنحك أكثر من 300 أداة متقدمة لدمج الخلايا، معالجة النصوص، وتجميع جداول الكميات في ثوانٍ.",
+    "description": "إضافة أسطورية لبرنامج Excel تمنحك أكثر من 300 أداة متقدمة لدمج الخلايا، معالجة النصوص، وتجميع جداول الكميات في ثوانٍ.",
+    "category": "أدوات الإكسل وحساب الكميات",
+    "programType": "tutorial",
+    "typeLabel": "شرح واستعراض الأداة",
+    "tech": "Excel Automation Add-in",
+    "badge": "أداة مهندسين وحسابات",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الإكسل وحساب الكميات",
+      "شرح",
+      "أداة مهندسين وحسابات"
+    ],
+    "image": "image/webp/kutools-excel.webp",
+    "imageFallback": "image/kutools-excel.png",
+    "features": [
+      "تسهيل أعمال حساب الكميات والمستخلصات وجداول المقايسات",
+      "أدوات متطورة لفرز ودمج وتصدير البيانات"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/121173/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/121173/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/121173/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "saudi-culture-fonts",
+    "name": "خطوط رسمية من وزارة الثقافة السعودية للمصممين والمعماريين",
+    "title": "خطوط رسمية من وزارة الثقافة السعودية للمصممين والمعماريين",
+    "summary": "مجموعة الخطوط العربية التراثية والمعاصرة المعتمدة من وزارة الثقافة السعودية، ممتازة لكليشات المخططات ولوحات المشاريع الرسمية.",
+    "description": "مجموعة الخطوط العربية التراثية والمعاصرة المعتمدة من وزارة الثقافة السعودية، ممتازة لكليشات المخططات ولوحات المشاريع الرسمية.",
+    "category": "الخطوط والموارد المعمارية",
+    "programType": "tutorial",
+    "typeLabel": "موضوع وتجميعة خطوط",
+    "tech": "Typography & Cultural Fonts",
+    "badge": "خطوط رسمية نادرة",
+    "version": "مستقر",
+    "tags": [
+      "الخطوط والموارد المعمارية",
+      "شرح",
+      "خطوط رسمية نادرة"
+    ],
+    "image": "image/webp/addon-autocad.webp",
+    "imageFallback": "image/addon-autocad.png",
+    "features": [
+      "حزم خطوط أصيلة عالية الدقة متوافقة مع الأوتوكاد والفوتوشوب",
+      "تنسيقات عصرية تمنح المخططات الهندسية طابعاً رسمياً راقياً"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/28754/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/28754/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/28754/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "right-click-menu-tool",
+    "name": "تخصيص وتنظيم قائمة كليك يمين برامج وأفكار",
+    "title": "تخصيص وتنظيم قائمة كليك يمين برامج وأفكار",
+    "summary": "شرح وأدوات حصرية لتنظيف وتخصيص قائمة الزر الأيمن في ويندوز وإضافة اختصارات تشغيل البرامج الهندسية بنقرة واحدة.",
+    "description": "شرح وأدوات حصرية لتنظيف وتخصيص قائمة الزر الأيمن في ويندوز وإضافة اختصارات تشغيل البرامج الهندسية بنقرة واحدة.",
+    "category": "تخصيص النظام",
+    "programType": "created",
+    "typeLabel": "تعديل وتخصيص م/عامر",
+    "tech": "Context Menu Customizer",
+    "badge": "أدوات النظام",
+    "version": "مستقر",
+    "tags": [
+      "تخصيص النظام",
+      "مطور",
+      "أدوات النظام"
+    ],
+    "image": "image/webp/start-menu.webp",
+    "imageFallback": "image/start-menu.png",
+    "features": [
+      "إزالة الاختصارات المهملة لتسريع استجابة الماوس",
+      "إضافة أدوات الصيانة وفتح الملفات كمسؤول فوراً"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/44806/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/44806/",
+      "zyzoom": "https://zyzoom.net/threads/422544/",
+      "absba": "https://forum.absba.cc/threads/20963/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/44806/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "temp-cleaner-all-users",
+    "name": "حذف الملفات المؤقتة من النظام وتفريغ القرص All Users Temp File Cleaner",
+    "title": "حذف الملفات المؤقتة من النظام وتفريغ القرص All Users Temp File Cleaner",
+    "summary": "أداة ذكية لتنظيف وتفريغ مخلفات النظام والملفات المؤقتة لكافة المستخدمين وتوفير عشرات الجيجابايتات من مساحة C.",
+    "description": "أداة ذكية لتنظيف وتفريغ مخلفات النظام والملفات المؤقتة لكافة المستخدمين وتوفير عشرات الجيجابايتات من مساحة C.",
+    "category": "صيانة وتسريع النظام",
+    "programType": "created",
+    "typeLabel": "إنشاء وبرمجة م/عامر",
+    "tech": "Disk Cleaner & Optimizer",
+    "badge": "صيانة دورية",
+    "version": "مستقر",
+    "tags": [
+      "صيانة وتسريع النظام",
+      "مطور",
+      "صيانة دورية"
+    ],
+    "image": "image/webp/temp-cleaner.webp",
+    "imageFallback": "image/temp-cleaner.png",
+    "features": [
+      "تنظيف كاش الويندوز ومخلفات برامج التصميم والأوتوكاد",
+      "تسريع إقلاع النظام واستجابة القرص الصلب"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/88842/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/88842/",
+      "absba": "https://forum.absba.cc/threads/31204/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/88842/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "wifi-backup-restore-tool",
+    "name": "نسخ احتياطي واسترجاع لشبكات الواي فاي المحفوظة",
+    "title": "نسخ احتياطي واسترجاع لشبكات الواي فاي المحفوظة",
+    "summary": "أداة خفيفة وسريعة لأخذ نسخة احتياطية من كافة كلمات مرور وشبكات الواي فاي المحفوظة واسترجاعها بعد الفورمات بنقرة واحدة.",
+    "description": "أداة خفيفة وسريعة لأخذ نسخة احتياطية من كافة كلمات مرور وشبكات الواي فاي المحفوظة واسترجاعها بعد الفورمات بنقرة واحدة.",
+    "category": "أدوات الشبكات",
+    "programType": "created",
+    "typeLabel": "ابتكار وبرمجة م/عامر",
+    "tech": "WiFi Profiles Backup Utility",
+    "badge": "أداة شبكات",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الشبكات",
+      "مطور",
+      "أداة شبكات"
+    ],
+    "image": "image/webp/wifi-backup.webp",
+    "imageFallback": "image/wifi-backup.png",
+    "features": [
+      "تصدير واسترجاع شبكات Wi-Fi بنقرة واحدة وبدون برامج معقدة",
+      "الحفاظ على الاتصال المباشر بالشبكات في مواقع العمل والمكاتب"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/71834/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/71834/",
+      "zyzoom": "https://zyzoom.net/threads/411886/",
+      "absba": "https://forum.absba.cc/threads/29875/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/71834/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "drivermax-backup",
+    "name": "DriverMax لتحديث ونسخ احتياطي للتعاريف",
+    "title": "DriverMax لتحديث ونسخ احتياطي للتعاريف",
+    "summary": "برنامج احترافي لسحب تعاريف الجهاز الأصلية قبل الفورمات وحفظها في مجلد واحد لإعادة تثبيتها بدون إنترنت.",
+    "description": "برنامج احترافي لسحب تعاريف الجهاز الأصلية قبل الفورمات وحفظها في مجلد واحد لإعادة تثبيتها بدون إنترنت.",
+    "category": "تعريفات الأجهزة",
+    "programType": "tutorial",
+    "typeLabel": "شرح وموضوع برمجي",
+    "tech": "Drivers Backup & Restore",
+    "badge": "نسخ احتياطي للتعاريف",
+    "version": "مستقر",
+    "tags": [
+      "تعريفات الأجهزة",
+      "شرح",
+      "نسخ احتياطي للتعاريف"
+    ],
+    "image": "image/webp/al3mer-suite.webp",
+    "imageFallback": "image/al3mer-suite.png",
+    "features": [
+      "سحب تعاريف كروت الشاشة والصوت والشبكة",
+      "استرجاع سريع للتعاريف بنقرة واحدة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/121175/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/121175/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/121175/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "minitool-partition-enterprise",
+    "name": "MiniTool Partition Wizard Enterprise 13.0 لإدارة الأقراص بكفاءة عالية",
+    "title": "MiniTool Partition Wizard Enterprise 13.0 لإدارة الأقراص بكفاءة عالية",
+    "summary": "البرنامج الاحترافي الرائد لتقسيم الهارد ديسك وإصلاح قطاعات البوت وتحويل الأقراص بين MBR و GPT واسترجاع البارتشنات المحذوفة بدون فورمات.",
+    "description": "البرنامج الاحترافي الرائد لتقسيم الهارد ديسك وإصلاح قطاعات البوت وتحويل الأقراص بين MBR و GPT واسترجاع البارتشنات المحذوفة بدون فورمات.",
+    "category": "أدوات الصيانة وإدارة الأقراص",
+    "programType": "tutorial",
+    "typeLabel": "شرح وموضوع برمجي",
+    "tech": "Partition Management & Recovery",
+    "badge": "إصدار Enterprise الأحدث",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الصيانة وإدارة الأقراص",
+      "شرح",
+      "إصدار Enterprise الأحدث"
+    ],
+    "image": "image/webp/priprinter.webp",
+    "imageFallback": "image/priprinter.png",
+    "features": [
+      "تحويل صيغة القرص بين MBR و GPT بدون فقدان البيانات",
+      "استعادة الأقسام المفقودة والملفات المحذوفة",
+      "نسخة مفعلة وشاملة لكافة ميزات الشركات Enterprise"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/426613/",
+    "forums": {
+      "zyzoom": "https://zyzoom.net/threads/426613/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/426613/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "universal-maps-downloader",
+    "name": "Universal Maps Downloader سحب وتحميل الخرائط الفضائية عالية الدقة للمشاريع",
+    "title": "Universal Maps Downloader سحب وتحميل الخرائط الفضائية عالية الدقة للمشاريع",
+    "summary": "أداة هندسية مميزة لتنزيل صور الأقمار الصناعية والخرائط الجغرافية بدقة فائقة من Google Maps و Bing Maps و OpenStreetMap وتجميعها كصورة واحدة كروكية للمشاريع.",
+    "description": "أداة هندسية مميزة لتنزيل صور الأقمار الصناعية والخرائط الجغرافية بدقة فائقة من Google Maps و Bing Maps و OpenStreetMap وتجميعها كصورة واحدة كروكية للمشاريع.",
+    "category": "أدوات الخرائط والمساحة",
+    "programType": "tutorial",
+    "typeLabel": "شرح وموضوع برمجي",
+    "tech": "Satellite Imagery & GIS",
+    "badge": "مفيد للمساحة والمشاريع",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الخرائط والمساحة",
+      "شرح",
+      "مفيد للمساحة والمشاريع"
+    ],
+    "image": "image/webp/addon-autocad.webp",
+    "imageFallback": "image/addon-autocad.png",
+    "features": [
+      "تنزيل الصور الجوية والفضائية بدقة تكبير عالية Zoom Level",
+      "دمج الخرائط في صورة واحدة ذات إحداثيات جغرافية دقيقة",
+      "تسهيل أعمال الرفع المساحي الأولي وتخطيط المواقع العامة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/82592/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/82592/",
+      "absba": "https://forum.absba.cc/threads/30588/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/82592/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "kids-math-arabic",
+    "name": "برنامج الرياضيات للأطفال كتابة وصوت عربي",
+    "title": "برنامج الرياضيات للأطفال كتابة وصوت عربي",
+    "summary": "برنامج تفاعلي لتعليم العمليات الحسابية للأطفال تم تعريبه بالكامل لتشجيع الصغار على تعلم الجمع والطرح والضرب بأسلوب بصري ممتع.",
+    "description": "برنامج تفاعلي لتعليم العمليات الحسابية للأطفال تم تعريبه بالكامل لتشجيع الصغار على تعلم الجمع والطرح والضرب بأسلوب بصري ممتع.",
+    "category": "البرمجيات التعليمية والتعريب",
+    "programType": "created",
+    "typeLabel": "تعريب وتطوير م/عامر",
+    "tech": "Educational Software Localization",
+    "badge": "تعريب كامل وموجه للطفل",
+    "version": "مستقر",
+    "tags": [
+      "البرمجيات التعليمية والتعريب",
+      "مطور",
+      "تعريب كامل وموجه للطفل"
+    ],
+    "image": "image/webp/7zip.webp",
+    "imageFallback": "image/7zip.png",
+    "features": [
+      "واجهة عربية ملونة بالكامل ومناسبة للأطفال",
+      "تمارين حسابية تدريجية تفاعلية لتنمية الذكاء",
+      "أصوات وتشجيع بصري وتوليد أسئلة حسابية لا نهائية"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/119618/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/119618/",
+      "zyzoom": "https://zyzoom.net/threads/420025/",
+      "absba": "https://forum.absba.cc/threads/34656/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/119618/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "awo-tool",
+    "name": "أداة AWO - تفعيل الويندوز والأوفيس رقمياً (Act Win + Office)",
+    "title": "أداة AWO - تفعيل الويندوز والأوفيس رقمياً (Act Win + Office)",
+    "summary": "سكربت مفتوح المصدر برمجية م. عامر لتفعيل نسخ الويندوز والأوفيس رقمياً بنقرة واحدة باستخدام رخص رقمية نظيفة.",
+    "description": "سكربت مفتوح المصدر برمجية م. عامر لتفعيل نسخ الويندوز والأوفيس رقمياً بنقرة واحدة باستخدام رخص رقمية نظيفة.",
+    "category": "أدوات الأنظمة والتفعيل",
+    "programType": "created",
+    "typeLabel": "مشروع منشأ على GitHub",
+    "tech": "Batchfile Open-Source (GitHub)",
+    "badge": "مشروع GitHub",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الأنظمة والتفعيل",
+      "مطور",
+      "مشروع GitHub"
+    ],
+    "image": "image/webp/mas-activator.webp",
+    "imageFallback": "image/mas-activator.png",
+    "features": [
+      "تفعيل رقمي دائم (Digital HWID License)",
+      "خفيف جداً ونظيف وبدون إيقاف برنامج مكافحة الفيروسات"
+    ],
+    "source": "github",
+    "githubUrl": "https://github.com/Alhlhli/AWO",
+    "forumUrl": null,
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/225679/",
+      "zyzoom": "https://zyzoom.net/threads/429605/",
+      "absba": "https://forum.absba.cc/threads/32808/"
+    },
+    "downloadUrl": "https://github.com/Alhlhli/AWO",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "fxsound-arabic",
+    "name": "تعريب برنامج مضخم الصوت الشهير FxSound",
+    "title": "تعريب برنامج مضخم الصوت الشهير FxSound",
+    "summary": "ملفات التعريب الرسمية لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي.",
+    "description": "ملفات التعريب الرسمية لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي.",
+    "category": "تعريب البرمجيات",
+    "programType": "created",
+    "typeLabel": "تعريب وتطوير م/عامر",
+    "tech": "Localization (Resources)",
+    "badge": "مشروع GitHub",
+    "version": "مستقر",
+    "tags": [
+      "تعريب البرمجيات",
+      "مطور",
+      "مشروع GitHub"
+    ],
+    "image": "image/webp/fxsound.webp",
+    "imageFallback": "image/fxsound.png",
+    "features": [
+      "تعريب دقيق لكافة الخيارات والمؤثرات الصوتية",
+      "واجهة منسقة ومريحة للمستخدم العربي"
+    ],
+    "source": "github",
+    "githubUrl": "https://github.com/Alhlhli/Resources",
+    "forumUrl": null,
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/246422/"
+    },
+    "downloadUrl": "https://github.com/Alhlhli/Resources",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "mpc-qt-arabic",
+    "name": "تعريب مشغل الوسائط Media Player Classic Qute Theater (mpc-qt)",
+    "title": "تعريب مشغل الوسائط Media Player Classic Qute Theater (mpc-qt)",
+    "summary": "تعريب كامل لمشغل الفيديو القوي mpc-qt المبني على مكتبات Qt و MPV.",
+    "description": "تعريب كامل لمشغل الفيديو القوي mpc-qt المبني على مكتبات Qt و MPV.",
+    "category": "تعريب وتطوير البرمجيات",
+    "programType": "created",
+    "typeLabel": "تعريب وتطوير م/عامر",
+    "tech": "C++ & Qt Localization",
+    "badge": "مشروع GitHub",
+    "version": "مستقر",
+    "tags": [
+      "تعريب وتطوير البرمجيات",
+      "مطور",
+      "مشروع GitHub"
+    ],
+    "image": "image/webp/mpc-be.webp",
+    "imageFallback": "image/mpc-be.png",
+    "features": [
+      "دعم فك ترميز العتاد وتشغيل فيديوهات 4K بسلاسة",
+      "قوائم عربية متناسقة"
+    ],
+    "source": "github",
+    "githubUrl": "https://github.com/Alhlhli/mpc-qt",
+    "forumUrl": null,
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/179201/",
+      "zyzoom": "https://zyzoom.net/threads/427595/"
+    },
+    "downloadUrl": "https://github.com/Alhlhli/mpc-qt",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "passfab-for-rar",
+    "name": "برنامج PassFab for RAR لاستعادة كلمات مرور ملفات RAR",
+    "title": "برنامج PassFab for RAR لاستعادة كلمات مرور ملفات RAR",
+    "summary": "أداة متخصصة وقوية لاسترجاع كلمات السر المفقودة لملفات الأرشيف المضغوطة RAR باستخدام خوارزميات تسريع متقدمة.",
+    "description": "أداة متخصصة وقوية لاسترجاع كلمات السر المفقودة لملفات الأرشيف المضغوطة RAR باستخدام خوارزميات تسريع متقدمة.",
+    "category": "أدوات فك التشفير والصيانة",
+    "programType": "tutorial",
+    "typeLabel": "شروحات وإعدادات م/عامر",
+    "tech": "RAR Recovery & Decryption Tool",
+    "badge": "استعادة كلمات المرور",
+    "version": "مستقر",
+    "tags": [
+      "أدوات فك التشفير والصيانة",
+      "شرح",
+      "استعادة كلمات المرور"
+    ],
+    "image": "image/webp/passfab.webp",
+    "imageFallback": "image/passfab.png",
+    "features": [
+      "3 أوضاع ذكية للهجوم واسترجاع كلمات المرور (قاموسي، مركب، وقوة غاشمة)",
+      "دعم تسريع المعالجة عبر كروت الشاشة GPU لتسريع عملية الفك",
+      "دعم كافة إصدارات RAR و WinRAR"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/424373/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/153743/",
+      "zyzoom": "https://zyzoom.net/threads/424373/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/424373/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "advanced-installer-msi",
+    "name": "Advanced Installer لإنشاء وتعديل ملفات MSI والتثبيت الصامت",
+    "title": "Advanced Installer لإنشاء وتعديل ملفات MSI والتثبيت الصامت",
+    "summary": "أداة احترافية لإنشاء حزم وتثبيتات MSI المتطورة وأتمتة التفعيل التلقائي مع تثبيت البرامج دون تدخل المستخدم.",
+    "description": "أداة احترافية لإنشاء حزم وتثبيتات MSI المتطورة وأتمتة التفعيل التلقائي مع تثبيت البرامج دون تدخل المستخدم.",
+    "category": "تطوير البرمجيات والتثبيت الصامت",
+    "programType": "tutorial",
+    "typeLabel": "شروحات وأدوات التجميع",
+    "tech": "MSI Packaging & Silent Automation",
+    "badge": "تجميع الحزم الصامتة",
+    "version": "مستقر",
+    "tags": [
+      "تطوير البرمجيات والتثبيت الصامت",
+      "شرح",
+      "تجميع الحزم الصامتة"
+    ],
+    "image": "image/webp/advanced-installer.webp",
+    "imageFallback": "image/advanced-installer.png",
+    "features": [
+      "بناء حزم تثبيت صامتة احترافية بنقرة واحدة",
+      "دمج أكواد وتراخيص التفعيل التلقائي مع ملف MSI",
+      "تخصيص مسارات التثبيت وقيم الريجستري بكفاءة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/123602/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/123602/",
+      "zyzoom": "https://zyzoom.net/threads/420653/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/123602/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "hevc-pro-video-compressor",
+    "name": "برنامج HEVC Pro 1.0.1 لضغط ملفات الفيديو بدون التأثير على جودتها",
+    "title": "برنامج HEVC Pro 1.0.1 لضغط ملفات الفيديو بدون التأثير على جودتها",
+    "summary": "أداة خفيفة وفعالة لضغط أحجام الفيديوهات العالية الدقة بنسبة تصل إلى 70% مع الحفاظ الكامل على دقة ونقاء الصورة باستخدام ترميز H.265.",
+    "description": "أداة خفيفة وفعالة لضغط أحجام الفيديوهات العالية الدقة بنسبة تصل إلى 70% مع الحفاظ الكامل على دقة ونقاء الصورة باستخدام ترميز H.265.",
+    "category": "الملتميديا ومعالجة الفيديو",
+    "programType": "tutorial",
+    "typeLabel": "أدوات الفيديو المضغوط",
+    "tech": "H.265 / HEVC High Efficiency Video Coding",
+    "badge": "ضغط فائق الجودة",
+    "version": "مستقر",
+    "tags": [
+      "الملتميديا ومعالجة الفيديو",
+      "شرح",
+      "ضغط فائق الجودة"
+    ],
+    "image": "image/webp/hevc-pro.webp",
+    "imageFallback": "image/hevc-pro.png",
+    "features": [
+      "تقليل حجم الفيديو بشكل ملحوظ مع ثبات الجودة",
+      "واجهة بسيطة وسريعة تدعم السحب والإفلات",
+      "معالجة متسلسلة للملفات بكفاءة وسرعة فائقة"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/422440/",
+    "forums": {
+      "zyzoom": "https://zyzoom.net/threads/422440/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/422440/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "inpaint-photo-retouch",
+    "name": "برنامج Inpaint لإزالة العناصر غير المرغوب فيها من الصور للمصممين",
+    "title": "برنامج Inpaint لإزالة العناصر غير المرغوب فيها من الصور للمصممين",
+    "summary": "الأداة السحرية المفضلة للمصممين والمعماريين لإزالة الأشخاص، العلامات المائية، والشوائب من لقطات الرندر والصور الفوتوغرافية بسلاسة تامة.",
+    "description": "الأداة السحرية المفضلة للمصممين والمعماريين لإزالة الأشخاص، العلامات المائية، والشوائب من لقطات الرندر والصور الفوتوغرافية بسلاسة تامة.",
+    "category": "برامج التصميم والجرافيكس",
+    "programType": "tutorial",
+    "typeLabel": "أدوات المصممين والمعماريين",
+    "tech": "Smart Inpainting & Image Reconstruction",
+    "badge": "معالجة الصور السحرية",
+    "version": "مستقر",
+    "tags": [
+      "برامج التصميم والجرافيكس",
+      "شرح",
+      "معالجة الصور السحرية"
+    ],
+    "image": "image/webp/inpaint.webp",
+    "imageFallback": "image/inpaint.png",
+    "features": [
+      "إزالة أي كائن أو شخص غير مرغوب فيه دون ترك أثر",
+      "إعادة ملء الخلفية تلقائياً وبذكاء عالي",
+      "أداة أساسية لتنظيف لقطات الرندر المعماري"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/422765/",
+    "forums": {
+      "zyzoom": "https://zyzoom.net/threads/422765/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/422765/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "adobe-genuine-host-blocker",
+    "name": "أداة حجب مواقع فحص نسخ Adobe الأصلية Block Host Photoshop Sites",
+    "title": "أداة حجب مواقع فحص نسخ Adobe الأصلية Block Host Photoshop Sites",
+    "summary": "أداة ذكية ومحدثة تلقائياً لإلغاء رسالة (فوتوشوب أو أدوبي غير مفعل) عبر حجب سيرفرات فحص الأصالة بنقرة واحدة وبدون أي تعارض.",
+    "description": "أداة ذكية ومحدثة تلقائياً لإلغاء رسالة (فوتوشوب أو أدوبي غير مفعل) عبر حجب سيرفرات فحص الأصالة بنقرة واحدة وبدون أي تعارض.",
+    "category": "أدوات الأنظمة والحماية",
+    "programType": "created",
+    "typeLabel": "أداة وسكربت م/عامر",
+    "tech": "Hosts Engine & Firewall Rules",
+    "badge": "مفتوحة المصدر ومحدثة",
+    "version": "مستقر",
+    "tags": [
+      "أدوات الأنظمة والحماية",
+      "مطور",
+      "مفتوحة المصدر ومحدثة"
+    ],
+    "image": "image/webp/adobe-block.webp",
+    "imageFallback": "image/adobe-block.png",
+    "features": [
+      "إيقاف ظهور رسائل التنبيه المزعجة في حزمة Adobe",
+      "تحديث تلقائي لقائمة العناوين والسيرفرات",
+      "سكربت خفيف وآمن بنسبة 100%"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/422344/",
+    "forums": {
+      "zyzoom": "https://zyzoom.net/threads/422344/",
+      "absba": "https://forum.absba.cc/threads/33282/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/422344/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "autodesk-revit-bundle",
+    "name": "Autodesk Revit 2026.1 للتصميم المعماري والإنشائي المتكامل (BIM)",
+    "title": "Autodesk Revit 2026.1 للتصميم المعماري والإنشائي المتكامل (BIM)",
+    "summary": "النسخة المجهزة والمعتمدة من عملاق الـ BIM الهندسي Autodesk Revit 2026.1 للمكاتب الفنية والمهندسين المعماريين.",
+    "description": "النسخة المجهزة والمعتمدة من عملاق الـ BIM الهندسي Autodesk Revit 2026.1 للمكاتب الفنية والمهندسين المعماريين.",
+    "category": "البرامج الهندسية والمعمارية",
+    "programType": "tutorial",
+    "typeLabel": "بيئات العمل المعمارية",
+    "tech": "Building Information Modeling (BIM)",
+    "badge": "نمذجة معلومات البناء",
+    "version": "2026.1",
+    "tags": [
+      "البرامج الهندسية والمعمارية",
+      "شرح",
+      "نمذجة معلومات البناء"
+    ],
+    "image": "image/webp/revit.webp",
+    "imageFallback": "image/revit.png",
+    "features": [
+      "تصميم معماري وإنشائي متقدم بتقنية BIM",
+      "تنسيق كامل بين المخططات التنفيذية وجداول الحصر",
+      "ربط مباشر مع برامج الرندر والتصدير للأوتوكاد"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://forum.absba.cc/threads/18217/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/18217/"
+    },
+    "downloadUrl": "https://forum.absba.cc/threads/18217/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "enscape-3d-render",
+    "name": "محرك الرندر الواقعي اللحظي Enscape 3D 4.3 للاسكتش اب والريفيت",
+    "title": "محرك الرندر الواقعي اللحظي Enscape 3D 4.3 للاسكتش اب والريفيت",
+    "summary": "محرك الإظهار المعماري الفوري Enscape 3D الداعم لبرامج SketchUp و Revit لتوليد جولات افتراضية وصور واقعية في ثوانٍ.",
+    "description": "محرك الإظهار المعماري الفوري Enscape 3D الداعم لبرامج SketchUp و Revit لتوليد جولات افتراضية وصور واقعية في ثوانٍ.",
+    "category": "محركات الرندر والإظهار",
+    "programType": "tutorial",
+    "typeLabel": "الإظهار المعماري اللحظي",
+    "tech": "Real-time Raytracing & VR Engine",
+    "badge": "رندر واقعي فوري",
+    "version": "مستقر",
+    "tags": [
+      "محركات الرندر والإظهار",
+      "شرح",
+      "رندر واقعي فوري"
+    ],
+    "image": "image/webp/enscape.webp",
+    "imageFallback": "image/enscape.png",
+    "features": [
+      "تزامن فوري Live Sync مع شاشة العمل المعمارية",
+      "مكتبة بلوكات وخامات واقعية عالية الدقة",
+      "تصدير جولات تفاعلية بنقرة واحدة للعملاء"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/419920/",
+    "forums": {
+      "zyzoom": "https://zyzoom.net/threads/419920/",
+      "absba": "https://forum.absba.cc/threads/34619/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/419920/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "vray-for-sketchup",
+    "name": "مقبس V-Ray 7 الاحترافي للرندر مع SketchUp و حزمة إضافات الأسطح",
+    "title": "مقبس V-Ray 7 الاحترافي للرندر مع SketchUp و حزمة إضافات الأسطح",
+    "summary": "حزمة الإظهار المعماري المتطورة V-Ray 7 مع ملحقات وإضافات الإسكتش اب الهندسية لمحاكاة الإضاءة والمواد بدقة فائقة.",
+    "description": "حزمة الإظهار المعماري المتطورة V-Ray 7 مع ملحقات وإضافات الإسكتش اب الهندسية لمحاكاة الإضاءة والمواد بدقة فائقة.",
+    "category": "محركات الرندر والإظهار",
+    "programType": "tutorial",
+    "typeLabel": "الإظهار المعماري الفائق",
+    "tech": "Photorealistic V-Ray Engine",
+    "badge": "إظهار واقعي متقدم",
+    "version": "مستقر",
+    "tags": [
+      "محركات الرندر والإظهار",
+      "شرح",
+      "إظهار واقعي متقدم"
+    ],
+    "image": "image/webp/vray.webp",
+    "imageFallback": "image/vray.png",
+    "features": [
+      "محاكاة الإضاءة الطبيعية والشمس بدقة هندسية",
+      "إدارة متطورة للمواد والخامات المعمارية PBR",
+      "إضافات تسريع النمذجة وإخراج المناظير"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://forum.absba.cc/threads/33511/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/33511/"
+    },
+    "downloadUrl": "https://forum.absba.cc/threads/33511/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "handbrake-video-converter",
+    "name": "برنامج HandBrake لتحويل وضغط الفيديو والصوتيات بكفاءة",
+    "title": "برنامج HandBrake لتحويل وضغط الفيديو والصوتيات بكفاءة",
+    "summary": "شرح وإعدادات برنامج HandBrake مفتوح المصدر لتحويل صيغ الفيديو وضغطها بأعلى جودة مع دعم كروت الشاشة NVENC و QuickSync.",
+    "description": "شرح وإعدادات برنامج HandBrake مفتوح المصدر لتحويل صيغ الفيديو وضغطها بأعلى جودة مع دعم كروت الشاشة NVENC و QuickSync.",
+    "category": "الملتميديا ومعالجة الفيديو",
+    "programType": "tutorial",
+    "typeLabel": "شروحات وإعدادات م/عامر",
+    "tech": "Open Source Video Transcoder",
+    "badge": "مفتوح المصدر وخفيف",
+    "version": "مستقر",
+    "tags": [
+      "الملتميديا ومعالجة الفيديو",
+      "شرح",
+      "مفتوح المصدر وخفيف"
+    ],
+    "image": "image/webp/handbrake.webp",
+    "imageFallback": "image/handbrake.png",
+    "features": [
+      "تحويل كافة صيغ الفيديو المشهورة إلى MP4 و MKV و WebM",
+      "إعدادات مسبقة مدروسة لتقليل حجم الفيديو للأرشفة والنشر",
+      "دعم كامل لإضافة الترجمات وفصول الفيديو"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/44736/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/44736/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/44736/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "office-365-suite",
+    "name": "حزمة مايكروسوفت أوفيس 365 (Office 365) عربي وإنجليزي",
+    "title": "حزمة مايكروسوفت أوفيس 365 (Office 365) عربي وإنجليزي",
+    "summary": "حزمة مايكروسوفت أوفيس 365 السحابية الشاملة بأحدث التحديثات والميزات باللغتين العربية والإنجليزية.",
+    "description": "حزمة مايكروسوفت أوفيس 365 السحابية الشاملة بأحدث التحديثات والميزات باللغتين العربية والإنجليزية.",
+    "category": "حزم الأوفيس والإنتاجية",
+    "programType": "tutorial",
+    "typeLabel": "حزم الأوفيس المتطورة",
+    "tech": "Click-to-Run (C2R) Office Suite",
+    "badge": "عربي وإنجليزي",
+    "version": "مستقر",
+    "tags": [
+      "حزم الأوفيس والإنتاجية",
+      "شرح",
+      "عربي وإنجليزي"
+    ],
+    "image": "image/webp/office-aio.webp",
+    "imageFallback": "image/office-aio.png",
+    "features": [
+      "أحدث إصدارات Word و Excel و PowerPoint و Outlook",
+      "تكامل كامل مع خطوط وقوالب العمل للمكاتب الهندسية",
+      "تثبيت وتحديث صامت ونظيف"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://zyzoom.net/threads/424258/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/152790/",
+      "zyzoom": "https://zyzoom.net/threads/424258/"
+    },
+    "downloadUrl": "https://zyzoom.net/threads/424258/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "office-c2r-installer-suite",
+    "name": "أداة تثبيت وتنزيل إصدارات الأوفيس Office 2013-2024 C2R Install",
+    "title": "أداة تثبيت وتنزيل إصدارات الأوفيس Office 2013-2024 C2R Install",
+    "summary": "الأداة الموثوقة لاختيار وتنزيل أي حزمة أوفيس رسمية مباشرة من سيرفرات مايكروسوفت مع التثبيت الصامت والتفعيل المدمج.",
+    "description": "الأداة الموثوقة لاختيار وتنزيل أي حزمة أوفيس رسمية مباشرة من سيرفرات مايكروسوفت مع التثبيت الصامت والتفعيل المدمج.",
+    "category": "حزم الأوفيس والإنتاجية",
+    "programType": "tutorial",
+    "typeLabel": "أدوات تنزيل الأوفيس",
+    "tech": "C2R Deployment Engine",
+    "badge": "تنزيل وتثبيت أوفلاين",
+    "version": "2013",
+    "tags": [
+      "حزم الأوفيس والإنتاجية",
+      "شرح",
+      "تنزيل وتثبيت أوفلاين"
+    ],
+    "image": "image/webp/office-aio.webp",
+    "imageFallback": "image/office-aio.png",
+    "features": [
+      "دعم كافة حزم الأوفيس من 2013 وحتى 2024",
+      "تنزيل وتثبيت أي لغة مطلوبة (عربي، إنجليزي، فرنسي)",
+      "إنشاء ملفات تثبيت أوفلاين للاستخدام دون إنترنت"
+    ],
+    "source": "forum",
+    "githubUrl": null,
+    "forumUrl": "https://sharjahsoft.com/threads/93848/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/93848/",
+      "absba": "https://forum.absba.cc/threads/32055/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/93848/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "tg-pro3mer",
+    "name": "قناة البرامج الهندسية (Engineering programs)",
+    "username": "@pro3mer",
+    "link": "https://t.me/pro3mer",
+    "category": "برامج هندسية وكاد",
+    "badge": "القناة الهندسية الرسمية",
+    "icon": "fas fa-drafting-compass",
+    "description": "القناة المتخصصة بنشر أهم وأحدث البرامج الهندسية، إضافات AutoCAD، ليسبات حصر الكميات، وحزم التصميم المفعلة.",
+    "tags": [
+      "برامج هندسية وكاد"
+    ]
+  },
+  {
+    "id": "tg-alhlhli",
+    "name": "حساب وقناة م. عامر الحلحلي الرسمية",
+    "username": "@alhlhli",
+    "link": "https://t.me/alhlhli",
+    "category": "التواصل والإعلانات",
+    "badge": "الحساب المباشر",
+    "icon": "fab fa-telegram-plane",
+    "description": "المقر الرئيسي للتواصل المباشر مع م. عامر، متابعة التحديثات الحصرية، وطرح الاستفسارات الهندسية والبرمجية.",
+    "tags": [
+      "التواصل والإعلانات"
+    ]
+  },
+  {
+    "id": "tg-android-apps",
+    "name": "تطبيقات أندرويد مفعلة (Activated Android applications)",
+    "username": "@apk3mer",
+    "link": "https://t.me/apk3mer",
+    "category": "تطبيقات الهواتف",
+    "badge": "تطبيقات مدفوعة مجاناً",
+    "icon": "fab fa-android",
+    "description": "مكتبة متجددة لأهم تطبيقات الأندرويد الخدمية والإنتاجية والهندسية بنسخها المفعلة والبرو الخالية من الإعلانات.",
+    "tags": [
+      "تطبيقات الهواتف"
+    ]
+  },
+  {
+    "id": "tg-powerpoint-files",
+    "name": "ملفات باوربوينت مميزة (Distinctive PowerPoint files)",
+    "username": "@ppt3mer",
+    "link": "https://t.me/ppt3mer",
+    "category": "عروض تقديمية وتصاميم",
+    "badge": "قوالب احترافية",
+    "icon": "fas fa-file-powerpoint",
+    "description": "نماذج وقوالب عروض تقديمية PowerPoint هندسية وإدارية مصممة باحترافية لتقديم المشاريع والمناقصات.",
+    "tags": [
+      "عروض تقديمية وتصاميم"
+    ]
+  },
+  {
+    "id": "tg-holy-quran",
+    "name": "القرآن الكريم والمحتوى الإيماني (The Holy Quran)",
+    "username": "@quran3mer",
+    "link": "https://t.me/quran3mer",
+    "category": "إسلامي ودعوي",
+    "badge": "محتوى إيماني",
+    "icon": "fas fa-quran",
+    "description": "تفريغات ومقاطع قرآنية خاشعة ومشاريع إسلامية تقنية مثل مشغل وراديو القرآن ومحراب رمضان.",
+    "tags": [
+      "إسلامي ودعوي"
+    ]
+  },
+  {
+    "id": "tg-engineering-files",
+    "name": "ملفات ومخططات هندسية (Engineering files)",
+    "username": "@eng3mer",
+    "link": "https://t.me/eng3mer",
+    "category": "مكتبة المخططات",
+    "badge": "ملفات DWG و PDF",
+    "icon": "fas fa-folder-open",
+    "description": "مكتبة مشاريع وتفاصيل معمارية وإنشائية ومخططات أوتوكاد مفتوحة المصدر جاهزة للاستفادة منها.",
+    "tags": [
+      "مكتبة المخططات"
+    ]
+  },
+  {
+    "id": "tg-saudi-code",
+    "name": "الكود السعودي وتحديثاته (The Saudi code and its updates)",
+    "username": "@cod3mer",
+    "link": "https://t.me/cod3mer",
+    "category": "أكواد واشتراطات البناء",
+    "badge": "مرجع كود البناء",
+    "icon": "fas fa-book",
+    "description": "شروحات ومستندات كود البناء السعودي (SBC) وتحديثاته ومطابقة المخططات المعمارية والإنشائية.",
+    "tags": [
+      "أكواد واشتراطات البناء"
+    ]
+  },
+  {
+    "id": "tg-youtube-channel",
+    "name": "قناة اليوتيوب التعليمية (YouTube channel)",
+    "username": "@hlhli",
+    "link": "https://www.youtube.com/@hlhli?sub_confirmation=1",
+    "category": "شروحات مرئية",
+    "badge": "فيديو وشروحات",
+    "icon": "fab fa-youtube",
+    "description": "شروحات بالفيديو لكيفية استخدام وتثبيت الليسبات، إعدادات الأوتوكاد، وتعديل وتثبيت نسخ الويندوز وحلول المشاكل الهندسية.",
+    "tags": [
+      "شروحات مرئية"
+    ]
+  }
+]

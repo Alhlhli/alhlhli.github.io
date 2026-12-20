@@ -1,0 +1,358 @@
+{
+  "assets/amer_profile.jpg": {
+    "width": 1180,
+    "height": 1180
+  },
+  "assets/amer_profile-320.webp": {
+    "width": 320,
+    "height": 320
+  },
+  "assets/amer_profile-640.webp": {
+    "width": 640,
+    "height": 640
+  },
+  "image/webp/7zip.webp": {
+    "width": 496,
+    "height": 332
+  },
+  "image/7zip.png": {
+    "width": 496,
+    "height": 332
+  },
+  "image/webp/addon-autocad.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/addon-autocad.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/adobe-block.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/adobe-block.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/advanced-installer.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/advanced-installer.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/advanced-office-manager.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/advanced-office-manager.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/al3mer-suite.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/al3mer-suite.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/amer.webp": {
+    "width": 899,
+    "height": 1600
+  },
+  "image/amer.jpeg": {
+    "width": 899,
+    "height": 1600
+  },
+  "image/webp/apk-preview.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/apk-preview.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/autocad-2026.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/autocad-2026.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/camtasia.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/camtasia.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/d5-render.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/d5-render.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/desktop-icons.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/desktop-icons.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/ducklock.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/ducklock.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/enscape.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/enscape.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/foxit-editor.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/foxit-editor.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/foxit-translation.webp": {
+    "width": 1024,
+    "height": 392
+  },
+  "image/foxit-translation.png": {
+    "width": 1024,
+    "height": 392
+  },
+  "image/webp/fxsound.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/fxsound.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/handbrake.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/handbrake.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/hevc-pro.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/hevc-pro.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/inpaint.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/inpaint.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/kutools-excel.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/kutools-excel.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/lumion.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/lumion.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/mas-activator.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/mas-activator.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/material-tab.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/material-tab.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/mpc-be.webp": {
+    "width": 396,
+    "height": 424
+  },
+  "image/mpc-be.png": {
+    "width": 396,
+    "height": 424
+  },
+  "image/webp/oem-info.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/oem-info.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/office-aio.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/office-aio.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/offline-update.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/offline-update.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/passfab.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/passfab.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/pdf-xchange-editor.webp": {
+    "width": 1024,
+    "height": 269
+  },
+  "image/pdf-xchange-editor.png": {
+    "width": 1024,
+    "height": 269
+  },
+  "image/webp/phantom-pdf.webp": {
+    "width": 1024,
+    "height": 392
+  },
+  "image/phantom-pdf.png": {
+    "width": 1024,
+    "height": 392
+  },
+  "image/webp/primavera-p6.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/primavera-p6.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/priprinter.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/priprinter.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/revit.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/revit.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/sketchup-enscape.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/sketchup-enscape.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/start-menu.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/start-menu.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/temp-cleaner.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/temp-cleaner.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/verify-iso.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/verify-iso.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/vray.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/vray.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/whatsapp.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/whatsapp.png": {
+    "width": 800,
+    "height": 480
+  },
+  "image/webp/wifi-backup.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/wifi-backup.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/windows-editions.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "image/windows-editions.png": {
+    "width": 640,
+    "height": 360
+  },
+  "image/webp/winpe-boot.webp": {
+    "width": 800,
+    "height": 480
+  },
+  "image/winpe-boot.png": {
+    "width": 800,
+    "height": 480
+  }
+}

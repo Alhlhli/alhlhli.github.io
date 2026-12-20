@@ -1,0 +1,309 @@
+[
+  {
+    "id": "loc-pdf-xchange",
+    "name": "تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل",
+    "title": "تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل",
+    "originalName": "PDF-XChange Editor Plus & PRO - Arabic Edition",
+    "summary": "تعريب شامل ومتخصص لبرنامج PDF-XChange Editor Plus المعتمد لدى المهندسين لحساب المساحات والأبعاد على المخططات، مع تعريب كامل لأشرطة الأدوات ولوحات القياس والتعليقات وتصحيح اتجاه النصوص العربية.",
+    "description": "تعريب شامل ومتخصص لبرنامج PDF-XChange Editor Plus المعتمد لدى المهندسين لحساب المساحات والأبعاد على المخططات، مع تعريب كامل لأشرطة الأدوات ولوحات القياس والتعليقات وتصحيح اتجاه النصوص العربية.",
+    "category": "برامج PDF الهندسية",
+    "badge": "تعريب رسمي موثق 100%",
+    "badgeType": "success",
+    "version": "v10.x / v11.x Repack",
+    "tags": [
+      "برامج PDF الهندسية",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/pdf-xchange-editor.webp",
+    "imageFallback": "image/pdf-xchange-editor.png",
+    "officialProofUrl": "https://www.pdf-xchange.com/languages/pdf-xchange-editor",
+    "officialCredit": "المعرب المعتمد رسمياً في موقع شركة Tracker Software: Amer Alhlhli (ar-SA 94% / 100% Plugins)",
+    "features": [
+      "توثيق رسمي في موقع الشركة Tracker Software (Author: Amer Alhlhli)",
+      "تعريب مصطلحات القياس المعمارية وحساب المساحات والمحيطات بدقة تامة",
+      "تعريب إضافات OCR و PDF Optimizer و Read Out Loud بنسبة 100%",
+      "نسخة صامتة خفيفة مدمج بها التعريب والتفعيل تلقائياً"
+    ],
+    "installGuide": "قم بتثبيت النسخة الصامتة المدمجة أو استبدل ملف اللغة العربية داخل مجلد Languages في مسار تثبيت البرنامج.",
+    "forumUrl": "https://sharjahsoft.com/threads/165990/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/165990/",
+      "zyzoom": "https://zyzoom.net/threads/422634/",
+      "absba": "https://forum.absba.cc/threads/34631/"
+    },
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-phantom-pdf",
+    "name": "تعريب وتخصيص برنامج Foxit PhantomPDF الهندسي الشامل",
+    "title": "تعريب وتخصيص برنامج Foxit PhantomPDF الهندسي الشامل",
+    "originalName": "Foxit PhantomPDF Business & Editor - Arabic Localization",
+    "summary": "تعريب شامل ومتخصص لبرنامج Foxit PhantomPDF (PDF Editor) الرائد في قراءة وتحرير المستندات والمخططات الهندسية، مع تعريب كامل لكافة القوائم وأشرطة الأدوات، وإزالة إعلانات التتبع وخدمات الخلفية الثقيلة لتسريع فتح اللوحات والمخططات الكبيرة.",
+    "description": "تعريب شامل ومتخصص لبرنامج Foxit PhantomPDF (PDF Editor) الرائد في قراءة وتحرير المستندات والمخططات الهندسية، مع تعريب كامل لكافة القوائم وأشرطة الأدوات، وإزالة إعلانات التتبع وخدمات الخلفية الثقيلة لتسريع فتح اللوحات والمخططات الكبيرة.",
+    "category": "برامج PDF الهندسية",
+    "badge": "تعريب رسمي موثق",
+    "badgeType": "success",
+    "version": "Foxit PDF Reader & PhantomPDF v2026.1.1",
+    "tags": [
+      "برامج PDF الهندسية",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/foxit-translation.webp",
+    "imageFallback": "image/foxit-translation.png",
+    "officialProofUrl": "https://sharjahsoft.com/threads/236508/",
+    "officialCredit": "المعرب المعتمد رسمياً في منصة Foxit Translation Portal بحساب Alamer (م. عامر الحلحلي) - حزمة Arabic Package v2026.1.1.36485",
+    "features": [
+      "توثيق واعتماد رسمي عبر منصة Foxit Translation الرسمية بحساب Alamer",
+      "حزمة التعريب المعتمدة (Package: Arabic - PDF Reader / Editor v2026.1.1.36485)",
+      "تعريب شامل لكافة القوائم وأشرطة الأدوات ولوحات القياس والتعليقات المعمارية",
+      "دعم كامل وتصحيح لاتجاه النصوص العربية داخل ملفات ومخططات PDF",
+      "تجريد البرنامج من خدمات التتبع والإعلانات الخلفية لتسريع استجابة النظام",
+      "تثبيت صامت وتفعيل تلقائي مدمج مع دعم قراءة وتعديل المخططات بسرعة فائقة"
+    ],
+    "installGuide": "قم بتشغيل ملف التثبيت المخصص للنسخة المعربة والمخففة، أو استبدل ملف اللغة العربية داخل مجلد lang في مسار تثبيت البرنامج.",
+    "forumUrl": "https://sharjahsoft.com/threads/236508/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/236508/",
+      "absba": "https://forum.absba.cc/threads/46485/",
+      "zyzoom": "https://zyzoom.net/threads/422313/"
+    },
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-lumion",
+    "name": "تعريب برنامج الرندر والإظهار المعماري Lumion",
+    "title": "تعريب برنامج الرندر والإظهار المعماري Lumion",
+    "originalName": "Lumion 3D Architectural Visualization - Arabic Pack",
+    "summary": "حزمة تعريب حصرية ومبتكرة لبرنامج الرندر المعماري الأقوى عالمياً Lumion، صممت لتيسير العمل على المكاتب الهندسية ومصممي الديكور واللاندسكيب بتعريب خامات ومؤثرات وبيئات الإخراج.",
+    "description": "حزمة تعريب حصرية ومبتكرة لبرنامج الرندر المعماري الأقوى عالمياً Lumion، صممت لتيسير العمل على المكاتب الهندسية ومصممي الديكور واللاندسكيب بتعريب خامات ومؤثرات وبيئات الإخراج.",
+    "category": "الرندر والإظهار المعماري",
+    "badge": "حصري للمعماريين",
+    "badgeType": "primary",
+    "version": "Lumion 2024 / 2025",
+    "tags": [
+      "الرندر والإظهار المعماري",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/lumion.webp",
+    "imageFallback": "image/lumion.png",
+    "officialProofUrl": "https://forum.absba.cc/threads/18821/",
+    "officialCredit": "إعداد وتطوير م/عامر الحلحلي في منتديات المشاغب وقناة pro3mer",
+    "features": [
+      "تعريب مسميات وخصائص المواد والخامات المعمارية (Materials & Textures)",
+      "تعريب إعدادات الشمس والطقس والإضاءات الحركية وإعدادات الكاميرا الواقعية",
+      "تسهيل إخراج لقطات الرندر والفيديو السينمائي فائق الدقة 4K",
+      "تثبيت مباشر وسريع بنقل ملف اللغة العربية إلى مجلد البرنامج"
+    ],
+    "installGuide": "انسخ ملف التعريب المرفق وضعه في مجلد اللغات داخل مسار تثبيت Lumion، ثم اختر اللغة العربية من قائمة الإعدادات.",
+    "forumUrl": "https://forum.absba.cc/threads/18821/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/18821/"
+    },
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-d5-render",
+    "name": "تعريب برنامج الرندر الفوري المتطور D5 Render",
+    "title": "تعريب برنامج الرندر الفوري المتطور D5 Render",
+    "originalName": "D5 Render Real-Time Ray Tracing - Arabic Pack",
+    "summary": "تعريب واجهة ومحرك الرندر اللحظي الحديث D5 Render المعتمد على تتبع الأشعة والذكاء الاصطناعي، متوافق مع ملفات SketchUp و 3ds Max و Revit لتجربة تصميم سلسة باللغة العربية.",
+    "description": "تعريب واجهة ومحرك الرندر اللحظي الحديث D5 Render المعتمد على تتبع الأشعة والذكاء الاصطناعي، متوافق مع ملفات SketchUp و 3ds Max و Revit لتجربة تصميم سلسة باللغة العربية.",
+    "category": "الرندر والإظهار المعماري",
+    "badge": "رندر بالذكاء الاصطناعي",
+    "badgeType": "warning",
+    "version": "D5 Render Latest Build",
+    "tags": [
+      "الرندر والإظهار المعماري",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/d5-render.webp",
+    "imageFallback": "image/d5-render.png",
+    "officialProofUrl": "https://t.me/pro3mer",
+    "officialCredit": "تعريب حصري لمحرك الرندر اللحظي D5 Render عبر قناة pro3mer",
+    "features": [
+      "تعريب شريط الأدوات الرئيسي وقوائم استيراد ومزامنة المخططات",
+      "تعريب مصطلحات تتبع الأشعة (Ray Tracing) وخصائص خامات PBR",
+      "تسهيل التحكم بأدوات الذكاء الاصطناعي المدمجة AI Atmosphere & Enhancer",
+      "واجهة عربية مريحة للعين وتدعم دقة العرض العالية 4K و 8K"
+    ],
+    "installGuide": "قم بفك ضغط ملف التعريب ونسخه إلى مسار D5 Render ثم أعد تشغيل البرنامج ليتم تفعيل الواجهة العربية تلقائياً.",
+    "forumUrl": null,
+    "forums": null,
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-camtasia",
+    "name": "تعريب برنامج تصوير الشاشة والمونتاج Camtasia Studio",
+    "title": "تعريب برنامج تصوير الشاشة والمونتاج Camtasia Studio",
+    "originalName": "TechSmith Camtasia Studio - Arabic Localization",
+    "summary": "تعريب متكامل لبرنامج Camtasia Studio الرائد في تسجيل الشاشة وإنتاج الشروحات المرئية، مدمج مع ابتكار التفعيل والتحديث التلقائي الخالي من العلامة المائية المزعجة.",
+    "description": "تعريب متكامل لبرنامج Camtasia Studio الرائد في تسجيل الشاشة وإنتاج الشروحات المرئية، مدمج مع ابتكار التفعيل والتحديث التلقائي الخالي من العلامة المائية المزعجة.",
+    "category": "المونتاج وتصوير الشاشة",
+    "badge": "تحديث وتفعيل تلقائي",
+    "badgeType": "success",
+    "version": "Camtasia Latest Build",
+    "tags": [
+      "المونتاج وتصوير الشاشة",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/camtasia.webp",
+    "imageFallback": "image/camtasia.png",
+    "officialProofUrl": "https://sharjahsoft.com/threads/243388/",
+    "officialCredit": "ابتكار التفعيل التلقائي والتعريب الكامل م/عامر (الشارقة سوفت والمشاغب)",
+    "features": [
+      "تعريب الخط الزمني (Timeline) وأدوات قص ودمج الفيديوهات",
+      "تعريب مكتبة التأثيرات البصرية والانتقالات وحركات المؤشر الذكية",
+      "دعم تصدير الشروحات الهندسية والتعليمية بدقة 4K فائقة الوضوح",
+      "مدمج مع سكربت التحديث والتفعيل الصامت الحصري بدون كراكات"
+    ],
+    "installGuide": "قم بتشغيل ملف التثبيت المخصص، حيث يقوم بحقن التعريب وتفعيل البرنامج في خطوة واحدة صامتة.",
+    "forumUrl": "https://sharjahsoft.com/threads/243388/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/243388/",
+      "absba": "https://forum.absba.cc/threads/46797/",
+      "zyzoom": "https://zyzoom.net/threads/422478/"
+    },
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-7zip",
+    "name": "تعريب وتخصيص عملاق الضغط 7-Zip بنسخة مميزة وأيقونات عصرية",
+    "title": "تعريب وتخصيص عملاق الضغط 7-Zip بنسخة مميزة وأيقونات عصرية",
+    "originalName": "7-Zip Custom Arabic & Modern Theme Edition",
+    "summary": "إصدار معدل ومعرب بدقة من برنامج إدارة الملفات المضغوطة الشهير 7-Zip، مجهز بأيقونات ويندوز 11 العصرية وتصحيح مصطلحات الترجمة العربية ودعم فك كافة الصيغ المعقدة.",
+    "description": "إصدار معدل ومعرب بدقة من برنامج إدارة الملفات المضغوطة الشهير 7-Zip، مجهز بأيقونات ويندوز 11 العصرية وتصحيح مصطلحات الترجمة العربية ودعم فك كافة الصيغ المعقدة.",
+    "category": "أدوات النظام والأمن",
+    "badge": "معرب معتمد 100%",
+    "badgeType": "primary",
+    "version": "7-Zip v25.01 Custom x64",
+    "tags": [
+      "أدوات النظام والأمن",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/7zip.webp",
+    "imageFallback": "image/7zip.png",
+    "officialProofUrl": "https://t.me/pro3mer",
+    "officialCredit": "المترجم المعتمد داخل إعدادات البرنامج: Amer Alhlhli (ar: 444/444 = 100%)",
+    "features": [
+      "اعتماد رسمي داخل نافذة خيارات البرنامج: 25.01: Amer Alhlhli (عامر الحلحلي)",
+      "اكتمال التعريب بنسبة 100% (444 / 444 جملة ومصطلح)",
+      "استبدال الأيقونات القديمة بأيقونات ويندوز 11 المودرن الفائقة الأناقة",
+      "تثبيت صامت بنقرة واحدة وتكامل مع كليك يمين"
+    ],
+    "installGuide": "تثبيت بنقرة واحدة يقوم بتحديث ملفات اللغة وتطبيق ثيم الأيقونات الحديث تلقائياً في ثوانٍ.",
+    "forumUrl": null,
+    "forums": null,
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-mpc-be",
+    "name": "تعريب وتخصيص مشغل الوسائط الخفيف MPC-BE للكمبيوتر",
+    "title": "تعريب وتخصيص مشغل الوسائط الخفيف MPC-BE للكمبيوتر",
+    "originalName": "Media Player Classic Black Edition (MPC-BE) Arabic",
+    "summary": "مشغل الوسائط الخفيف MPC-BE بواجهة عربية كاملة، معدل ومحسن لتشغيل الفيديوهات الهندسية والشروحات والتسجيلات بدون تقطيع وبأعلى جودة صوتية وصورية.",
+    "description": "مشغل الوسائط الخفيف MPC-BE بواجهة عربية كاملة، معدل ومحسن لتشغيل الفيديوهات الهندسية والشروحات والتسجيلات بدون تقطيع وبأعلى جودة صوتية وصورية.",
+    "category": "مشغلات الميديا والصوتيات",
+    "badge": "مترجم رسمي معتمد",
+    "badgeType": "success",
+    "version": "MPC-BE v1.9.1 Custom Build",
+    "tags": [
+      "مشغلات الميديا والصوتيات",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/mpc-be.webp",
+    "imageFallback": "image/mpc-be.png",
+    "officialProofUrl": "https://t.me/pro3mer",
+    "officialCredit": "المترجم الرسمي في قائمة Authors وحول البرنامج: Amer Alhlhli (Al3mer) / م. عامر عبده الحلحلي",
+    "features": [
+      "اعتماد وتوثيق رسمي داخل نافذة حول البرنامج: م. عامر عبده الحلحلي (Amer Alhlhli)",
+      "تعريب شامل لكافة القوائم، خيارات الفلاتر، ومحسنات جودة العرض والصوت",
+      "مدمج معه أحدث حزم الكوديكس المحدثة لتشغيل كافة الصيغ النادرة",
+      "مظهر مخصص Dark Mode خفيف على المعالج والرام"
+    ],
+    "installGuide": "قم بتشغيل ملف الإعداد التلقائي لاختيار الواجهة العربية مسبقاً وتعيين MPC-BE كمشغل افتراضي.",
+    "forumUrl": "https://sharjahsoft.com/threads/179201/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/179201/",
+      "zyzoom": "https://zyzoom.net/threads/427595/"
+    },
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-ducklock",
+    "name": "تعريب برنامج حماية وتشفير المجلدات DuckLock",
+    "title": "تعريب برنامج حماية وتشفير المجلدات DuckLock",
+    "originalName": "DuckLock Folder Locker & Encryption - Arabic Translation",
+    "summary": "تعريب برنامج DuckLock الذكي لقفل وتشفير المجلدات والملفات الشخصية والهندسية بكلمة مرور بنقرة واحدة، لتوفير أقصى درجات الخصوصية وحماية بيانات العمل المكتبي.",
+    "description": "تعريب برنامج DuckLock الذكي لقفل وتشفير المجلدات والملفات الشخصية والهندسية بكلمة مرور بنقرة واحدة، لتوفير أقصى درجات الخصوصية وحماية بيانات العمل المكتبي.",
+    "category": "أدوات النظام والأمن",
+    "badge": "حماية وخصوصية تامة",
+    "badgeType": "danger",
+    "version": "DuckLock Arabic Edition",
+    "tags": [
+      "أدوات النظام والأمن",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/ducklock.webp",
+    "imageFallback": "image/ducklock.png",
+    "officialProofUrl": "https://t.me/pro3mer",
+    "officialCredit": "تعريب كامل للأداة وقوائم التشفير م/عامر الحلحلي",
+    "features": [
+      "تعريب كامل للواجهة الرئيسية ورسائل التنبيه والتعليمات الأمنية",
+      "إغلاق وقفل المجلدات برقم سري بنقرة واحدة وبسرعة فائقة",
+      "حماية الملفات الحساسة والمخططات الهندسية من العبث أو الاطلاع غير المصرح",
+      "برنامج فائق الخفة بدون استهلاك للذاكرة وبدون الحاجة لخدمات خلفية مستمرة"
+    ],
+    "installGuide": "استبدل ملف اللغة داخل مجلد البرنامج بالملف المعرب المرفق ليظهر البرنامج بالكامل باللغة العربية.",
+    "forumUrl": null,
+    "forums": null,
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "loc-fxsound",
+    "name": "تعريب برنامج مضخم الصوت الشهير FxSound",
+    "title": "تعريب برنامج مضخم الصوت الشهير FxSound",
+    "originalName": "FxSound Audio Enhancer Arabic Pack",
+    "summary": "ملفات التعريب الرسمية المعتمدة لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت.",
+    "description": "ملفات التعريب الرسمية المعتمدة لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت.",
+    "category": "مشغلات الميديا والصوتيات",
+    "badge": "مشروع GitHub معتمد",
+    "badgeType": "primary",
+    "version": "FxSound Arabic Edition",
+    "tags": [
+      "مشغلات الميديا والصوتيات",
+      "تعريب رسمي موثق"
+    ],
+    "image": "image/webp/fxsound.webp",
+    "imageFallback": "image/fxsound.png",
+    "officialProofUrl": "https://github.com/Alhlhli/Resources",
+    "officialCredit": "مستودع التعريب الرسمي على GitHub: github.com/Alhlhli/Resources",
+    "features": [
+      "مستودع رسمي مفتوح المصدر على GitHub (Alhlhli/Resources)",
+      "تعريب كافة أوضاع الصوت المسبقة (أفلام، ألعاب، موسيقى، محادثات)",
+      "تعريب مؤشرات التحكم بالجهير والوضوح والعمق المحيطي ومضخم الصوت",
+      "تثبيت تلقائي سلس بدون مشاكل تشفير الحروف العربية"
+    ],
+    "installGuide": "انسخ ملف التعريب إلى مسار تثبيت FxSound وأعد تشغيل الأداة للاستمتاع بالواجهة العربية.",
+    "forumUrl": null,
+    "forums": null,
+    "downloadUrl": "https://t.me/pro3mer",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  }
+]

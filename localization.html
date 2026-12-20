@@ -1,163 +1,524 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>تعريب البرمجيات وتطوير الأدوات | م. عامر الحلحلي</title>
-  
-  <meta name="description" content="مكتبة البرامج المعربة والمخصصة للمهندس عامر الحلحلي - تعريب برامج PDF-XChange, Lumion, D5 Render, Camtasia, 7-Zip, MPC-BE, DuckLock لدعم المستخدم والمهندس العربي.">
-  <meta name="keywords" content="تعريب البرامج, عامر الحلحلي, تعريب Lumion, تعريب D5 Render, تعريب PDF-XChange, تعريب Camtasia, تعريب 7zip, تعريب mpc-be, تعريب ducklock">
+  <title>تعريب البرمجيات العالمية وتخصيصها | م. عامر الحلحلي</title>
+  <meta name="description" content="مكتبة 9 برامج عالمية معربة بدقة مصطلحات هندسية: PDF-XChange وFoxit PhantomPDF وLumion وD5 Render وCamtasia و7-Zip وMPC-BE وDuckLock وFxSound.">
+  <meta name="keywords" content="تعريب البرامج, تعريب PDF-XChange, تعريب Lumion, تعريب D5 Render, تعريب Camtasia, تعريب 7-Zip, عامر الحلحلي">
+  <meta name="author" content="م. عامر الحلحلي (Amer Al-Hlhli)">
+  <meta name="theme-color" content="#0c1118" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f9ff" media="(prefers-color-scheme: light)">
   <link rel="canonical" href="https://alhlhli.github.io/localization.html">
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="م. عامر الحلحلي | AL3MER">
+  <meta property="og:url" content="https://alhlhli.github.io/localization.html">
+  <meta property="og:title" content="تعريب البرمجيات العالمية وتخصيصها | م. عامر الحلحلي">
+  <meta property="og:description" content="مكتبة 9 برامج عالمية معربة بدقة مصطلحات هندسية: PDF-XChange وFoxit PhantomPDF وLumion وD5 Render وCamtasia و7-Zip وMPC-BE وDuckLock وFxSound.">
+  <meta property="og:image" content="https://alhlhli.github.io/assets/og/og-localization.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تعريب البرمجيات العالمية وتخصيصها | م. عامر الحلحلي">
+  <meta name="twitter:description" content="مكتبة 9 برامج عالمية معربة بدقة مصطلحات هندسية: PDF-XChange وFoxit PhantomPDF وLumion وD5 Render وCamtasia و7-Zip وMPC-BE وDuckLock وFxSound.">
+  <meta name="twitter:image" content="https://alhlhli.github.io/assets/og/og-localization.png">
 
-  <!-- الهيدر الموحد -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+  <!-- Preload critical Arabic variable fonts -->
+  <link rel="preload" href="assets/fonts/readex-pro-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Prevent theme & language direction flash before paint -->
+  <script>
+    (function(){try{var t=localStorage.getItem('alhlhli-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);var l=localStorage.getItem('alhlhli-lang');if(l==='en'){document.documentElement.setAttribute('lang','en');document.documentElement.setAttribute('dir','ltr');}}catch(e){}})();
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/studio.css">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alhlhli.github.io/#website","url":"https://alhlhli.github.io/","name":"م. عامر الحلحلي | AL3MER","inLanguage":"ar","publisher":{"@id":"https://alhlhli.github.io/#person"}},{"@type":"Person","@id":"https://alhlhli.github.io/#person","name":"م. عامر الحلحلي","alternateName":["عامر عبده محمد عامر الحلحلي","Amer Al-Hlhli","AL3MER","pro3mer"],"jobTitle":"مهندس معماري أول ومدير مشاريع ومدير المكتب الفني","url":"https://alhlhli.github.io/","image":"https://alhlhli.github.io/assets/amer_profile.jpg","email":"mailto:alhlhli@gmail.com","telephone":"+966 504667646","sameAs":["https://github.com/alhlhli","https://www.youtube.com/@hlhli","https://t.me/pro3mer","https://t.me/alhlhli","https://wa.me/966504667646"],"memberOf":[{"@type":"Organization","name":"الهيئة السعودية للمهندسين","identifier":"422384"},{"@type":"Organization","name":"نقابة المهندسين اليمنيين"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"جامعة صنعاء"},{"@type":"CollegeOrUniversity","name":"جامعة العلوم والتكنولوجيا"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل توجد تعريبات معتمدة رسميًا من الشركات المطورة؟","acceptedAnswer":{"@type":"Answer","text":"نعم، بعض المشاريع مثل PDF-XChange Editor تتضمن روابط توثيق رسمية مباشرة من موقع الشركة المطورة وتظهر داخل البطاقة بشارة «إثبات رسمي»."}},{"@type":"Question","name":"كيف أطلب تعريب برنامج جديد؟","acceptedAnswer":{"@type":"Answer","text":"يمكنك مراسلتي عبر قناة البرامج @pro3mer أو واتساب مباشر لاقتراح أي برنامج هندسي أو تقني يحتاج إلى تعريب."}}]}]}</script>
+</head>
+<body data-page="localization">
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">تخطَّ إلى المحتوى الرئيسي</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo-area">
-        <div class="logo-badge">AH</div>
-        <div class="logo-text">
-          <span class="logo-title">م. عامر الحلحلي</span>
-          <span class="logo-subtitle">Amer Al-Hlhli</span>
-        </div>
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="العودة إلى الرئيسية — م. عامر الحلحلي">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M3 42V16L23 4v38h-6V15l-8 5v22zm24-38 18 12v26h-6V20l-6-4v26h-6z"/><path d="M8 30l12-7v7L8 37zm22-7 12 7v7l-12-7z"/></svg></span>
+        <span class="brand-copy">
+          <span class="brand-title" data-i18n="brand.name">م. عامر الحلحلي</span>
+          <span class="brand-sub" data-i18n="brand.sub">AL3MER / pro3mer</span>
+        </span>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a>
-        <a href="engineering.html" class="nav-link"><i class="fas fa-building"></i> المشاريع الهندسية</a>
-        <a href="islamic.html" class="nav-link"><i class="fas fa-quran"></i> صفحات إسلامية</a>
-        <a href="lisps.html" class="nav-link"><i class="fas fa-drafting-compass"></i> ليسبات كاد</a>
-        <a href="windows.html" class="nav-link"><i class="fab fa-windows"></i> نسخ الويندوز</a>
-        <a href="programs.html" class="nav-link"><i class="fas fa-laptop-code"></i> البرامج والمشاريع</a>
-        <a href="localization.html" class="nav-link active"><i class="fas fa-language"></i> تعريب البرامج</a>
-        <a href="telegram.html" class="nav-link"><i class="fab fa-telegram-plane"></i> قنوات التليجرام</a>
-        <a href="articles.html" class="nav-link"><i class="fas fa-newspaper"></i> المقالات</a>
-        <a href="youtube.html" class="nav-link"><i class="fab fa-youtube"></i> شروحات اليوتيوب</a>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></a>
+        <a href="engineering.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></a>
+        <a href="lisps.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></a>
+        <a href="windows.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></a>
+        <a href="programs.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></a>
+        <button type="button" class="nav-link more-trigger" popovertarget="nav-more-popover" aria-haspopup="true">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layers"></use></svg><span data-i18n="nav.more">المزيد</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg>
+        </button>
       </nav>
 
-      <div class="nav-actions">
-        <button id="themeToggleBtn" class="btn-icon" title="تبديل المظهر" aria-label="تبديل المظهر">
-          <i class="fas fa-sun"></i>
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="btn lang-pill" data-lang-toggle aria-label="Switch language to English" aria-pressed="false" title="English (LTR)">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span class="lang-label">EN</span>
         </button>
-        <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener" class="btn-icon" title="قناة اليوتيوب @hlhli" aria-label="يوتيوب">
-          <i class="fab fa-youtube" style="color:#ff0000;"></i>
-        </a>
-        <a href="https://t.me/pro3mer" target="_blank" rel="noopener" class="btn btn-telegram btn-sm">
-          <i class="fab fa-telegram-plane"></i> قناة pro3mer
-        </a>
-        <button id="mobileMenuToggle" class="btn-icon mobile-menu-toggle" aria-label="القائمة">
-          <i class="fas fa-bars"></i>
+        <button type="button" id="theme-toggle" class="btn theme-pill" aria-label="تبديل المظهر" aria-pressed="false" title="تبديل المظهر">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg><span class="theme-label">فاتح</span>
+        </button>
+        <button type="button" class="btn btn-ghost btn-icon" data-open-search aria-label="بحث شامل في الموقع" title="بحث (/)">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+        </button>
+        <button type="button" class="btn btn-ghost btn-icon menu-trigger" popovertarget="mobile-nav-popover" aria-label="فتح قائمة الأقسام" title="القائمة">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- الترويسة الرئيسية -->
-  <section class="section-wrapper" style="padding: 2.5rem 0 1.5rem;">
-    <div class="container">
-      <div style="text-align: center; max-width: 850px; margin: 0 auto 2rem;">
-        <span class="hero-tag"><i class="fas fa-language"></i> تعريب وتطوير وتخصيص البرمجيات العالمية للمستخدم العربي</span>
-        <h1 style="font-size: 2.4rem; font-weight: 900; margin: 0.5rem 0 1rem; color: var(--text-main);">
-          مكتبة البرامج المعربة والمطورة
-        </h1>
-        <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.8;">
-          مجموعة متخصصة من أشهر البرمجيات العالمية في مجالات الهندسة، الرندر المعماري، المونتاج، إدارة الملفات، وصيانة النظام بعد تعريب واجهاتها بالكامل، تصحيح مصطلحاتها التقنية، وتكييفها لخدمة المهندس والمستخدم العربي.
-        </p>
-      </div>
+  <div id="nav-more-popover" class="popover-panel popover-more" popover>
+    <div class="popover-title" data-i18n="nav.moreTitle">أقسام إضافية</div>
+    <nav class="popover-list" aria-label="أقسام إضافية">
+      <a href="localization.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
+      <a href="islamic.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
+      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
+      <a href="articles.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
+      <a href="youtube.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    </nav>
+  </div>
 
-      <!-- نبذة عن أهداف التعريب التقني -->
-      <div class="contact-box" style="margin-bottom: 2.5rem; text-align: right; padding: 1.5rem 2rem;">
-        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
-          <div>
-            <h4 style="color: var(--accent-cyan); margin-bottom: 0.25rem;">
-              <i class="fas fa-globe-asia"></i> رسالة تعريب البرمجيات
-            </h4>
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin: 0; line-height: 1.7;">
-              نهدف لكسر حاجز اللغة في البرامج المعقدة (مثل محركات الرندر وأدوات المخططات) وتقديم تجربة استخدام عربية سلسة مع الحفاظ على دقة المصطلحات الهندسية والمعمارية المعتمدة عالمياً.
-            </p>
-          </div>
-          <a href="https://t.me/pro3mer" target="_blank" rel="noopener" class="btn btn-telegram btn-sm">
-            <i class="fab fa-telegram-plane"></i> طلب تعريب برنامج جديد عبر @pro3mer
-          </a>
-        </div>
-      </div>
-
-      <!-- شريط البحث والفلترة -->
-      <div class="toolbar-wrapper" style="margin-bottom: 2rem;">
-        <div class="search-box">
-          <i class="fas fa-search"></i>
-          <input type="text" id="pageSearchInput" class="search-input" placeholder="ابحث في البرامج المعربة (مثلاً: PDF-XChange, Phantom PDF, Lumion, D5, Camtasia, 7-Zip, MPC-BE, DuckLock)..." autocomplete="off">
-        </div>
-
-        <div class="filter-pills">
-          <button class="filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> كافة البرامج المعربة</button>
-          <button class="filter-btn" data-filter="رندر,معمار,lumion,d5"><i class="fas fa-cube"></i> الرندر والتصميم (Lumion / D5)</button>
-          <button class="filter-btn" data-filter="pdf,xchange,phantom,foxit"><i class="fas fa-file-pdf"></i> أدوات PDF والقياس (XChange / Phantom)</button>
-          <button class="filter-btn" data-filter="مونتاج,camtasia,شاشة"><i class="fas fa-video"></i> المونتاج والشروحات (Camtasia)</button>
-          <button class="filter-btn" data-filter="نظام,7zip,ducklock,حماية,أمن"><i class="fas fa-shield-alt"></i> النظام والأمن (7-Zip / DuckLock)</button>
-          <button class="filter-btn" data-filter="ميديا,صوت,mpc,fxsound"><i class="fas fa-headphones"></i> الميديا والصوتيات (MPC-BE / FxSound)</button>
-        </div>
-      </div>
-
-      <!-- شبكة عرض البرامج المعربة -->
-      <div id="localizationFullGrid" class="cards-grid">
-        <!-- يتم الحقن تلقائياً عبر app.js -->
-      </div>
-      <div class="no-results" style="display:none;"><i class="fas fa-search"></i><h3>لم يتم العثور على أي برنامج معرب يطابق بحثك</h3></div>
-
-      <!-- بانر التواصل للحصول على ملفات التعريب الحصرية -->
-      <div class="contact-box" style="margin-top: 3.5rem; text-align: center;">
-        <h3 style="color: var(--accent-cyan); font-size: 1.4rem; margin-bottom: 0.5rem;">
-          <i class="fas fa-download"></i> هل تحتاج إلى ملف تعريب أو تحديث لإصدار جديد؟
-        </h3>
-        <p style="color: var(--text-muted); max-width: 700px; margin: 0 auto 1.5rem; font-size: 0.95rem; line-height: 1.8;">
-          يتم نشر وتحديث ملفات وحزم التعريب للبرمجيات وإصداراتها الجديدة باستمرار عبر قناة التليجرام الرسمية للبرامج الهندسية <strong>@pro3mer</strong>.
-        </p>
-        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-          <a href="https://t.me/pro3mer" target="_blank" rel="noopener" class="btn btn-telegram">
-            <i class="fab fa-telegram-plane"></i> متابعة التحديثات على قناة @pro3mer
-          </a>
-          <a href="https://wa.me/966504667646?text=استفسار_عن_تعريب_البرامج" target="_blank" rel="noopener" class="btn btn-outline">
-            <i class="fab fa-whatsapp"></i> تواصل مع المطور عبر واتساب
-          </a>
-        </div>
-      </div>
-
+  <div id="mobile-nav-popover" class="popover-panel" popover>
+    <div class="popover-controls">
+      <button type="button" class="btn theme-pill" data-theme-toggle aria-label="تبديل المظهر" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg><span class="theme-label" style="display:inline;">فاتح</span>
+      </button>
+      <button type="button" class="btn lang-pill" data-lang-toggle aria-label="Switch language to English" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span class="lang-label">EN</span>
+      </button>
     </div>
-  </section>
+    <div class="popover-title" data-i18n="nav.mobileTitle">جميع أقسام الموقع</div>
+    <nav class="popover-list" aria-label="قائمة الجوال">
+      <a href="index.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></span></a>
+      <a href="engineering.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></span></a>
+      <a href="lisps.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></span></a>
+      <a href="windows.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></span></a>
+      <a href="programs.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></span></a>
+      <a href="localization.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
+      <a href="islamic.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
+      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
+      <a href="articles.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
+      <a href="youtube.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    </nav>
+  </div>
 
-  <!-- الفوتر -->
+  <main id="main-content">
+    
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="مسار التنقل"><a href="index.html" data-i18n="nav.index">الرئيسية</a><span>/</span><span data-i18n="nav.localization">تعريب البرامج</span></nav>
+        <span class="badge badge-success"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="loc.badge">9 برامج معربة</span></span>
+        <h1 data-i18n="loc.title">مكتبة البرامج العالمية المعربة والمطورة</h1>
+        <p class="lead" data-i18n="loc.lead">تعريب واجهات أشهر برامج الرندر المعماري وملفات PDF والمونتاج والضغط والصوتيات مع الحفاظ على دقة المصطلح الهندسي والتقني.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stack-lg">
+        <div class="toolbar">
+          <div class="search-field">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+            <input type="search" id="catalog-search" class="search-input" placeholder="ابحث في البرامج المعربة (PDF-XChange, Lumion, D5, Camtasia, 7-Zip, MPC-BE)..." data-i18n-placeholder="loc.searchPh">
+          </div>
+          <div class="filter-bar" role="group" aria-label="تصفية البرامج المعربة">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">كافة البرامج (9)</button>
+            <button type="button" class="filter-pill" data-filter="رندر,معمار,lumion,d5" aria-pressed="false">الرندر (Lumion / D5)</button>
+            <button type="button" class="filter-pill" data-filter="pdf,xchange,phantom,foxit" aria-pressed="false">أدوات PDF</button>
+            <button type="button" class="filter-pill" data-filter="مونتاج,camtasia" aria-pressed="false">المونتاج</button>
+            <button type="button" class="filter-pill" data-filter="نظام,7zip,ducklock,حماية" aria-pressed="false">النظام والأمن</button>
+            <button type="button" class="filter-pill" data-filter="ميديا,صوت,mpc,fxsound" aria-pressed="false">الميديا والصوتيات</button>
+          </div>
+          <p id="catalog-count" class="results-count" aria-live="polite">عرض 9 من أصل 9</p>
+        </div>
+
+        <h2 class="sr-only">قائمة البرامج المعربة</h2>
+        <div class="catalog-grid" data-catalog="localization" data-json="data/localization.json">
+          
+      <div class="card-slot" data-item data-tags="برامج pdf الهندسية|تعريب رسمي موثق" data-search="تعريب برنامج pdf-xchange editor plus الهندسي الشامل تعريب برنامج pdf-xchange editor plus الهندسي الشامل تعريب شامل ومتخصص لبرنامج pdf-xchange editor plus المعتمد لدى المهندسين لحساب المساحات والأبعاد على المخططات، مع تعريب كامل لأشرطة الأدوات ولوحات القياس والتعليقات وتصحيح اتجاه النصوص العربية. تعريب شامل ومتخصص لبرنامج pdf-xchange editor plus المعتمد لدى المهندسين لحساب المساحات والأبعاد على المخططات، مع تعريب كامل لأشرطة الأدوات ولوحات القياس والتعليقات وتصحيح اتجاه النصوص العربية. برامج pdf الهندسية pdf-xchange editor plus &amp; pro - arabic edition برامج pdf الهندسية تعريب رسمي موثق" id="loc-pdf-xchange">
+        <article class="card interactive-card">
+          <a href="image/webp/pdf-xchange-editor.webp" class="card-media" data-open-image="image/webp/pdf-xchange-editor.webp" data-image-title="تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل" data-image-proof="https://www.pdf-xchange.com/languages/pdf-xchange-editor"><img src="image/webp/pdf-xchange-editor.webp" alt="تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل" width="1024" height="269" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">تعريب رسمي موثق 100%</span>
+              <span class="badge badge-neutral">برامج PDF الهندسية</span>
+            </div>
+            <h3 class="card-title">تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل</h3>
+            <p class="card-subtitle mono">PDF-XChange Editor Plus &amp; PRO - Arabic Edition • v10.x / v11.x Repack</p>
+            <div class="callout callout-success small">المعرب المعتمد رسمياً في موقع شركة Tracker Software: Amer Alhlhli (ar-SA 94% / 100% Plugins)</div>
+            <p class="card-desc">تعريب شامل ومتخصص لبرنامج PDF-XChange Editor Plus المعتمد لدى المهندسين لحساب المساحات والأبعاد على المخططات، مع تعريب كامل لأشرطة الأدوات ولوحات القياس والتعليقات وتصحيح اتجاه النصوص العربية.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>توثيق رسمي في موقع الشركة Tracker Software (Author: Amer Alhlhli)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب مصطلحات القياس المعمارية وحساب المساحات والمحيطات بدقة تامة</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب إضافات OCR و PDF Optimizer و Read Out Loud بنسبة 100%</span></li></ul>
+            <div class="card-actions">
+              <a href="https://www.pdf-xchange.com/languages/pdf-xchange-editor" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-loc-loc-pdf-xchange"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-loc-loc-pdf-xchange" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/165990/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/34631/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422634/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="برامج pdf الهندسية|تعريب رسمي موثق" data-search="تعريب وتخصيص برنامج foxit phantompdf الهندسي الشامل تعريب وتخصيص برنامج foxit phantompdf الهندسي الشامل تعريب شامل ومتخصص لبرنامج foxit phantompdf (pdf editor) الرائد في قراءة وتحرير المستندات والمخططات الهندسية، مع تعريب كامل لكافة القوائم وأشرطة الأدوات، وإزالة إعلانات التتبع وخدمات الخلفية الثقيلة لتسريع فتح اللوحات والمخططات الكبيرة. تعريب شامل ومتخصص لبرنامج foxit phantompdf (pdf editor) الرائد في قراءة وتحرير المستندات والمخططات الهندسية، مع تعريب كامل لكافة القوائم وأشرطة الأدوات، وإزالة إعلانات التتبع وخدمات الخلفية الثقيلة لتسريع فتح اللوحات والمخططات الكبيرة. برامج pdf الهندسية foxit phantompdf business &amp; editor - arabic localization برامج pdf الهندسية تعريب رسمي موثق" id="loc-phantom-pdf">
+        <article class="card interactive-card">
+          <a href="image/webp/foxit-translation.webp" class="card-media" data-open-image="image/webp/foxit-translation.webp" data-image-title="تعريب وتخصيص برنامج Foxit PhantomPDF الهندسي الشامل" data-image-proof="https://sharjahsoft.com/threads/236508/"><img src="image/webp/foxit-translation.webp" alt="تعريب وتخصيص برنامج Foxit PhantomPDF الهندسي الشامل" width="1024" height="392" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">تعريب رسمي موثق</span>
+              <span class="badge badge-neutral">برامج PDF الهندسية</span>
+            </div>
+            <h3 class="card-title">تعريب وتخصيص برنامج Foxit PhantomPDF الهندسي الشامل</h3>
+            <p class="card-subtitle mono">Foxit PhantomPDF Business &amp; Editor - Arabic Localization • Foxit PDF Reader &amp; PhantomPDF v2026.1.1</p>
+            <div class="callout callout-success small">المعرب المعتمد رسمياً في منصة Foxit Translation Portal بحساب Alamer (م. عامر الحلحلي) - حزمة Arabic Package v2026.1.1.36485</div>
+            <p class="card-desc">تعريب شامل ومتخصص لبرنامج Foxit PhantomPDF (PDF Editor) الرائد في قراءة وتحرير المستندات والمخططات الهندسية، مع تعريب كامل لكافة القوائم وأشرطة الأدوات، وإزالة إعلانات التتبع وخدمات الخلفية الثقيلة لتسريع فتح اللوحات والمخططات الكبيرة.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>توثيق واعتماد رسمي عبر منصة Foxit Translation الرسمية بحساب Alamer</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>حزمة التعريب المعتمدة (Package: Arabic - PDF Reader / Editor v2026.1.1.36485)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب شامل لكافة القوائم وأشرطة الأدوات ولوحات القياس والتعليقات المعمارية</span></li></ul>
+            <div class="card-actions">
+              <a href="https://sharjahsoft.com/threads/236508/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-loc-loc-phantom-pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-loc-loc-phantom-pdf" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/236508/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/46485/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422313/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="الرندر والإظهار المعماري|تعريب رسمي موثق" data-search="تعريب برنامج الرندر والإظهار المعماري lumion تعريب برنامج الرندر والإظهار المعماري lumion حزمة تعريب حصرية ومبتكرة لبرنامج الرندر المعماري الأقوى عالمياً lumion، صممت لتيسير العمل على المكاتب الهندسية ومصممي الديكور واللاندسكيب بتعريب خامات ومؤثرات وبيئات الإخراج. حزمة تعريب حصرية ومبتكرة لبرنامج الرندر المعماري الأقوى عالمياً lumion، صممت لتيسير العمل على المكاتب الهندسية ومصممي الديكور واللاندسكيب بتعريب خامات ومؤثرات وبيئات الإخراج. الرندر والإظهار المعماري lumion 3d architectural visualization - arabic pack الرندر والإظهار المعماري تعريب رسمي موثق" id="loc-lumion">
+        <article class="card interactive-card">
+          <a href="image/webp/lumion.webp" class="card-media" data-open-image="image/webp/lumion.webp" data-image-title="تعريب برنامج الرندر والإظهار المعماري Lumion" data-image-proof="https://forum.absba.cc/threads/18821/"><img src="image/webp/lumion.webp" alt="تعريب برنامج الرندر والإظهار المعماري Lumion" width="640" height="360" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">حصري للمعماريين</span>
+              <span class="badge badge-neutral">الرندر والإظهار المعماري</span>
+            </div>
+            <h3 class="card-title">تعريب برنامج الرندر والإظهار المعماري Lumion</h3>
+            <p class="card-subtitle mono">Lumion 3D Architectural Visualization - Arabic Pack • Lumion 2024 / 2025</p>
+            <div class="callout callout-success small">إعداد وتطوير م/عامر الحلحلي في منتديات المشاغب وقناة pro3mer</div>
+            <p class="card-desc">حزمة تعريب حصرية ومبتكرة لبرنامج الرندر المعماري الأقوى عالمياً Lumion، صممت لتيسير العمل على المكاتب الهندسية ومصممي الديكور واللاندسكيب بتعريب خامات ومؤثرات وبيئات الإخراج.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب مسميات وخصائص المواد والخامات المعمارية (Materials &amp; Textures)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب إعدادات الشمس والطقس والإضاءات الحركية وإعدادات الكاميرا الواقعية</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تسهيل إخراج لقطات الرندر والفيديو السينمائي فائق الدقة 4K</span></li></ul>
+            <div class="card-actions">
+              <a href="https://forum.absba.cc/threads/18821/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              <a href="https://forum.absba.cc/threads/18821/" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></a>
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="الرندر والإظهار المعماري|تعريب رسمي موثق" data-search="تعريب برنامج الرندر الفوري المتطور d5 render تعريب برنامج الرندر الفوري المتطور d5 render تعريب واجهة ومحرك الرندر اللحظي الحديث d5 render المعتمد على تتبع الأشعة والذكاء الاصطناعي، متوافق مع ملفات sketchup و 3ds max و revit لتجربة تصميم سلسة باللغة العربية. تعريب واجهة ومحرك الرندر اللحظي الحديث d5 render المعتمد على تتبع الأشعة والذكاء الاصطناعي، متوافق مع ملفات sketchup و 3ds max و revit لتجربة تصميم سلسة باللغة العربية. الرندر والإظهار المعماري d5 render real-time ray tracing - arabic pack الرندر والإظهار المعماري تعريب رسمي موثق" id="loc-d5-render">
+        <article class="card interactive-card">
+          <a href="image/webp/d5-render.webp" class="card-media" data-open-image="image/webp/d5-render.webp" data-image-title="تعريب برنامج الرندر الفوري المتطور D5 Render" data-image-proof="https://t.me/pro3mer"><img src="image/webp/d5-render.webp" alt="تعريب برنامج الرندر الفوري المتطور D5 Render" width="640" height="360" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">رندر بالذكاء الاصطناعي</span>
+              <span class="badge badge-neutral">الرندر والإظهار المعماري</span>
+            </div>
+            <h3 class="card-title">تعريب برنامج الرندر الفوري المتطور D5 Render</h3>
+            <p class="card-subtitle mono">D5 Render Real-Time Ray Tracing - Arabic Pack • D5 Render Latest Build</p>
+            <div class="callout callout-success small">تعريب حصري لمحرك الرندر اللحظي D5 Render عبر قناة pro3mer</div>
+            <p class="card-desc">تعريب واجهة ومحرك الرندر اللحظي الحديث D5 Render المعتمد على تتبع الأشعة والذكاء الاصطناعي، متوافق مع ملفات SketchUp و 3ds Max و Revit لتجربة تصميم سلسة باللغة العربية.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب شريط الأدوات الرئيسي وقوائم استيراد ومزامنة المخططات</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب مصطلحات تتبع الأشعة (Ray Tracing) وخصائص خامات PBR</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تسهيل التحكم بأدوات الذكاء الاصطناعي المدمجة AI Atmosphere &amp; Enhancer</span></li></ul>
+            <div class="card-actions">
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="المونتاج وتصوير الشاشة|تعريب رسمي موثق" data-search="تعريب برنامج تصوير الشاشة والمونتاج camtasia studio تعريب برنامج تصوير الشاشة والمونتاج camtasia studio تعريب متكامل لبرنامج camtasia studio الرائد في تسجيل الشاشة وإنتاج الشروحات المرئية، مدمج مع ابتكار التفعيل والتحديث التلقائي الخالي من العلامة المائية المزعجة. تعريب متكامل لبرنامج camtasia studio الرائد في تسجيل الشاشة وإنتاج الشروحات المرئية، مدمج مع ابتكار التفعيل والتحديث التلقائي الخالي من العلامة المائية المزعجة. المونتاج وتصوير الشاشة techsmith camtasia studio - arabic localization المونتاج وتصوير الشاشة تعريب رسمي موثق" id="loc-camtasia">
+        <article class="card interactive-card">
+          <a href="image/webp/camtasia.webp" class="card-media" data-open-image="image/webp/camtasia.webp" data-image-title="تعريب برنامج تصوير الشاشة والمونتاج Camtasia Studio" data-image-proof="https://sharjahsoft.com/threads/243388/"><img src="image/webp/camtasia.webp" alt="تعريب برنامج تصوير الشاشة والمونتاج Camtasia Studio" width="640" height="360" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">تحديث وتفعيل تلقائي</span>
+              <span class="badge badge-neutral">المونتاج وتصوير الشاشة</span>
+            </div>
+            <h3 class="card-title">تعريب برنامج تصوير الشاشة والمونتاج Camtasia Studio</h3>
+            <p class="card-subtitle mono">TechSmith Camtasia Studio - Arabic Localization • Camtasia Latest Build</p>
+            <div class="callout callout-success small">ابتكار التفعيل التلقائي والتعريب الكامل م/عامر (الشارقة سوفت والمشاغب)</div>
+            <p class="card-desc">تعريب متكامل لبرنامج Camtasia Studio الرائد في تسجيل الشاشة وإنتاج الشروحات المرئية، مدمج مع ابتكار التفعيل والتحديث التلقائي الخالي من العلامة المائية المزعجة.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب الخط الزمني (Timeline) وأدوات قص ودمج الفيديوهات</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب مكتبة التأثيرات البصرية والانتقالات وحركات المؤشر الذكية</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>دعم تصدير الشروحات الهندسية والتعليمية بدقة 4K فائقة الوضوح</span></li></ul>
+            <div class="card-actions">
+              <a href="https://sharjahsoft.com/threads/243388/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-loc-loc-camtasia"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (3)</span></button>
+    <div id="pop-loc-loc-camtasia" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/243388/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://forum.absba.cc/threads/46797/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات المشاغب</span></span></a><a href="https://zyzoom.net/threads/422478/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="أدوات النظام والأمن|تعريب رسمي موثق" data-search="تعريب وتخصيص عملاق الضغط 7-zip بنسخة مميزة وأيقونات عصرية تعريب وتخصيص عملاق الضغط 7-zip بنسخة مميزة وأيقونات عصرية إصدار معدل ومعرب بدقة من برنامج إدارة الملفات المضغوطة الشهير 7-zip، مجهز بأيقونات ويندوز 11 العصرية وتصحيح مصطلحات الترجمة العربية ودعم فك كافة الصيغ المعقدة. إصدار معدل ومعرب بدقة من برنامج إدارة الملفات المضغوطة الشهير 7-zip، مجهز بأيقونات ويندوز 11 العصرية وتصحيح مصطلحات الترجمة العربية ودعم فك كافة الصيغ المعقدة. أدوات النظام والأمن 7-zip custom arabic &amp; modern theme edition أدوات النظام والأمن تعريب رسمي موثق" id="loc-7zip">
+        <article class="card interactive-card">
+          <a href="image/webp/7zip.webp" class="card-media" data-open-image="image/webp/7zip.webp" data-image-title="تعريب وتخصيص عملاق الضغط 7-Zip بنسخة مميزة وأيقونات عصرية" data-image-proof="https://t.me/pro3mer"><img src="image/webp/7zip.webp" alt="تعريب وتخصيص عملاق الضغط 7-Zip بنسخة مميزة وأيقونات عصرية" width="496" height="332" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">معرب معتمد 100%</span>
+              <span class="badge badge-neutral">أدوات النظام والأمن</span>
+            </div>
+            <h3 class="card-title">تعريب وتخصيص عملاق الضغط 7-Zip بنسخة مميزة وأيقونات عصرية</h3>
+            <p class="card-subtitle mono">7-Zip Custom Arabic &amp; Modern Theme Edition • 7-Zip v25.01 Custom x64</p>
+            <div class="callout callout-success small">المترجم المعتمد داخل إعدادات البرنامج: Amer Alhlhli (ar: 444/444 = 100%)</div>
+            <p class="card-desc">إصدار معدل ومعرب بدقة من برنامج إدارة الملفات المضغوطة الشهير 7-Zip، مجهز بأيقونات ويندوز 11 العصرية وتصحيح مصطلحات الترجمة العربية ودعم فك كافة الصيغ المعقدة.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>اعتماد رسمي داخل نافذة خيارات البرنامج: 25.01: Amer Alhlhli (عامر الحلحلي)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>اكتمال التعريب بنسبة 100% (444 / 444 جملة ومصطلح)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>استبدال الأيقونات القديمة بأيقونات ويندوز 11 المودرن الفائقة الأناقة</span></li></ul>
+            <div class="card-actions">
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="مشغلات الميديا والصوتيات|تعريب رسمي موثق" data-search="تعريب وتخصيص مشغل الوسائط الخفيف mpc-be للكمبيوتر تعريب وتخصيص مشغل الوسائط الخفيف mpc-be للكمبيوتر مشغل الوسائط الخفيف mpc-be بواجهة عربية كاملة، معدل ومحسن لتشغيل الفيديوهات الهندسية والشروحات والتسجيلات بدون تقطيع وبأعلى جودة صوتية وصورية. مشغل الوسائط الخفيف mpc-be بواجهة عربية كاملة، معدل ومحسن لتشغيل الفيديوهات الهندسية والشروحات والتسجيلات بدون تقطيع وبأعلى جودة صوتية وصورية. مشغلات الميديا والصوتيات media player classic black edition (mpc-be) arabic مشغلات الميديا والصوتيات تعريب رسمي موثق" id="loc-mpc-be">
+        <article class="card interactive-card">
+          <a href="image/webp/mpc-be.webp" class="card-media" data-open-image="image/webp/mpc-be.webp" data-image-title="تعريب وتخصيص مشغل الوسائط الخفيف MPC-BE للكمبيوتر" data-image-proof="https://t.me/pro3mer"><img src="image/webp/mpc-be.webp" alt="تعريب وتخصيص مشغل الوسائط الخفيف MPC-BE للكمبيوتر" width="396" height="424" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">مترجم رسمي معتمد</span>
+              <span class="badge badge-neutral">مشغلات الميديا والصوتيات</span>
+            </div>
+            <h3 class="card-title">تعريب وتخصيص مشغل الوسائط الخفيف MPC-BE للكمبيوتر</h3>
+            <p class="card-subtitle mono">Media Player Classic Black Edition (MPC-BE) Arabic • MPC-BE v1.9.1 Custom Build</p>
+            <div class="callout callout-success small">المترجم الرسمي في قائمة Authors وحول البرنامج: Amer Alhlhli (Al3mer) / م. عامر عبده الحلحلي</div>
+            <p class="card-desc">مشغل الوسائط الخفيف MPC-BE بواجهة عربية كاملة، معدل ومحسن لتشغيل الفيديوهات الهندسية والشروحات والتسجيلات بدون تقطيع وبأعلى جودة صوتية وصورية.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>اعتماد وتوثيق رسمي داخل نافذة حول البرنامج: م. عامر عبده الحلحلي (Amer Alhlhli)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب شامل لكافة القوائم، خيارات الفلاتر، ومحسنات جودة العرض والصوت</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>مدمج معه أحدث حزم الكوديكس المحدثة لتشغيل كافة الصيغ النادرة</span></li></ul>
+            <div class="card-actions">
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+    <button type="button" class="btn btn-sm" popovertarget="pop-loc-loc-mpc-be"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-message"></use></svg><span data-i18n="popover.forumBtn">قراءة في المنتدى (2)</span></button>
+    <div id="pop-loc-loc-mpc-be" class="popover-panel inline-popover" popover>
+      <div class="popover-title" data-i18n="popover.forumTitle">اختر المنتدى للمتابعة</div>
+      <div class="popover-list">
+        <a href="https://sharjahsoft.com/threads/179201/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتديات الشارقة سوفت</span></span></a><a href="https://zyzoom.net/threads/427595/" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span>منتدى زيزووم للأمن والحماية</span></span></a>
+      </div>
+    </div>
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="أدوات النظام والأمن|تعريب رسمي موثق" data-search="تعريب برنامج حماية وتشفير المجلدات ducklock تعريب برنامج حماية وتشفير المجلدات ducklock تعريب برنامج ducklock الذكي لقفل وتشفير المجلدات والملفات الشخصية والهندسية بكلمة مرور بنقرة واحدة، لتوفير أقصى درجات الخصوصية وحماية بيانات العمل المكتبي. تعريب برنامج ducklock الذكي لقفل وتشفير المجلدات والملفات الشخصية والهندسية بكلمة مرور بنقرة واحدة، لتوفير أقصى درجات الخصوصية وحماية بيانات العمل المكتبي. أدوات النظام والأمن ducklock folder locker &amp; encryption - arabic translation أدوات النظام والأمن تعريب رسمي موثق" id="loc-ducklock">
+        <article class="card interactive-card">
+          <a href="image/webp/ducklock.webp" class="card-media" data-open-image="image/webp/ducklock.webp" data-image-title="تعريب برنامج حماية وتشفير المجلدات DuckLock" data-image-proof="https://t.me/pro3mer"><img src="image/webp/ducklock.webp" alt="تعريب برنامج حماية وتشفير المجلدات DuckLock" width="640" height="360" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">حماية وخصوصية تامة</span>
+              <span class="badge badge-neutral">أدوات النظام والأمن</span>
+            </div>
+            <h3 class="card-title">تعريب برنامج حماية وتشفير المجلدات DuckLock</h3>
+            <p class="card-subtitle mono">DuckLock Folder Locker &amp; Encryption - Arabic Translation • DuckLock Arabic Edition</p>
+            <div class="callout callout-success small">تعريب كامل للأداة وقوائم التشفير م/عامر الحلحلي</div>
+            <p class="card-desc">تعريب برنامج DuckLock الذكي لقفل وتشفير المجلدات والملفات الشخصية والهندسية بكلمة مرور بنقرة واحدة، لتوفير أقصى درجات الخصوصية وحماية بيانات العمل المكتبي.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب كامل للواجهة الرئيسية ورسائل التنبيه والتعليمات الأمنية</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>إغلاق وقفل المجلدات برقم سري بنقرة واحدة وبسرعة فائقة</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>حماية الملفات الحساسة والمخططات الهندسية من العبث أو الاطلاع غير المصرح</span></li></ul>
+            <div class="card-actions">
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="card-slot" data-item data-tags="مشغلات الميديا والصوتيات|تعريب رسمي موثق" data-search="تعريب برنامج مضخم الصوت الشهير fxsound تعريب برنامج مضخم الصوت الشهير fxsound ملفات التعريب الرسمية المعتمدة لبرنامج fxsound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت. ملفات التعريب الرسمية المعتمدة لبرنامج fxsound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت. مشغلات الميديا والصوتيات fxsound audio enhancer arabic pack مشغلات الميديا والصوتيات تعريب رسمي موثق" id="loc-fxsound">
+        <article class="card interactive-card">
+          <a href="image/webp/fxsound.webp" class="card-media" data-open-image="image/webp/fxsound.webp" data-image-title="تعريب برنامج مضخم الصوت الشهير FxSound" data-image-proof="https://github.com/Alhlhli/Resources"><img src="image/webp/fxsound.webp" alt="تعريب برنامج مضخم الصوت الشهير FxSound" width="640" height="360" loading="lazy"></a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">مشروع GitHub معتمد</span>
+              <span class="badge badge-neutral">مشغلات الميديا والصوتيات</span>
+            </div>
+            <h3 class="card-title">تعريب برنامج مضخم الصوت الشهير FxSound</h3>
+            <p class="card-subtitle mono">FxSound Audio Enhancer Arabic Pack • FxSound Arabic Edition</p>
+            <div class="callout callout-success small">مستودع التعريب الرسمي على GitHub: github.com/Alhlhli/Resources</div>
+            <p class="card-desc">ملفات التعريب الرسمية المعتمدة لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت.</p>
+            <ul class="card-features"><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>مستودع رسمي مفتوح المصدر على GitHub (Alhlhli/Resources)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب كافة أوضاع الصوت المسبقة (أفلام، ألعاب، موسيقى، محادثات)</span></li><li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-check"></use></svg><span>تعريب مؤشرات التحكم بالجهير والوضوح والعمق المحيطي ومضخم الصوت</span></li></ul>
+            <div class="card-actions">
+              <a href="https://github.com/Alhlhli/Resources" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-award"></use></svg><span data-i18n="card.proof">إثبات رسمي</span></a>
+              
+              <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div id="catalog-empty" class="empty-state" hidden><p data-i18n="loc.empty">لم يتم العثور على برامج معربة مطابقة.</p></div>
+
+        <div class="callout callout-success cluster" style="justify-content: space-between;">
+          <div class="stack-sm">
+            <strong data-i18n="loc.calloutTitle">هل تحتاج تعريبًا أو تحديثًا لإصدار جديد؟</strong>
+            <span class="small muted" data-i18n="loc.calloutDesc">يتم نشر التحديثات باستمرار في قناة @pro3mer، ويمكنك التواصل مباشرة للاستفسار عن تعريب البرامج.</span>
+          </div>
+          <div class="cluster">
+            <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="loc.calloutTg">قناة @pro3mer</span></a>
+            <a href="https://wa.me/966504667646?text=استفسار_عن_تعريب_البرامج" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="loc.calloutWa">استفسار عن التعريب</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="section" data-reveal aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 id="faq-heading" data-i18n="faq.heading">أسئلة شائعة</h2>
+            <p class="small muted" data-i18n="faq.sub">إجابات مباشرة وواضحة عن أكثر الأسئلة تداولًا حول هذا القسم.</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary><span>هل توجد تعريبات معتمدة رسميًا من الشركات المطورة؟</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg></summary>
+              <div class="faq-body"><p>نعم، بعض المشاريع مثل PDF-XChange Editor تتضمن روابط توثيق رسمية مباشرة من موقع الشركة المطورة وتظهر داخل البطاقة بشارة «إثبات رسمي».</p></div>
+            </details>
+          
+            <details class="faq-item">
+              <summary><span>كيف أطلب تعريب برنامج جديد؟</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg></summary>
+              <div class="faq-body"><p>يمكنك مراسلتي عبر قناة البرامج @pro3mer أو واتساب مباشر لاقتراح أي برنامج هندسي أو تقني يحتاج إلى تعريب.</p></div>
+            </details>
+          
+        </div>
+      </div>
+    </section>
+    
+    <section id="contact" class="section" data-reveal aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-band interactive-card">
+          <div class="stack-sm">
+            <span class="badge badge-brass" data-i18n="contact.badge">تواصل مباشر</span>
+            <h2 id="contact-heading" data-i18n="contact.heading">كيف تتواصل مع م. عامر الحلحلي؟</h2>
+            <p data-i18n="contact.desc">يمكنك التواصل مباشرة للاستفسارات الهندسية، إدارة المشاريع والمناقصات، طلبات أنظمة الويندوز، أو تطوير ليسبات الأوتوكاد المخصصة عبر واتساب أو تليجرام أو البريد الإلكتروني.</p>
+          </div>
+          <div class="cluster">
+            <a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="contact.wa">واتساب: @alhlhli (+966 504667646)</span></a>
+            <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.tgPro">قناة البرامج: @pro3mer</span></a>
+            <a href="https://t.me/alhlhli" target="_blank" rel="noopener noreferrer" class="btn btn-telegram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.tgMain">حساب تليجرام: @alhlhli</span></a>
+            <a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-youtube"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-youtube"></use></svg><span data-i18n="contact.yt">قناة اليوتيوب: @hlhli</span></a>
+            <a href="mailto:alhlhli@gmail.com" class="btn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-mail"></use></svg><span>alhlhli@gmail.com</span></a>
+            <a href="https://github.com/alhlhli" target="_blank" rel="noopener noreferrer" class="btn"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-github"></use></svg><span data-i18n="contact.gh">GitHub: alhlhli</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-copy">
-          جميع الحقوق محفوظة &copy; 2026 للمهندس <strong>عامر الحلحلي (Amer Al-Hlhli)</strong>
+      <div class="footer-grid">
+        <div class="stack-sm">
+          <strong style="font-family: var(--font-display); font-size: var(--text-lg);" data-i18n="brand.footerTitle">م. عامر الحلحلي (AL3MER)</strong>
+          <p class="small" data-i18n="brand.footerDesc">مهندس معماري أول ومدير مشاريع ومدير المكتب الفني • عضو الهيئة السعودية للمهندسين (422384) ونقابة المهندسين اليمنيين.</p>
+          <p class="small muted"><a href="tel:+966504667646" class="mono" style="direction:ltr;unicode-bidi:isolate;">+966 504667646</a> • <a href="mailto:alhlhli@gmail.com">alhlhli@gmail.com</a></p>
         </div>
-        <div class="footer-links">
-          <a href="index.html">الرئيسية</a>
-          <a href="engineering.html">المشاريع الهندسية</a>
-          <a href="islamic.html">صفحات إسلامية</a>
-          <a href="lisps.html">ليسبات كاد</a>
-          <a href="windows.html">نسخ الويندوز</a>
-          <a href="programs.html">البرامج والمشاريع</a>
-          <a href="localization.html">تعريب البرامج</a>
-          <a href="telegram.html">قنوات التليجرام</a>
-          <a href="articles.html">المقالات</a>
-          <a href="youtube.html">شروحات اليوتيوب</a>
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.quickLinks">روابط سريعة</h3>
+          <ul class="footer-list">
+            <li><a href="engineering.html" data-i18n="nav.engineering">المشاريع الهندسية</a></li>
+            <li><a href="lisps.html" data-i18n="nav.lisps">مكتبة ليسبات الأوتوكاد</a></li>
+            <li><a href="windows.html" data-i18n="nav.windows">نسخ الويندوز</a></li>
+            <li><a href="programs.html" data-i18n="nav.programs">البرامج ومشاريع GitHub</a></li>
+            <li><a href="islamic.html" data-i18n="nav.islamic">الصفحات والمنصات الإسلامية</a></li>
+          </ul>
         </div>
+        <div>
+          <h3 class="footer-col-title" data-i18n="footer.channels">القنوات والموارد</h3>
+          <ul class="footer-list">
+            <li><a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer">WhatsApp: @alhlhli</a></li>
+            <li><a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer">Telegram: @pro3mer</a></li>
+            <li><a href="https://www.youtube.com/@hlhli?sub_confirmation=1" target="_blank" rel="noopener noreferrer">YouTube: @hlhli</a></li>
+            <li><a href="https://github.com/alhlhli" target="_blank" rel="noopener noreferrer">GitHub: alhlhli</a></li>
+            <li><a href="telegram.html" data-i18n="nav.telegram">جميع قنوات التليجرام</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">جميع الحقوق محفوظة &copy; 2026 — م. عامر عبده محمد عامر الحلحلي</span>
+        <span><span data-i18n="footer.hosted">مستضاف عبر GitHub Pages —</span> <a href="https://alhlhli.github.io/">alhlhli.github.io</a></span>
       </div>
     </div>
   </footer>
 
-  <button id="backToTopBtn" class="back-to-top" title="العودة لأعلى" aria-label="أعلى"><i class="fas fa-arrow-up"></i></button>
+  <nav class="mobile-bottom-nav" aria-label="تنقل الجوال السريع">
+    <a href="index.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="bnav.index">الرئيسية</span></a>
+    <a href="engineering.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="bnav.engineering">المشاريع</span></a>
+    <a href="lisps.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="bnav.lisps">الليسبات</span></a>
+    <a href="programs.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="bnav.programs">البرامج</span></a>
+    <button type="button" class="bottom-nav-item" popovertarget="mobile-nav-popover" aria-label="المزيد من الأقسام"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg><span data-i18n="bnav.more">المزيد</span></button>
+  </nav>
 
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <div class="floating-contact">
+    <button type="button" id="back-to-top" class="fab-top" aria-label="العودة لأعلى الصفحة" title="العودة لأعلى"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-arrow-up"></use></svg></button>
+    <button type="button" class="fab-contact" popovertarget="quick-contact-popover" aria-label="تواصل سريع عبر واتساب أو تليجرام" title="تواصل سريع"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg></button>
+  </div>
+  <div id="quick-contact-popover" class="popover-panel popover-sheet" popover>
+    <div class="popover-title" data-i18n="contact.quickTitle">تواصل سريع مع م. عامر</div>
+    <div class="popover-list">
+      <a href="https://wa.me/966504667646" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-whatsapp"></use></svg><span data-i18n="contact.quickWa">واتساب مباشر (+966 504667646)</span></span></a>
+      <a href="https://t.me/pro3mer" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="contact.quickTg">قناة البرامج (@pro3mer)</span></span></a>
+      <a href="https://t.me/+966504667646?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85.%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%84%D9%81%20%D8%A3%D9%88%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%3A%20" target="_blank" rel="noopener noreferrer" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-download"></use></svg><span data-i18n="contact.quickReq">طلب ملف أو برنامج</span></span></a>
+      <button type="button" class="popover-item" data-copy-page-url><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-copy"></use></svg><span data-i18n="contact.copyPage">نسخ رابط الصفحة الحالية</span></span></button>
+    </div>
+  </div>
+
+  <dialog id="site-search-dialog" class="site-dialog" aria-labelledby="global-search-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="global-search-title" class="dialog-title" data-i18n="search.dialogTitle">بحث شامل في الموقع</h2>
+        <button type="button" class="btn btn-ghost btn-icon" data-close-dialog aria-label="إغلاق البحث"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      </div>
+      <div class="dialog-body">
+        <div class="search-field">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
+          <input type="search" id="global-search-input" class="search-input" placeholder="ابحث عن ليسب، مشروع، برنامج، نسخة ويندوز، مقال، أو فيديو..." data-i18n-placeholder="search.placeholder" autocomplete="off">
+        </div>
+        <p id="global-search-count" class="results-count" aria-live="polite" data-i18n="search.prompt">اكتب للبحث في جميع أقسام الموقع</p>
+        <div id="global-search-results" class="search-results-list"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="details-dialog" class="site-dialog" aria-labelledby="details-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h2 id="details-dialog-title" class="dialog-title" data-i18n="details.title">تفاصيل</h2>
+        <button type="button" class="btn btn-ghost btn-icon" data-close-dialog aria-label="إغلاق النافذة"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      </div>
+      <div id="details-dialog-body" class="dialog-body"></div>
+      <div id="details-dialog-footer" class="dialog-footer"></div>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

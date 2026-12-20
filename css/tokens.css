@@ -1,0 +1,139 @@
+/* ===================================================================
+   Design Tokens — م. عامر الحلحلي (Architectural Blueprint & Sandstone Brass)
+   Uses color-scheme + light-dark() so every color token is declared ONCE.
+   =================================================================== */
+
+@layer tokens {
+  :root {
+    color-scheme: light dark;
+
+    /* Surfaces */
+    --surface-canvas: light-dark(#f6f4ef, #0c1118);
+    --surface-subtle: light-dark(#ece8df, #111822);
+    --surface-card: light-dark(#ffffff, #141c27);
+    --surface-elevated: light-dark(#fcfbf8, #1a2433);
+    --surface-glass: light-dark(rgb(246 244 239 / 0.88), rgb(12 17 24 / 0.88));
+    --surface-grid: light-dark(rgb(20 82 153 / 0.055), rgb(96 165 250 / 0.055));
+    --surface-overlay: light-dark(rgb(15 23 42 / 0.55), rgb(2 6 12 / 0.72));
+
+    /* Borders */
+    --border-subtle: light-dark(#d8d2c5, #243042);
+    --border-strong: light-dark(#b7ae9c, #34445c);
+    --border-accent: light-dark(rgb(20 82 153 / 0.42), rgb(96 165 250 / 0.42));
+
+    /* Text (WCAG AA/AAA verified contrast against canvas & card) */
+    --text-primary: light-dark(#141c26, #f1f5f9);
+    --text-secondary: light-dark(#3b495c, #b4c2d4);
+    --text-muted: light-dark(#526278, #8fa2ba);
+    --text-on-accent: light-dark(#ffffff, #0a1017);
+    --text-on-brass: light-dark(#ffffff, #171005);
+
+    /* Brand Accents — Blueprint Blue + Sandstone Brass */
+    --accent: light-dark(#145299, #60a5fa);
+    --accent-hover: light-dark(#0e3d75, #93c5fd);
+    --accent-soft: light-dark(rgb(20 82 153 / 0.1), rgb(96 165 250 / 0.14));
+
+    --brass: light-dark(#92550b, #eab354);
+    --brass-soft: light-dark(rgb(146 85 11 / 0.11), rgb(234 179 84 / 0.14));
+
+    /* Semantic & Platform Accents */
+    --success: light-dark(#0e6b4d, #4ad2a3);
+    --success-soft: light-dark(rgb(14 107 77 / 0.11), rgb(74 210 163 / 0.14));
+    --danger: light-dark(#b3261e, #f87171);
+    --danger-soft: light-dark(rgb(179 38 30 / 0.1), rgb(248 113 113 / 0.14));
+    --telegram: light-dark(#0b6f9e, #38bdf8);
+    --telegram-soft: light-dark(rgb(11 111 158 / 0.1), rgb(56 189 248 / 0.14));
+    --youtube: light-dark(#b91c1c, #f87171);
+    --youtube-soft: light-dark(rgb(185 28 28 / 0.1), rgb(248 113 113 / 0.14));
+    --whatsapp: light-dark(#0f7045, #4ade80);
+    --whatsapp-soft: light-dark(rgb(15 112 69 / 0.11), rgb(74 222 128 / 0.14));
+
+    /* Focus Ring */
+    --focus-ring: 2px solid var(--accent);
+    --focus-offset: 3px;
+
+    /* Typography */
+    --font-display: 'Readex Pro', 'Cairo', 'Segoe UI', Tahoma, system-ui, sans-serif;
+    --font-body: 'Cairo', 'Readex Pro', 'Segoe UI', Tahoma, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+    --text-xs: clamp(0.76rem, 0.72rem + 0.16vw, 0.84rem);
+    --text-sm: clamp(0.86rem, 0.82rem + 0.2vw, 0.94rem);
+    --text-base: clamp(0.96rem, 0.92rem + 0.2vw, 1.05rem);
+    --text-lg: clamp(1.08rem, 1rem + 0.35vw, 1.25rem);
+    --text-xl: clamp(1.3rem, 1.15rem + 0.65vw, 1.7rem);
+    --text-2xl: clamp(1.65rem, 1.35rem + 1.3vw, 2.55rem);
+    --text-hero: clamp(2.1rem, 1.5rem + 2.7vw, 4.1rem);
+
+    /* Spacing & Layout */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4.5rem;
+
+    --container-max: 78rem;
+    --header-height: 4.25rem;
+    --bottom-nav-height: 4.15rem;
+
+    /* Radii */
+    --radius-sm: 0.5rem;
+    --radius-md: 0.85rem;
+    --radius-lg: 1.2rem;
+    --radius-xl: 1.6rem;
+    --radius-pill: 999px;
+
+    /* Shadows */
+    --shadow-sm: light-dark(0 1px 3px rgb(20 28 38 / 0.06), 0 1px 3px rgb(0 0 0 / 0.32));
+    --shadow-md: light-dark(0 10px 28px -10px rgb(20 28 38 / 0.14), 0 14px 32px -12px rgb(0 0 0 / 0.5));
+    --shadow-lg: light-dark(0 24px 48px -18px rgb(20 28 38 / 0.22), 0 28px 56px -20px rgb(0 0 0 / 0.65));
+    --header-shadow: light-dark(0 8px 24px -14px rgb(20 28 38 / 0.22), 0 10px 28px -12px rgb(0 0 0 / 0.6));
+
+    /* Ambient Glows & Interactive Spotlight */
+    --glow-primary: light-dark(rgb(20 82 153 / 0.14), rgb(96 165 250 / 0.18));
+    --glow-brass: light-dark(rgb(146 85 11 / 0.12), rgb(234 179 84 / 0.15));
+    --spotlight-color: light-dark(rgb(20 82 153 / 0.09), rgb(96 165 250 / 0.14));
+    --card-glass: light-dark(rgb(255 255 255 / 0.92), rgb(20 28 39 / 0.92));
+    --hero-gradient-text: linear-gradient(120deg, var(--text-primary) 0%, var(--accent) 55%, var(--brass) 100%);
+
+    /* Motion */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    --dur-fast: 160ms;
+    --dur-normal: 260ms;
+    --dur-slow: 520ms;
+  }
+
+  /* Explicit manual theme overrides */
+  :root[data-theme='light'] {
+    color-scheme: light;
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+  }
+
+  /* Calm Islamic page tone — ONLY token overrides within the same system */
+  body.theme-islamic {
+    --surface-canvas: light-dark(#f4f6f2, #0b1412);
+    --surface-subtle: light-dark(#e7eee6, #101e1b);
+    --surface-card: light-dark(#ffffff, #12211e);
+    --surface-elevated: light-dark(#f9fbf8, #172b27);
+    --surface-glass: light-dark(rgb(244 246 242 / 0.9), rgb(11 20 18 / 0.9));
+    --surface-grid: light-dark(rgb(20 99 74 / 0.05), rgb(82 207 163 / 0.05));
+    --border-subtle: light-dark(#d0dcd2, #233d37);
+    --border-strong: light-dark(#a4bcaa, #345950);
+    --border-accent: light-dark(rgb(20 99 74 / 0.42), rgb(82 207 163 / 0.42));
+    --accent: light-dark(#14634a, #52cfa3);
+    --accent-hover: light-dark(#0d4b37, #7fe0bd);
+    --accent-soft: light-dark(rgb(20 99 74 / 0.1), rgb(82 207 163 / 0.14));
+    --brass: light-dark(#876015, #dfc06a);
+    --brass-soft: light-dark(rgb(135 96 21 / 0.1), rgb(223 192 106 / 0.14));
+    --glow-primary: light-dark(rgb(20 99 74 / 0.14), rgb(82 207 163 / 0.18));
+    --glow-brass: light-dark(rgb(135 96 21 / 0.12), rgb(223 192 106 / 0.14));
+    --spotlight-color: light-dark(rgb(20 99 74 / 0.1), rgb(82 207 163 / 0.15));
+  }
+}

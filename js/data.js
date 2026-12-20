@@ -377,7 +377,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/120058/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/120058/",
-        absba: "https://absba.cc/threads/33859/",
+        absba: "https://forum.absba.cc/threads/33859/",
         zyzoom: "https://zyzoom.net/threads/419066/"
       },
       sourceName: "منتديات الشارقة والمشاغب وزيزووم"
@@ -402,7 +402,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/120060/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/120060/",
-        absba: "https://absba.cc/threads/12713/"
+        absba: "https://forum.absba.cc/threads/12713/"
       },
       sourceName: "منتديات الشارقة سوفت والمشاغب"
     },
@@ -450,7 +450,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/131651/",
         zyzoom: "https://zyzoom.net/threads/428892/",
-        absba: "https://absba.cc/threads/15866/"
+        absba: "https://forum.absba.cc/threads/15866/"
       },
       sourceName: "منتديات الشارقة وزيزووم والمشاغب"
     },
@@ -521,7 +521,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/9432/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/9432/",
-        absba: "https://absba.cc/threads/13310/"
+        absba: "https://forum.absba.cc/threads/13310/"
       },
       sourceName: "منتديات الشارقة سوفت والمشاغب"
     },
@@ -542,9 +542,9 @@ const SITE_DATA = {
         "حل شامل لمشكلة استهلاك القرص 100% في ويندوز 10",
         "حزمة أوفيس كاملة وبرامج مدمجة مفعلة وجاهزة للعمل فوراً"
       ],
-      forumUrl: "https://absba.cc/threads/12713/",
+      forumUrl: "https://forum.absba.cc/threads/12713/",
       forums: {
-        absba: "https://absba.cc/threads/12713/"
+        absba: "https://forum.absba.cc/threads/12713/"
       },
       sourceName: "منتديات المشاغب"
     },
@@ -565,9 +565,9 @@ const SITE_DATA = {
         "مدمج معها أحدث إصدارات Office عربي وإنجليزي",
         "تفعيل صامت وتخطي فحص المعالجات القديمة"
       ],
-      forumUrl: "https://absba.cc/threads/33528/",
+      forumUrl: "https://forum.absba.cc/threads/33528/",
       forums: {
-        absba: "https://absba.cc/threads/33528/"
+        absba: "https://forum.absba.cc/threads/33528/"
       },
       sourceName: "منتديات المشاغب"
     },
@@ -588,9 +588,9 @@ const SITE_DATA = {
         "سرعة إقلاع واستجابة لحظية في فتح البرامج والمجلدات",
         "استقرار تام للأجهزة المحمولة ولابتوبات العمل الميداني"
       ],
-      forumUrl: "https://absba.cc/threads/46953/",
+      forumUrl: "https://forum.absba.cc/threads/46953/",
       forums: {
-        absba: "https://absba.cc/threads/46953/"
+        absba: "https://forum.absba.cc/threads/46953/"
       },
       sourceName: "منتديات المشاغب"
     },
@@ -639,7 +639,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/102829/",
         zyzoom: "https://zyzoom.net/threads/409955/",
-        absba: "https://absba.cc/threads/29434/"
+        absba: "https://forum.absba.cc/threads/29434/"
       },
       sourceName: "منتديات الشارقة وزيزووم والمشاغب"
     }
@@ -682,7 +682,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/225679/",
         zyzoom: "https://zyzoom.net/threads/429605/",
-        absba: "https://absba.cc/threads/32808/"
+        absba: "https://forum.absba.cc/threads/32808/"
       },
       description: "أفضل وأأمن طريقة لتفعيل كافة إصدارات الويندوز والأوفيس برخص رقمية رسمية دائمة HWID بدون تحميل كراكات أو إيقاف برنامج الحماية.",
       features: [
@@ -772,7 +772,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/179202/",
         zyzoom: "https://zyzoom.net/threads/427536/",
-        absba: "https://absba.cc/threads/18215/"
+        absba: "https://forum.absba.cc/threads/18215/"
       },
       description: "التوليفة المعمارية الأقوى لمصممي الديكور والمعماريين: برنامج SketchUp بنسخته الحديثة مدمجاً معه محرك الرندر اللحظي السريع Enscape.",
       features: [
@@ -794,7 +794,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/114337/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/114337/",
-        absba: "https://absba.cc/threads/33875/"
+        absba: "https://forum.absba.cc/threads/33875/"
       },
       description: "برنامج إدارة المشاريع وجداول الزمنية Primavera P6 بنسخة Repack مبسطة مع حل مشكلة قواعد بيانات SQLite والاتصال.",
       features: [
@@ -813,9 +813,9 @@ const SITE_DATA = {
       badge: "رندر سنمائي",
       image: "image/lumion.png",
       source: "forum",
-      forumUrl: "https://absba.cc/threads/18821/",
+      forumUrl: "https://forum.absba.cc/threads/18821/",
       forums: {
-        absba: "https://absba.cc/threads/18821/"
+        absba: "https://forum.absba.cc/threads/18821/"
       },
       description: "البرنامج المفضل للمكاتب الهندسية لإخراج مشاريع الفلل والمجمعات واللاندسكيب بجودة مذهلة مع مؤثرات الطقس والإضاءات الحية.",
       features: [
@@ -836,7 +836,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/119296/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/119296/",
-        absba: "https://absba.cc/threads/30602/",
+        absba: "https://forum.absba.cc/threads/30602/",
         zyzoom: "https://zyzoom.net/threads/419969/"
       },
       description: "طابعة وهمية متطورة لتجميع ومعاينة وطباعة عشرات مخططات الكاد والـ PDF في ملف واحد بضغطة زر وتعديل الهوامش وحذف الصفحات الفارغة.",
@@ -860,7 +860,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/165990/",
         zyzoom: "https://zyzoom.net/threads/422634/",
-        absba: "https://absba.cc/threads/34631/"
+        absba: "https://forum.absba.cc/threads/34631/"
       },
       description: "أقوى برنامج لقياس الأبعاد وحساب المساحات والمحيطات على مخططات الـ PDF الهندسية مباشرة، نسخة Repack صامتة مفعلة بالكامل.",
       features: [
@@ -882,7 +882,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/236508/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/236508/",
-        absba: "https://absba.cc/threads/46485/",
+        absba: "https://forum.absba.cc/threads/46485/",
         zyzoom: "https://zyzoom.net/threads/422313/"
       },
       description: "نسخة معدلة من م/عامر خالية من العمليات الزائدة وسريعة الفتح لقراءة وتحرير مستندات ومخططات PDF.",
@@ -904,7 +904,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/243388/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/243388/",
-        absba: "https://absba.cc/threads/46797/",
+        absba: "https://forum.absba.cc/threads/46797/",
         zyzoom: "https://zyzoom.net/threads/422478/"
       },
       description: "ابتكار برمجية لتفعيل برنامج Camtasia وتحديثه تلقائياً بدون كراكات معربة ومعالجة استقرار تصدير الفيديوهات عالية الدقة.",
@@ -948,7 +948,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/92677/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/92677/",
-        absba: "https://absba.cc/threads/31918/"
+        absba: "https://forum.absba.cc/threads/31918/"
       },
       description: "تجميعة شاملة لأحدث إصدارات مايكروسوفت أوفيس 2024 و 2021 باللغتين العربية والإنجليزية مع أدوات تثبيت صامت وتفعيل فوري.",
       features: [
@@ -1011,7 +1011,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/44806/",
         zyzoom: "https://zyzoom.net/threads/422544/",
-        absba: "https://absba.cc/threads/20963/"
+        absba: "https://forum.absba.cc/threads/20963/"
       },
       description: "شرح وأدوات حصرية لتنظيف وتخصيص قائمة الزر الأيمن في ويندوز وإضافة اختصارات تشغيل البرامج الهندسية بنقرة واحدة.",
       features: [
@@ -1032,7 +1032,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/88842/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/88842/",
-        absba: "https://absba.cc/threads/31204/"
+        absba: "https://forum.absba.cc/threads/31204/"
       },
       description: "أداة ذكية لتنظيف وتفريغ مخلفات النظام والملفات المؤقتة لكافة المستخدمين وتوفير عشرات الجيجابايتات من مساحة C.",
       features: [
@@ -1054,7 +1054,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/71834/",
         zyzoom: "https://zyzoom.net/threads/411886/",
-        absba: "https://absba.cc/threads/29875/"
+        absba: "https://forum.absba.cc/threads/29875/"
       },
       description: "أداة خفيفة وسريعة لأخذ نسخة احتياطية من كافة كلمات مرور وشبكات الواي فاي المحفوظة واسترجاعها بعد الفورمات بنقرة واحدة.",
       features: [
@@ -1116,7 +1116,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/82592/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/82592/",
-        absba: "https://absba.cc/threads/30588/"
+        absba: "https://forum.absba.cc/threads/30588/"
       },
       description: "أداة هندسية مميزة لتنزيل صور الأقمار الصناعية والخرائط الجغرافية بدقة فائقة من Google Maps و Bing Maps و OpenStreetMap وتجميعها كصورة واحدة كروكية للمشاريع.",
       features: [
@@ -1139,7 +1139,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/119618/",
         zyzoom: "https://zyzoom.net/threads/420025/",
-        absba: "https://absba.cc/threads/34656/"
+        absba: "https://forum.absba.cc/threads/34656/"
       },
       description: "برنامج تفاعلي لتعليم العمليات الحسابية للأطفال تم تعريبه بالكامل لتشجيع الصغار على تعلم الجمع والطرح والضرب بأسلوب بصري ممتع.",
       features: [
@@ -1162,7 +1162,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/225679/",
         zyzoom: "https://zyzoom.net/threads/429605/",
-        absba: "https://absba.cc/threads/32808/"
+        absba: "https://forum.absba.cc/threads/32808/"
       },
       description: "سكربت مفتوح المصدر برمجية م. عامر لتفعيل نسخ الويندوز والأوفيس رقمياً بنقرة واحدة باستخدام رخص رقمية نظيفة.",
       features: [
@@ -1310,7 +1310,7 @@ const SITE_DATA = {
       forumUrl: "https://zyzoom.net/threads/422344/",
       forums: {
         zyzoom: "https://zyzoom.net/threads/422344/",
-        absba: "https://absba.cc/threads/33282/"
+        absba: "https://forum.absba.cc/threads/33282/"
       },
       description: "أداة ذكية ومحدثة تلقائياً لإلغاء رسالة (فوتوشوب أو أدوبي غير مفعل) عبر حجب سيرفرات فحص الأصالة بنقرة واحدة وبدون أي تعارض.",
       features: [
@@ -1329,9 +1329,9 @@ const SITE_DATA = {
       badge: "نمذجة معلومات البناء",
       image: "image/revit.png",
       source: "forum",
-      forumUrl: "https://absba.cc/threads/18217/",
+      forumUrl: "https://forum.absba.cc/threads/18217/",
       forums: {
-        absba: "https://absba.cc/threads/18217/"
+        absba: "https://forum.absba.cc/threads/18217/"
       },
       description: "النسخة المجهزة والمعتمدة من عملاق الـ BIM الهندسي Autodesk Revit 2026.1 للمكاتب الفنية والمهندسين المعماريين.",
       features: [
@@ -1353,7 +1353,7 @@ const SITE_DATA = {
       forumUrl: "https://zyzoom.net/threads/419920/",
       forums: {
         zyzoom: "https://zyzoom.net/threads/419920/",
-        absba: "https://absba.cc/threads/34619/"
+        absba: "https://forum.absba.cc/threads/34619/"
       },
       description: "محرك الإظهار المعماري الفوري Enscape 3D الداعم لبرامج SketchUp و Revit لتوليد جولات افتراضية وصور واقعية في ثوانٍ.",
       features: [
@@ -1372,9 +1372,9 @@ const SITE_DATA = {
       badge: "إظهار واقعي متقدم",
       image: "image/vray.png",
       source: "forum",
-      forumUrl: "https://absba.cc/threads/33511/",
+      forumUrl: "https://forum.absba.cc/threads/33511/",
       forums: {
-        absba: "https://absba.cc/threads/33511/"
+        absba: "https://forum.absba.cc/threads/33511/"
       },
       description: "حزمة الإظهار المعماري المتطورة V-Ray 7 مع ملحقات وإضافات الإسكتش اب الهندسية لمحاكاة الإضاءة والمواد بدقة فائقة.",
       features: [
@@ -1439,7 +1439,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/93848/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/93848/",
-        absba: "https://absba.cc/threads/32055/"
+        absba: "https://forum.absba.cc/threads/32055/"
       },
       description: "الأداة الموثوقة لاختيار وتنزيل أي حزمة أوفيس رسمية مباشرة من سيرفرات مايكروسوفت مع التثبيت الصامت والتفعيل المدمج.",
       features: [
@@ -2054,7 +2054,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/44806/",
         zyzoom: "https://zyzoom.net/threads/422544/",
-        absba: "https://absba.cc/threads/20963/"
+        absba: "https://forum.absba.cc/threads/20963/"
       },
       summary: "دليل عملي لتنظيف وتخصيص قائمة الزر الأيمن في ويندوز، إزالة الاختصارات المهملة لتسريع استجابة الماوس، وإضافة وصول مباشر وسريع للأدوات الهندسية وأوامر المسؤول بضغطة زر.",
       content: `### فلسفة تخصيص القائمة
@@ -2078,7 +2078,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/243388/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/243388/",
-        absba: "https://absba.cc/threads/46797/",
+        absba: "https://forum.absba.cc/threads/46797/",
         zyzoom: "https://zyzoom.net/threads/422478/"
       },
       summary: "شرح فكرة برمجية حصرية ومبتكرة ابتكرها م/عامر لتجاوز متطلبات التفعيل وتثبيت كامتاسيا صامتاً مع حل مشاكل العلامة المائية وتحديث النسخة بأمان.",
@@ -2104,7 +2104,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/246422/",
         zyzoom: "https://zyzoom.net/threads/434571/",
-        absba: "https://absba.cc/threads/46953/"
+        absba: "https://forum.absba.cc/threads/46953/"
       },
       summary: "طريقة هندسية عملية وموثقة تتيح للمستخدمين والشركات الترقية المباشرة إلى أحدث إصدارات نظام ويندوز 26H2 مع الحفاظ الكامل على كافة البرامج الهندسية المعقدة وملفات المستخدم.",
       content: `### التحدي الذي يواجه المهندسين
@@ -2129,7 +2129,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/71834/",
         zyzoom: "https://zyzoom.net/threads/411886/",
-        absba: "https://absba.cc/threads/29875/"
+        absba: "https://forum.absba.cc/threads/29875/"
       },
       summary: "طريقة ذكية بدون برامج خارجية لاستخراج ملفات XML لكافة شبكات الواي فاي المخزنة في النظام واسترجاعها بضغطة واحدة بعد الفورمات.",
       content: `### الأمر المباشر لتصدير كافة شبكات الواي فاي:
@@ -2173,7 +2173,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/236508/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/236508/",
-        absba: "https://absba.cc/threads/46485/",
+        absba: "https://forum.absba.cc/threads/46485/",
         zyzoom: "https://zyzoom.net/threads/422313/"
       },
       summary: "طريقة هندسية لتجريد برنامج Foxit PDF من الخدمات الزائدة، والإعلانات، وعمليات التتبع في الخلفية، لإنتاج نسخة خفيفة جداً تفتح المخططات الهندسية الضخمة بسرعة فائقة.",
@@ -2198,7 +2198,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/88842/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/88842/",
-        absba: "https://absba.cc/threads/31204/"
+        absba: "https://forum.absba.cc/threads/31204/"
       },
       summary: "شرح أداة تفريغ مخلفات النظام وكاش برامج الأوتوكاد والريفت والـ Render لكافة حسابات المستخدمين على الجهاز واستعادة عشرات الجيجابايتات من مساحة القرص C.",
       content: `### مشكلة تراكم مخلفات البرامج الهندسية
@@ -2248,7 +2248,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/165990/",
         zyzoom: "https://zyzoom.net/threads/422634/",
-        absba: "https://absba.cc/threads/34631/"
+        absba: "https://forum.absba.cc/threads/34631/"
       },
       summary: "شرح تجهيز نسخة صامتة ومفعلة وخفيفة من برنامج PDF-XChange Editor Plus المفضل لدى المهندسين لإجراء المراجعات والقياسات على المخططات بدون بطء أو استهلاك زائد للموارد.",
       content: `### لماذا يعتبر PDF-XChange الاختيار الأول للمهندسين؟
@@ -2269,9 +2269,9 @@ const SITE_DATA = {
       readTime: "5 دقائق",
       sourceName: "منتديات المشاغب",
       image: "image/priprinter.png",
-      forumUrl: "https://absba.cc/threads/30839/",
+      forumUrl: "https://forum.absba.cc/threads/30839/",
       forums: {
-        absba: "https://absba.cc/threads/30839/"
+        absba: "https://forum.absba.cc/threads/30839/"
       },
       summary: "أداة ذكية بملف CMD مبتكرة من م/عامر لحل المشكلة الشائعة في توقف الطابعات، حذف الملفات العالقة في طابور الطباعة، وإعادة تشغيل خدمة Print Spooler فورياً.",
       content: `### المشكلة الشائعة في بيئات العمل والمكاتب
@@ -2298,7 +2298,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/120058/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/120058/",
-        absba: "https://absba.cc/threads/33859/",
+        absba: "https://forum.absba.cc/threads/33859/",
         zyzoom: "https://zyzoom.net/threads/419066/"
       },
       summary: "استعراض النسخة الحصرية من ويندوز 10 برو المصممة خصيصاً لتلبية متطلبات مهندسي المكاتب الفنية والمواقع مع دمج مسبق لأهم برامج التصميم المعماري والإنشائي.",
@@ -2323,7 +2323,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/179202/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/179202/",
-        absba: "https://absba.cc/threads/18215/",
+        absba: "https://forum.absba.cc/threads/18215/",
         zyzoom: "https://zyzoom.net/threads/427536/"
       },
       summary: "شرح وتجهيز الإصدار الأحدث من عملاق النمذجة المعمارية ثلاثية الأبعاد SketchUp للمهندسين مع حلول التفعيل ومقابس الإخراج الفوري Enscape.",
@@ -2412,9 +2412,9 @@ const SITE_DATA = {
       readTime: "4 دقائق",
       sourceName: "منتديات المشاغب",
       image: "image/oem-info.png",
-      forumUrl: "https://absba.cc/threads/33113/",
+      forumUrl: "https://forum.absba.cc/threads/33113/",
       forums: {
-        absba: "https://absba.cc/threads/33113/"
+        absba: "https://forum.absba.cc/threads/33113/"
       },
       summary: "أداة سريعة بنقرة واحدة لتعديل معلومات خصائص النظام وعرض شعار الماركة الأصلية (HP, Dell, Lenovo, Asus) ورقم الدعم الفني في شاشة إعدادات النظام.",
       content: `### أهمية إضافة هوية OEM
@@ -2434,9 +2434,9 @@ const SITE_DATA = {
       readTime: "4 دقائق",
       sourceName: "منتديات المشاغب",
       image: "image/desktop-icons.png",
-      forumUrl: "https://absba.cc/threads/33283/",
+      forumUrl: "https://forum.absba.cc/threads/33283/",
       forums: {
-        absba: "https://absba.cc/threads/33283/"
+        absba: "https://forum.absba.cc/threads/33283/"
       },
       summary: "سكربت خفيف وفوري لإظهار أو إخفاء أيقونات سطح المكتب الأساسية (هذا الكمبيوتر، لوحة التحكم، مجلد المستخدم، سلة المحذوفات) على ويندوز 10 وويندوز 11 دون الحاجة للبحث في الإعدادات المعقدة.",
       content: `### اختصار وقت ما بعد الفورمات
@@ -2454,7 +2454,7 @@ const SITE_DATA = {
       forumUrl: "https://zyzoom.net/threads/409955/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/102829/",
-        absba: "https://absba.cc/threads/29434/",
+        absba: "https://forum.absba.cc/threads/29434/",
         zyzoom: "https://zyzoom.net/threads/409955/"
       },
       summary: "شرح حصري لكيفية إضافة بيئة الصيانة Win11 PE مباشرة إلى قائمة إقلاع الويندوز على الهاردسك، لإنقاذ الملفات واستعادة النسخ الاحتياطية وإصلاح أخطاء النظام في أي وقت دون الحاجة لفلاشة USB.",
@@ -2475,9 +2475,9 @@ const SITE_DATA = {
       readTime: "6 دقائق",
       sourceName: "منتديات المشاغب",
       image: "image/offline-update.png",
-      forumUrl: "https://absba.cc/threads/32931/",
+      forumUrl: "https://forum.absba.cc/threads/32931/",
       forums: {
-        absba: "https://absba.cc/threads/32931/"
+        absba: "https://forum.absba.cc/threads/32931/"
       },
       summary: "دليل عملي لكيفية استخراج وتنزيل حزم التحديثات التراكمية (KB Updates) بصيغ MSU و CAB مباشرة من خوادم مايكروسوفت وتثبيتها على الأجهزة المعزولة عن الإنترنت.",
       content: `### التحديث في بيئات العمل المعزولة
@@ -2492,9 +2492,9 @@ const SITE_DATA = {
       readTime: "5 دقائق",
       sourceName: "منتديات المشاغب",
       image: "image/verify-iso.png",
-      forumUrl: "https://absba.cc/threads/16523/",
+      forumUrl: "https://forum.absba.cc/threads/16523/",
       forums: {
-        absba: "https://absba.cc/threads/16523/"
+        absba: "https://forum.absba.cc/threads/16523/"
       },
       summary: "شرح فحص التوقيع الرقمي وبصمات الهاش (SHA-1 / SHA-256) لملفات تثبيت ويندوز وأوفيس للتأكد من أنها نسخ رسمية خام غير ملعوب بها.",
       content: `### حماية أجهزة العمل من النسخ الملغومة
@@ -2646,7 +2646,7 @@ const SITE_DATA = {
       forums: {
         sharjah: "https://sharjahsoft.com/threads/165990/",
         zyzoom: "https://zyzoom.net/threads/422634/",
-        absba: "https://absba.cc/threads/34631/"
+        absba: "https://forum.absba.cc/threads/34631/"
       },
       telegramUrl: "https://t.me/pro3mer"
     },
@@ -2675,7 +2675,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/236508/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/236508/",
-        absba: "https://absba.cc/threads/46485/",
+        absba: "https://forum.absba.cc/threads/46485/",
         zyzoom: "https://zyzoom.net/threads/422313/"
       },
       telegramUrl: "https://t.me/pro3mer"
@@ -2690,7 +2690,7 @@ const SITE_DATA = {
       icon: "fas fa-cubes",
       version: "Lumion 2024 / 2025",
       image: "image/lumion.png",
-      officialProofUrl: "https://absba.cc/threads/18821/",
+      officialProofUrl: "https://forum.absba.cc/threads/18821/",
       officialCredit: "إعداد وتطوير م/عامر الحلحلي في منتديات المشاغب وقناة pro3mer",
       description: "حزمة تعريب حصرية ومبتكرة لبرنامج الرندر المعماري الأقوى عالمياً Lumion، صممت لتيسير العمل على المكاتب الهندسية ومصممي الديكور واللاندسكيب بتعريب خامات ومؤثرات وبيئات الإخراج.",
       features: [
@@ -2700,9 +2700,9 @@ const SITE_DATA = {
         "تثبيت مباشر وسريع بنقل ملف اللغة العربية إلى مجلد البرنامج"
       ],
       installGuide: "انسخ ملف التعريب المرفق وضعه في مجلد اللغات داخل مسار تثبيت Lumion، ثم اختر اللغة العربية من قائمة الإعدادات.",
-      forumUrl: "https://absba.cc/threads/18821/",
+      forumUrl: "https://forum.absba.cc/threads/18821/",
       forums: {
-        absba: "https://absba.cc/threads/18821/"
+        absba: "https://forum.absba.cc/threads/18821/"
       },
       telegramUrl: "https://t.me/pro3mer"
     },
@@ -2751,7 +2751,7 @@ const SITE_DATA = {
       forumUrl: "https://sharjahsoft.com/threads/243388/",
       forums: {
         sharjah: "https://sharjahsoft.com/threads/243388/",
-        absba: "https://absba.cc/threads/46797/",
+        absba: "https://forum.absba.cc/threads/46797/",
         zyzoom: "https://zyzoom.net/threads/422478/"
       },
       telegramUrl: "https://t.me/pro3mer"

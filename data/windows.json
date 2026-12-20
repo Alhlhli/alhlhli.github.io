@@ -1,0 +1,446 @@
+[
+  {
+    "id": "win-2026-26h1",
+    "name": "ويندوز 2026 - 26H1 (مايكروسوفت ويندوز + الأوفيس)",
+    "title": "ويندوز 2026 - 26H1 (مايكروسوفت ويندوز + الأوفيس)",
+    "subtitle": "Windows 2026 26H1 Full Integration",
+    "summary": "أحدث إصدارات الويندوز المجهزة بالكامل من م/عامر، مدمج معها أحدث حزم مايكروسوفت أوفيس وأدوات التشغيل، متخطية كافة شروط التثبيت الإجبارية والحسابات.",
+    "description": "أحدث إصدارات الويندوز المجهزة بالكامل من م/عامر، مدمج معها أحدث حزم مايكروسوفت أوفيس وأدوات التشغيل، متخطية كافة شروط التثبيت الإجبارية والحسابات.",
+    "badge": "ويندوز مثبت ومحدث",
+    "badgeType": "hot",
+    "version": "2026 - 26H1",
+    "architecture": "x64",
+    "isoSize": "3.9 GB",
+    "ramUsage": "مستقر وخفيف",
+    "tags": [
+      "ويندوز مثبت ومحدث"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "مدمج معها حزمة الأوفيس الكاملة وتحديثات 2026",
+      "تخطي شروط المعالج و TPM 2.0 و Secure Boot",
+      "تثبيت سريع وخفيف ومستقر لأجهزة العمل والتصميم"
+    ],
+    "sourceName": "منتديات الشارقة سوفت",
+    "forumUrl": "https://sharjahsoft.com/threads/224309/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/224309/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/224309/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win10-engineers",
+    "name": "ويندوز 10 برو خاصة بالمهندسين",
+    "title": "ويندوز 10 برو خاصة بالمهندسين",
+    "subtitle": "Windows 10 Pro CAD & Engineering Workstation",
+    "summary": "نسخة معدة خصيصاً من م/عامر لمهندسي العمارة والمدني والمساحة، مدمج معها خطوط الكاد وأدوات التصميم وأحدث حزم تشغيل البرامج الإنشائية والهندسية.",
+    "description": "نسخة معدة خصيصاً من م/عامر لمهندسي العمارة والمدني والمساحة، مدمج معها خطوط الكاد وأدوات التصميم وأحدث حزم تشغيل البرامج الإنشائية والهندسية.",
+    "badge": "خاص للمهندسين",
+    "badgeType": "primary",
+    "version": "10 Pro Engineers Edition",
+    "architecture": "x64",
+    "isoSize": "3.8 GB",
+    "ramUsage": "مستقر ومثالي للريندر",
+    "tags": [
+      "ويندوز 10",
+      "خاص للمهندسين"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "جاهزة فوراً لتشغيل AutoCAD, Revit, 3ds Max, Primavera بدون أخطاء DLL",
+      "إصلاح مشاكل الخطوط العربية في برامج الرسم والتصميم",
+      "حزم صيانة وتنظيف مدمجة وتفعيل رقمي دائم"
+    ],
+    "sourceName": "منتديات الشارقة والمشاغب وزيزووم",
+    "forumUrl": "https://sharjahsoft.com/threads/120058/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/120058/",
+      "absba": "https://forum.absba.cc/threads/33859/",
+      "zyzoom": "https://zyzoom.net/threads/419066/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/120058/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win10-pro-2025-apps",
+    "name": "ويندوز 10 برو 2025 مع البرامج والأوفيس",
+    "title": "ويندوز 10 برو 2025 مع البرامج والأوفيس",
+    "subtitle": "Windows 10 Pro 2025 Integrated Suite",
+    "summary": "نسخة ويندوز 10 برو الشاملة والمحدثة، مدمج معها أهم البرامج الأساسية بعد الفورمات وحزمة أوفيس مفعلة وجاهزة للعمل المكتبي والهندسي الفوري.",
+    "description": "نسخة ويندوز 10 برو الشاملة والمحدثة، مدمج معها أهم البرامج الأساسية بعد الفورمات وحزمة أوفيس مفعلة وجاهزة للعمل المكتبي والهندسي الفوري.",
+    "badge": "تجميعة متكاملة",
+    "badgeType": "success",
+    "version": "10 Pro 2025",
+    "architecture": "x64",
+    "isoSize": "4.2 GB",
+    "ramUsage": "استهلاك متوازن",
+    "tags": [
+      "ويندوز 10",
+      "تجميعة متكاملة"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "تثبيت صامت لكافة البرامج الأساسية تلقائياً",
+      "حزمة أوفيس كاملة عربي وإنجليزي مفعلة",
+      "خالية من التطبيقات غير الضرورية ومثالية للمكاتب والشركات"
+    ],
+    "sourceName": "منتديات الشارقة سوفت والمشاغب",
+    "forumUrl": "https://sharjahsoft.com/threads/120060/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/120060/",
+      "absba": "https://forum.absba.cc/threads/12713/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/120060/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win10-artist-admin",
+    "name": "ويندوز 10 الفنان (Windows10X10 Admin For Work In 10 Min)",
+    "title": "ويندوز 10 الفنان (Windows10X10 Admin For Work In 10 Min)",
+    "subtitle": "Windows10X10_Admin_For_Work_In10MinWithLive_R25",
+    "summary": "نسخة عمل استثنائية مصممة للإنجاز السريع، تثبيت فوري وإقلاع صاروخي مخصصة لإدارات العمل والمكاتب الفنية مع نظام Live مدمج.",
+    "description": "نسخة عمل استثنائية مصممة للإنجاز السريع، تثبيت فوري وإقلاع صاروخي مخصصة لإدارات العمل والمكاتب الفنية مع نظام Live مدمج.",
+    "badge": "إصدار فائق السرعة",
+    "badgeType": "hot",
+    "version": "10X10 Admin Live R25",
+    "architecture": "x64",
+    "isoSize": "3.1 GB",
+    "ramUsage": "جاهز للعمل في 10 دقائق",
+    "tags": [
+      "ويندوز 10",
+      "إصدار فائق السرعة"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "جاهزة للعمل بالكامل في 10 دقائق بعد التثبيت",
+      "أدوات إدارية مدمجة للمكاتب الهندسية والفنية",
+      "نسخة خفيفة خالية من المعالجات الثقيلة في الخلفية"
+    ],
+    "sourceName": "منتديات الشارقة سوفت",
+    "forumUrl": "https://sharjahsoft.com/threads/127992/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/127992/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/127992/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win11-beta-25h2",
+    "name": "ويندوز 11 بيتا للمطورين (25H2 Build 27774)",
+    "title": "ويندوز 11 بيتا للمطورين (25H2 Build 27774)",
+    "subtitle": "Windows 11 Dev Beta 25H2 Optimized",
+    "summary": "إصدار حديث ومطور ومعدل يتيح تجربة أحدث ميزات نظام ويندوز 11 المستقبلية 25H2 مع الحفاظ على الاستقرار الكامل وتجاوز متطلبات العتاد.",
+    "description": "إصدار حديث ومطور ومعدل يتيح تجربة أحدث ميزات نظام ويندوز 11 المستقبلية 25H2 مع الحفاظ على الاستقرار الكامل وتجاوز متطلبات العتاد.",
+    "badge": "نسخة المطورين",
+    "badgeType": "primary",
+    "version": "25H2 Dev Beta 27774",
+    "architecture": "x64",
+    "isoSize": "3.7 GB",
+    "ramUsage": "خفيف ومطور",
+    "tags": [
+      "ويندوز 11",
+      "نسخة المطورين"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "استعراض ميزات مايكروسوفت الذكية والمستقبلية",
+      "تجاوز شروط TPM 2.0 والمعالجات غير المدعومة",
+      "أداء ممتاز واستقرار عالٍ في المهام البرمجية"
+    ],
+    "sourceName": "منتديات الشارقة وزيزووم والمشاغب",
+    "forumUrl": "https://sharjahsoft.com/threads/131651/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/131651/",
+      "zyzoom": "https://zyzoom.net/threads/428892/",
+      "absba": "https://forum.absba.cc/threads/15866/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/131651/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win11-24h2-3gb",
+    "name": "ويندوز 11 (24H2) مع البرامج والأوفيس بحجم 3 جيجا فقط",
+    "title": "ويندوز 11 (24H2) مع البرامج والأوفيس بحجم 3 جيجا فقط",
+    "subtitle": "Windows 11 24H2 Super Lite 3GB AIO",
+    "summary": "إنجاز تقني مميز لم/عامر بدمج ويندوز 11 الإصدار 24H2 مع حزمة البرامج والأوفيس عربي وإنجليزي داخل ملف ISO لا يتجاوز 3 غيغابايت فقط.",
+    "description": "إنجاز تقني مميز لم/عامر بدمج ويندوز 11 الإصدار 24H2 مع حزمة البرامج والأوفيس عربي وإنجليزي داخل ملف ISO لا يتجاوز 3 غيغابايت فقط.",
+    "badge": "حجم خيالي 3GB",
+    "badgeType": "hot",
+    "version": "11 24H2 Super Lite",
+    "architecture": "x64",
+    "isoSize": "3.0 GB",
+    "ramUsage": "استهلاك ضئيل جداً للرام",
+    "tags": [
+      "ويندوز 11",
+      "خفيف",
+      "ترقية وطوارئ",
+      "حجم خيالي 3GB"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "حجم مصغر جداً (3GB فقط) شامل الويندوز والبرامج والأوفيس",
+      "مثالية لأصحاب الفلاشات الصغيرة وسرعات التحميل المحدودة",
+      "تخطي متطلبات التشغيل والترقية الفورية"
+    ],
+    "sourceName": "منتديات الشارقة سوفت وزيزووم",
+    "forumUrl": "https://sharjahsoft.com/threads/120059/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/120059/",
+      "zyzoom": "https://zyzoom.net/threads/419339/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/120059/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win11-home-2025",
+    "name": "ويندوز 11 هوم 2025 مع البرامج والأوفيس",
+    "title": "ويندوز 11 هوم 2025 مع البرامج والأوفيس",
+    "subtitle": "Windows 11 Home 2025 Productivity Edition",
+    "summary": "إصدار ويندوز 11 هوم موجه للمستخدمين والاستخدام اليومي المنزلي والطلابي، مدمج معه حزم الأوفيس والبرامج اليومية بدون تعقيدات.",
+    "description": "إصدار ويندوز 11 هوم موجه للمستخدمين والاستخدام اليومي المنزلي والطلابي، مدمج معه حزم الأوفيس والبرامج اليومية بدون تعقيدات.",
+    "badge": "إصدار هوم منزلي",
+    "badgeType": "success",
+    "version": "11 Home 2025",
+    "architecture": "x64",
+    "isoSize": "3.9 GB",
+    "ramUsage": "سلس وهادئ",
+    "tags": [
+      "ويندوز 11",
+      "إصدار هوم منزلي"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "واجهة سلسة ومبسطة ومفعلة تلقائياً",
+      "مدمج معها مشغلات الوسائط وبرامج التصفح والـ PDF",
+      "تحديثات 2025 التراكمية بدون استهلاك لموارد المعالج"
+    ],
+    "sourceName": "منتديات الشارقة سوفت",
+    "forumUrl": "https://sharjahsoft.com/threads/120061/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/120061/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/120061/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win11-fast-light-sharjah",
+    "name": "ويندوز 11 سريعة وخفيفة وكاملة مع البرامج والأوفيس",
+    "title": "ويندوز 11 سريعة وخفيفة وكاملة مع البرامج والأوفيس",
+    "subtitle": "Windows 11 Fast & Light Full Suite",
+    "summary": "أحد أشهر إصدارات م/عامر على منتدى الشارقة سوفت وحظي بأكثر من 49 رداً و5K مشاهدة: إصدار كامل سريع ومستقر مع كافة الأدوات الأساسية.",
+    "description": "أحد أشهر إصدارات م/عامر على منتدى الشارقة سوفت وحظي بأكثر من 49 رداً و5K مشاهدة: إصدار كامل سريع ومستقر مع كافة الأدوات الأساسية.",
+    "badge": "شامل وخفيف",
+    "badgeType": "primary",
+    "version": "Windows 11 Fast & Light",
+    "architecture": "x64",
+    "isoSize": "4.1 GB",
+    "ramUsage": "خفيف واستجابة فورية",
+    "tags": [
+      "ويندوز 11",
+      "خفيف",
+      "شامل وخفيف"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "أكثر من 5000 مشاهدة وتفاعل واسع في المنتدى",
+      "استقرار عالي جداً مع مختلف كروت الشاشة والمعالجات",
+      "تفعيل تلقائي ونظيف دون تعديل ملفات النظام الحساسة"
+    ],
+    "sourceName": "منتديات الشارقة سوفت والمشاغب",
+    "forumUrl": "https://sharjahsoft.com/threads/9432/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/9432/",
+      "absba": "https://forum.absba.cc/threads/13310/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/9432/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win10-fast-light-absba",
+    "name": "ويندوز 10 سريعة وخفيفة وكاملة مع معظم البرامج المهمة والأوفيس",
+    "title": "ويندوز 10 سريعة وخفيفة وكاملة مع معظم البرامج المهمة والأوفيس",
+    "subtitle": "Windows 10 Fast & Complete Pro Edition (21K Views)",
+    "summary": "النسخة الأسطورية في منتدى المشاغب التي حققت أكثر من 21 ألف مشاهدة و274 رداً تقديراً لسرعتها الفائقة واستقرارها المثالي على كافة الأجهزة.",
+    "description": "النسخة الأسطورية في منتدى المشاغب التي حققت أكثر من 21 ألف مشاهدة و274 رداً تقديراً لسرعتها الفائقة واستقرارها المثالي على كافة الأجهزة.",
+    "badge": "الأكثر شعبية (21K مشاهدة)",
+    "badgeType": "hot",
+    "version": "Windows 10 Fast & Light Pro",
+    "architecture": "x64",
+    "isoSize": "3.9 GB",
+    "ramUsage": "خفيف جداً",
+    "tags": [
+      "ويندوز 10",
+      "خفيف",
+      "الأكثر شعبية (21K مشاهدة)"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "حققت أكثر من 21 ألف مشاهدة و274 مشاركة في منتدى المشاغب",
+      "حل شامل لمشكلة استهلاك القرص 100% في ويندوز 10",
+      "حزمة أوفيس كاملة وبرامج مدمجة مفعلة وجاهزة للعمل فوراً"
+    ],
+    "sourceName": "منتديات المشاغب",
+    "forumUrl": "https://forum.absba.cc/threads/12713/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/12713/"
+    },
+    "downloadUrl": "https://forum.absba.cc/threads/12713/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win-aio-2025-absba",
+    "name": "ويندوز 2025 AIO (10 برو + 11 هوم + 11 لايت) مع البرامج والأوفيس",
+    "title": "ويندوز 2025 AIO (10 برو + 11 هوم + 11 لايت) مع البرامج والأوفيس",
+    "subtitle": "Windows2025 11+10 Full ar+en With Office Integrated",
+    "summary": "إصدار متكامل يجمع بين ويندوز 10 وويندوز 11 ونسخ لايت خفيفة باللغتين العربية والإنجليزية مع تثبيت تلقائي لحزم الأوفيس والبرامج المهمة.",
+    "description": "إصدار متكامل يجمع بين ويندوز 10 وويندوز 11 ونسخ لايت خفيفة باللغتين العربية والإنجليزية مع تثبيت تلقائي لحزم الأوفيس والبرامج المهمة.",
+    "badge": "تجميعة AIO الشاملة",
+    "badgeType": "hot",
+    "version": "Windows2025 All-In-One",
+    "architecture": "x64",
+    "isoSize": "4.5 GB",
+    "ramUsage": "خيارات متعددة حسب الجهاز",
+    "tags": [
+      "ويندوز 11",
+      "ويندوز 10",
+      "خفيف",
+      "تجميعة AIO الشاملة"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "اختيار النسخة المناسبة لجهازك من قائمة إقلاع واحدة",
+      "مدمج معها أحدث إصدارات Office عربي وإنجليزي",
+      "تفعيل صامت وتخطي فحص المعالجات القديمة"
+    ],
+    "sourceName": "منتديات المشاغب",
+    "forumUrl": "https://forum.absba.cc/threads/33528/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/33528/"
+    },
+    "downloadUrl": "https://forum.absba.cc/threads/33528/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win-tiny-absba",
+    "name": "بناء وتطوير نسخة Windows Tiny خفيفة وسريعة",
+    "title": "بناء وتطوير نسخة Windows Tiny خفيفة وسريعة",
+    "subtitle": "Windows Tiny Super Compact Edition",
+    "summary": "موضوع ونسخة أنشأها م/عامر في منتديات المشاغب تشرح وتبني نسخة ويندوز فائقة الخفة (Tiny)، موجهة للأجهزة الضعيفة والمتوسطة مع إزالة كافة العمليات غير الضرورية.",
+    "description": "موضوع ونسخة أنشأها م/عامر في منتديات المشاغب تشرح وتبني نسخة ويندوز فائقة الخفة (Tiny)، موجهة للأجهزة الضعيفة والمتوسطة مع إزالة كافة العمليات غير الضرورية.",
+    "badge": "نسخة مخففة Tiny",
+    "badgeType": "success",
+    "version": "Windows Tiny Edition",
+    "architecture": "x64",
+    "isoSize": "2.1 GB",
+    "ramUsage": "استهلاك 600MB فقط",
+    "tags": [
+      "خفيف",
+      "نسخة مخففة Tiny"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "حذف كافة البرمجيات الدعائية وتطبيقات مايكروسوفت المثقلة للنظام",
+      "سرعة إقلاع واستجابة لحظية في فتح البرامج والمجلدات",
+      "استقرار تام للأجهزة المحمولة ولابتوبات العمل الميداني"
+    ],
+    "sourceName": "منتديات المشاغب",
+    "forumUrl": "https://forum.absba.cc/threads/46953/",
+    "forums": {
+      "absba": "https://forum.absba.cc/threads/46953/"
+    },
+    "downloadUrl": "https://forum.absba.cc/threads/46953/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win-upgrade-26h2-tool",
+    "name": "طريقة وأداة الترقية المباشرة إلى الإصدار 26H2 بدون فورمات",
+    "title": "طريقة وأداة الترقية المباشرة إلى الإصدار 26H2 بدون فورمات",
+    "subtitle": "Windows Direct Upgrade to 26H2 Guide & Script",
+    "summary": "طريقة حصرية وشرح مفصل ابتكره م/عامر للترقية المباشرة لأي جهاز كمبيوتر إلى أحدث إصدار 26H2 في مكانه دون فقد الملفات أو البرامج أو التراخيص.",
+    "description": "طريقة حصرية وشرح مفصل ابتكره م/عامر للترقية المباشرة لأي جهاز كمبيوتر إلى أحدث إصدار 26H2 في مكانه دون فقد الملفات أو البرامج أو التراخيص.",
+    "badge": "ترقية مباشرة بدون فورمات",
+    "badgeType": "warning",
+    "version": "26H2 In-Place Upgrade Tool",
+    "architecture": "All Windows PCs",
+    "isoSize": "أداة برمجية خفيفة",
+    "ramUsage": "بدون استهلاك",
+    "tags": [
+      "ترقية وطوارئ",
+      "ترقية مباشرة بدون فورمات"
+    ],
+    "image": "image/webp/windows-editions.webp",
+    "imageFallback": "image/windows-editions.png",
+    "features": [
+      "ترقية في مكانك (In-Place Upgrade) بدون الحاجة لعمل فورمات",
+      "تخطي فحص متطلبات TPM 2.0 والمعالجات غير المدعومة تلقائياً",
+      "الحفاظ على كافة المستندات والتفعيلات السابقة"
+    ],
+    "sourceName": "منتديات الشارقة سوفت وزيزووم",
+    "forumUrl": "https://sharjahsoft.com/threads/246422/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/246422/",
+      "zyzoom": "https://zyzoom.net/threads/434571/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/246422/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  },
+  {
+    "id": "win-pe-strelec",
+    "name": "اسطوانة صيانة الطوارئ WinPE Sergei Strelec x86/x64",
+    "title": "اسطوانة صيانة الطوارئ WinPE Sergei Strelec x86/x64",
+    "subtitle": "WinPE11_10_8_Sergei_Strelec_x86_x64_English",
+    "summary": "نظام صيانة الطوارئ المتكامل للإقلاع من الفلاشة أو القرص الصلب لإصلاح مشاكل الويندوز واستعادة الملفات المحذوفة وتقسيم الهاردوير.",
+    "description": "نظام صيانة الطوارئ المتكامل للإقلاع من الفلاشة أو القرص الصلب لإصلاح مشاكل الويندوز واستعادة الملفات المحذوفة وتقسيم الهاردوير.",
+    "badge": "نظام طوارئ وإنقاذ",
+    "badgeType": "primary",
+    "version": "WinPE Sergei Strelec",
+    "architecture": "x64 / x86",
+    "isoSize": "نظام إقلاع محمول",
+    "ramUsage": "بيئة RAMDisk مباشرة",
+    "tags": [
+      "ترقية وطوارئ",
+      "نظام طوارئ وإنقاذ"
+    ],
+    "image": "image/webp/winpe-boot.webp",
+    "imageFallback": "image/winpe-boot.png",
+    "features": [
+      "إقلاع فوري لصيانة الأجهزة عند انهيار الويندوز الأساسي",
+      "مدمج بأقوى أدوات فحص العتاد والهارد ديسك وإزالة الفيروسات",
+      "أدوات نسخ احتياطي واستعادة Ghost و Acronis"
+    ],
+    "sourceName": "منتديات الشارقة وزيزووم والمشاغب",
+    "forumUrl": "https://sharjahsoft.com/threads/102829/",
+    "forums": {
+      "sharjah": "https://sharjahsoft.com/threads/102829/",
+      "zyzoom": "https://zyzoom.net/threads/409955/",
+      "absba": "https://forum.absba.cc/threads/29434/"
+    },
+    "downloadUrl": "https://sharjahsoft.com/threads/102829/",
+    "telegramUrl": "https://t.me/pro3mer",
+    "updatedAt": "2026"
+  }
+]

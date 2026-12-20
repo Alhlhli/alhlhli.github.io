@@ -1,0 +1,410 @@
+/* ===================================================================
+   Base Styles, Layers, Fonts, View Transitions & Scroll Animations
+   RTL-first Arabic, logical properties only, NO letter-spacing/text-transform on Arabic
+   =================================================================== */
+
+@layer reset, tokens, base, components, utilities;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body,
+  h1, h2, h3, h4, h5, h6,
+  p, figure, blockquote, dl, dd {
+    margin: 0;
+  }
+
+  ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  img, svg, video, picture {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  img {
+    block-size: auto;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  button {
+    cursor: pointer;
+    background: none;
+    border: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer base {
+  /* Self-hosted variable fonts (arabic + latin subsets) */
+  @font-face {
+    font-family: 'Readex Pro';
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+    src: url('../assets/fonts/readex-pro-arabic.woff2') format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+  }
+
+  @font-face {
+    font-family: 'Readex Pro';
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+    src: url('../assets/fonts/readex-pro-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 400 900;
+    font-display: swap;
+    src: url('../assets/fonts/cairo-arabic.woff2') format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+  }
+
+  @font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 400 900;
+    font-display: swap;
+    src: url('../assets/fonts/cairo-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  @font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('../assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+
+  html {
+    direction: rtl;
+    font-family: var(--font-body);
+    font-size: 16px;
+    scroll-behavior: smooth;
+    scroll-padding-block-start: calc(var(--header-height) + 1.25rem);
+    scroll-padding-block-end: calc(var(--bottom-nav-height) + 1.5rem);
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  body {
+    min-block-size: 100svh;
+    position: relative;
+    isolation: isolate;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    font-size: var(--text-base);
+    line-height: 1.72;
+    overflow-x: clip;
+    padding-block-end: calc(var(--bottom-nav-height) + 1.25rem);
+    transition: background-color var(--dur-normal) var(--ease-out), color var(--dur-normal) var(--ease-out);
+
+    @media (min-width: 60rem) {
+      padding-block-end: 0;
+    }
+
+    /* GPU-friendly fixed architectural background layer (no mobile scroll jank) */
+    &::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        radial-gradient(48rem 32rem at 88% -4%, var(--glow-primary), transparent 68%),
+        radial-gradient(42rem 28rem at 8% 12%, var(--glow-brass), transparent 70%),
+        linear-gradient(to inline-end, var(--surface-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--surface-grid) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 3.5rem 3.5rem, 3.5rem 3.5rem;
+    }
+  }
+
+  /* Directional support when switched to English (LTR) */
+  :root[dir='ltr'] .dir-flip {
+    transform: scaleX(-1);
+  }
+
+  :root[lang='en'] body {
+    font-family: 'Readex Pro', 'Cairo', 'Segoe UI', system-ui, sans-serif;
+  }
+
+  :root[dir='ltr'] .card-media .yt-duration {
+    inset-inline-start: auto;
+    inset-inline-end: 0.5rem;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--text-primary);
+    line-height: 1.28;
+    text-wrap: balance;
+    font-weight: 700;
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+  }
+
+  p {
+    text-wrap: pretty;
+    color: var(--text-secondary);
+  }
+
+  code, pre, kbd, .mono {
+    font-family: var(--font-mono);
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  code {
+    font-size: 0.9em;
+    background-color: var(--surface-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.35rem;
+    padding-inline: 0.38rem;
+    padding-block: 0.08rem;
+    color: var(--accent);
+    word-break: break-word;
+  }
+
+  pre {
+    background-color: var(--surface-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    overflow-x: auto;
+    max-inline-size: 100%;
+    text-align: start;
+  }
+
+  pre code {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--text-primary);
+    word-break: normal;
+  }
+
+  /* Accessible focus ring */
+  :focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-offset);
+    border-radius: var(--radius-sm);
+  }
+
+  /* Skip link */
+  .skip-link {
+    position: fixed;
+    inset-block-start: -100%;
+    inset-inline-start: var(--space-4);
+    z-index: 9999;
+    background-color: var(--accent);
+    color: var(--text-on-accent);
+    font-family: var(--font-display);
+    font-weight: 700;
+    padding-inline: var(--space-5);
+    padding-block: var(--space-3);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    transition: inset-block-start var(--dur-fast) var(--ease-out);
+
+    &:focus {
+      inset-block-start: var(--space-4);
+    }
+  }
+
+  /* Icon baseline */
+  .icon {
+    inline-size: 1.15em;
+    block-size: 1.15em;
+    flex-shrink: 0;
+    display: inline-block;
+    vertical-align: -0.18em;
+  }
+
+  /* Layout container */
+  .container {
+    inline-size: min(100% - 2rem, var(--container-max));
+    margin-inline: auto;
+
+    @media (min-width: 48rem) {
+      inline-size: min(100% - 3rem, var(--container-max));
+    }
+  }
+
+  /* Screen-reader only */
+  .sr-only {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+
+/* Native cross-document View Transitions (progressive enhancement) */
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Universal reading progress bar (CSS scroll-timeline + JS fallback var) */
+.reading-progress {
+  position: fixed;
+  inset-block-start: var(--header-height);
+  inset-inline: 0;
+  block-size: 3px;
+  z-index: 98;
+  background-image: linear-gradient(to inline-end, var(--accent), var(--brass));
+  transform-origin: inline-start center;
+  transform: scaleX(var(--scroll-progress, 0));
+  pointer-events: none;
+  border-radius: 0 0 2px 2px;
+}
+
+/* Safe progressive reveal (visible by default without JS) */
+@media (prefers-reduced-motion: no-preference) {
+  html.js-motion [data-reveal] {
+    opacity: 0;
+    transform: translateY(1.25rem) scale(0.985);
+    transition:
+      opacity var(--dur-slow) var(--ease-out),
+      transform var(--dur-slow) var(--ease-out);
+    transition-delay: calc(var(--stagger, 0) * 55ms);
+  }
+
+  html.js-motion [data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  @supports (interpolate-size: allow-keywords) {
+    :root {
+      interpolate-size: allow-keywords;
+    }
+    details::details-content {
+      block-size: 0;
+      opacity: 0;
+      overflow-y: clip;
+      transition:
+        block-size var(--dur-normal) var(--ease-out),
+        opacity var(--dur-normal) var(--ease-out),
+        content-visibility var(--dur-normal) allow-discrete;
+    }
+    details[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+    }
+  }
+}
+
+/* CSS-only Scroll-Driven Animations (progressive enhancement) */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes progress-grow {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .reading-progress {
+      animation: progress-grow linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+@layer utilities {
+  .stack-sm {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .stack-md {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .stack-lg {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .cluster {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .muted {
+    color: var(--text-muted);
+  }
+
+  .small {
+    font-size: var(--text-sm);
+  }
+}
