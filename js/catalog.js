@@ -52,7 +52,7 @@ export function initCatalog() {
       const tagsText = (el.dataset.tags || '').toLowerCase();
       const typeAttr = (el.dataset.type || '').toLowerCase();
 
-      const catOk = activeFilter === 'all'
+      const catOk = activeFilter === 'github' ? el.dataset.github === 'true' : activeFilter === 'all'
         ? true
         : (activeFilter === 'created' || activeFilter === 'tutorial')
           ? typeAttr === activeFilter
@@ -87,10 +87,15 @@ export function initCatalog() {
       const res = await fetch(jsonUrl);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const payload = await res.json();
-      const rows = type === 'youtube-videos' ? (payload.videos || []) : payload;
+      const rows = grid.hasAttribute('data-custom') ? payload.filter(item => item.programType === 'created')
+        : type === 'youtube-videos' ? (payload.videos || []) : payload;
       dataCache.set(type, rows);
       if (Array.isArray(rows) && rows.length) {
-        grid.innerHTML = rows.map((row) => renderCard(type, row)).join('');
+        // Preserve the browser's fragment target on direct links to a rendered card.
+        const linked = document.getElementById(location.hash.slice(1));
+        if (!linked || !grid.contains(linked)) {
+          grid.innerHTML = rows.map(row => renderCard(type, row)).join('');
+        }
         applyDictionary(getLang(), grid);
         applyFilters();
       }

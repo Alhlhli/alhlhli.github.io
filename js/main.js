@@ -217,40 +217,22 @@ function initCounters() {
   const counters = document.querySelectorAll('[data-count-target]');
   if (!counters.length || REDUCED_MOTION || !('IntersectionObserver' in window)) return;
 
-  const frames = new WeakMap();
-  const animate = (el) => {
-    cancelAnimationFrame(frames.get(el));
-    const target = Number(el.dataset.countTarget || '0');
-    const prefix = el.dataset.countPrefix || '';
-    if (!Number.isFinite(target) || target <= 0) return;
-
-    const duration = 760;
-    const start = performance.now();
-    const tick = (now) => {
-      const p = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = `${prefix}${Math.round(eased * target)}`;
-      if (p < 1) frames.set(el, requestAnimationFrame(tick));
-      else el.textContent = `${prefix}${target}`;
-    };
-    frames.set(el, requestAnimationFrame(tick));
-  };
-
-  const observer = new IntersectionObserver((entries, obs) => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) {
-        animate(entry.target);
-        obs.unobserve(entry.target);
+  const observer = new IntersectionObserver(entries => {
+    for (const {target: el, isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      observer.unobserve(el);
+      const total = Number(el.dataset.countTarget);
+      const prefix = el.dataset.countPrefix || '';
+      const start = performance.now();
+      function tick(now) {
+        const progress = Math.max(0, Math.min(1, (now - start) / 1050));
+        el.textContent = prefix + Math.floor(total * progress);
+        if (progress < 1) requestAnimationFrame(tick);
       }
+      tick(start);
     }
-  }, { threshold: 0.4 });
-
-  counters.forEach(el => {
-    observer.observe(el);
-    const tile = el.closest('.stat-tile');
-    tile?.addEventListener('pointerenter', () => animate(el));
-    tile?.addEventListener('focus', () => animate(el));
-  });
+  }, { threshold: .35 });
+  counters.forEach(el => observer.observe(el));
 }
 
 function initBackToTop() {
@@ -340,18 +322,18 @@ if (document.readyState === 'loading') {
   boot();
 }
 
-// Keep the native pointer and add a trailing focus ring for mouse users.
-if (FINE_POINTER && !REDUCED_MOTION) {
-  const ring = document.createElement('div');
-  ring.className = 'pointer-ring';
-  document.body.append(ring);
-  document.addEventListener('pointermove', e => {
-    ring.style.translate = (e.clientX - 15) + 'px ' + (e.clientY - 15) + 'px';
-    ring.classList.toggle('active', !!e.target.closest('a,button,summary,canvas,input'));
-    ring.hidden = e.pointerType !== 'mouse';
-  }, {passive:true});
-  document.documentElement.addEventListener('pointerleave', () => ring.hidden = true);
-  document.addEventListener('pointerdown', () => ring.animate(
-    [{scale:0.65,opacity:1},{scale:2,opacity:0}], {duration:320}
-  ));
-}
+
+const filters = document.getElementById('update-filters');
+filters?.addEventListener('click', event => {
+  const selected = event.target.closest('[data-group]');
+  if (!selected) return;
+  const group = selected.dataset.group;
+  const update = () => {
+    for (const btn of filters.children) btn.setAttribute('aria-pressed', String(btn === selected));
+    document.querySelectorAll('[data-entry]').forEach(row => {
+      row.hidden = group !== 'all' && row.dataset.entry !== group;
+    });
+  };
+  if (!REDUCED_MOTION && document.startViewTransition) document.startViewTransition(update);
+  else update();
+});

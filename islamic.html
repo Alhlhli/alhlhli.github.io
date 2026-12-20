@@ -41,6 +41,7 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/studio.css">
+  <script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":"header a[href$='.html']"},"eagerness":"moderate"}]}</script>
 
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alhlhli.github.io/#website","url":"https://alhlhli.github.io/","name":"م. عامر الحلحلي | AL3MER","inLanguage":"ar","publisher":{"@id":"https://alhlhli.github.io/#person"}},{"@type":"Person","@id":"https://alhlhli.github.io/#person","name":"م. عامر الحلحلي","alternateName":["عامر عبده محمد عامر الحلحلي","Amer Al-Hlhli","AL3MER","pro3mer"],"jobTitle":"مهندس معماري أول ومدير مشاريع ومدير المكتب الفني","url":"https://alhlhli.github.io/","image":"https://alhlhli.github.io/assets/amer_profile.jpg","email":"mailto:alhlhli@gmail.com","telephone":"+966 504667646","sameAs":["https://github.com/alhlhli","https://www.youtube.com/@hlhli","https://t.me/pro3mer","https://t.me/alhlhli","https://wa.me/966504667646"],"memberOf":[{"@type":"Organization","name":"الهيئة السعودية للمهندسين","identifier":"422384"},{"@type":"Organization","name":"نقابة المهندسين اليمنيين"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"جامعة صنعاء"},{"@type":"CollegeOrUniversity","name":"جامعة العلوم والتكنولوجيا"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل تعمل هذه المنصات الإسلامية على الهواتف بدون تطبيق؟","acceptedAnswer":{"@type":"Answer","text":"نعم، جميعها تطبيقات ويب متجاوبة تعمل مباشرة من متصفح الجوال والحاسوب والأجهزة اللوحية، ومستضافة عبر GitHub Pages."}},{"@type":"Question","name":"هل تتوفر الأكواد المصدرية للمشاريع الإسلامية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، روابط مستودعات GitHub موجودة داخل كل بطاقة لمن يرغب بالاطلاع أو المساهمة أو الاستفادة في مشاريع خيرية."}}]}]}</script>
 </head>
@@ -60,13 +61,12 @@
 
       <nav class="desktop-nav" aria-label="التنقل الرئيسي">
         <a href="index.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-home"></use></svg><span data-i18n="nav.index">الرئيسية</span></a>
-        <a href="engineering.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></a>
-        <a href="lisps.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></a>
-        <a href="windows.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></a>
-        <a href="programs.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></a>
-        <button type="button" class="nav-link more-trigger" popovertarget="nav-more-popover" aria-haspopup="true">
-          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layers"></use></svg><span data-i18n="nav.more">المزيد</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg>
-        </button>
+        <a href="engineering.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع</span></a>
+        <a href="lisps.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">الليسبات</span></a>
+        <a href="windows.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">ويندوز</span></a>
+        <a href="custom.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.custom">البرامج المخصصة</span></a>
+        <a href="programs.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج</span></a>
+        <a href="updates.html" class="nav-link"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layers"></use></svg><span data-i18n="nav.updates">ما الجديد؟</span></a>
       </nav>
 
       <div class="header-actions">
@@ -84,18 +84,10 @@
         </button>
       </div>
     </div>
-  </header>
-
-  <div id="nav-more-popover" class="popover-panel popover-more" popover>
-    <div class="popover-title" data-i18n="nav.moreTitle">أقسام إضافية</div>
-    <nav class="popover-list" aria-label="أقسام إضافية">
-      <a href="localization.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
-      <a href="islamic.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
-      <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
-      <a href="articles.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></span></a>
-      <a href="youtube.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></span></a>
+    <nav class="resource-nav" aria-label="المكتبات والقنوات">
+      <a href="localization.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></a><a href="islamic.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></a><a href="telegram.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></a><a href="articles.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-text"></use></svg><span data-i18n="nav.articles">المقالات</span></a><a href="youtube.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-play"></use></svg><span data-i18n="nav.youtube">شروحات اليوتيوب</span></a>
     </nav>
-  </div>
+  </header>
 
   <div id="mobile-nav-popover" class="popover-panel" popover>
     <div class="popover-controls">
@@ -112,7 +104,9 @@
       <a href="engineering.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="nav.engineering">المشاريع الهندسية</span></span></a>
       <a href="lisps.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="nav.lisps">ليسبات كاد</span></span></a>
       <a href="windows.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-windows"></use></svg><span data-i18n="nav.windows">نسخ الويندوز</span></span></a>
+      <a href="custom.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.custom">البرامج المخصصة</span></span></a>
       <a href="programs.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="nav.programs">البرامج والمشاريع</span></span></a>
+      <a href="updates.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layers"></use></svg><span data-i18n="nav.updates">ما الجديد؟</span></span></a>
       <a href="localization.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-globe"></use></svg><span data-i18n="nav.localization">تعريب البرامج</span></span></a>
       <a href="islamic.html" class="popover-item" aria-current="page"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-moon-star"></use></svg><span data-i18n="nav.islamic">صفحات إسلامية</span></span></a>
       <a href="telegram.html" class="popover-item"><span class="popover-item-main"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-telegram"></use></svg><span data-i18n="nav.telegram">قنوات التليجرام</span></span></a>
@@ -140,19 +134,39 @@
             <input type="search" id="catalog-search" class="search-input" placeholder="ابحث في المنصات الإسلامية (مشغل، راديو، قاعدة بيانات، رمضان)..." data-i18n-placeholder="isl.searchPh">
           </div>
           <div class="filter-bar" role="group" aria-label="تصفية المنصات الإسلامية">
-            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">كافة المنصات (5)</button>
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">كافة المنصات (6)</button>
             <button type="button" class="filter-pill" data-filter="تطبيقات القرآن الكريم" aria-pressed="false">مشغل القرآن</button>
             <button type="button" class="filter-pill" data-filter="بث مباشر وإذاعات" aria-pressed="false">راديو القرآن</button>
             <button type="button" class="filter-pill" data-filter="علوم القرآن والبيانات" aria-pressed="false">قواعد البيانات</button>
             <button type="button" class="filter-pill" data-filter="تطبيقات العبادات" aria-pressed="false">محراب رمضان</button>
             <button type="button" class="filter-pill" data-filter="قنوات تيليجرام" aria-pressed="false">قناة القرآن</button>
           </div>
-          <p id="catalog-count" class="results-count" aria-live="polite">عرض 5 من أصل 5</p>
+          <p id="catalog-count" class="results-count" aria-live="polite">عرض 6 من أصل 6</p>
         </div>
 
         <h2 class="sr-only">قائمة المنصات الإسلامية</h2>
         <div class="catalog-grid" data-catalog="islamic" data-json="data/islamic.json">
           
+      <div class="card-slot" data-item data-tags="تطبيقات القرآن الكريم|the-teacher-quran|javascript|github" data-search="المصحف المعلّم المصحف المعلّم تلاوة متزامنة مع نص الآيات استمع إلى تلاوات تسعة مشايخ وتابع الآيات بالتزامن مع القراءة في سور القرآن الكريم الـ114. استمع إلى تلاوات تسعة مشايخ وتابع الآيات بالتزامن مع القراءة في سور القرآن الكريم الـ114. تطبيقات القرآن الكريم javascript تطبيقات القرآن الكريم the-teacher-quran javascript github" id="gh-the-teacher-quran">
+        <article class="card interactive-card">
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge badge-success card-featured">تطبيق ويب</span>
+              <span class="badge badge-neutral">تطبيقات القرآن الكريم</span>
+            </div>
+            <h3 class="card-title">المصحف المعلّم</h3>
+            <p class="card-subtitle">تلاوة متزامنة مع نص الآيات</p>
+            <p class="card-desc">استمع إلى تلاوات تسعة مشايخ وتابع الآيات بالتزامن مع القراءة في سور القرآن الكريم الـ114.</p>
+            
+            <div class="card-actions">
+              <a href="https://alhlhli.github.io/The-teacher-Quran/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-external"></use></svg><span data-i18n="card.openLive">فتح المنصة المباشرة</span></a>
+              <a href="https://github.com/Alhlhli/The-teacher-Quran" target="_blank" rel="noopener noreferrer" class="btn btn-sm"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-github"></use></svg><span>GitHub</span></a>
+              
+              
+            </div>
+          </div>
+        </article>
+      </div>
       <div class="card-slot" data-item data-tags="تطبيقات القرآن الكريم|مشروع حي أونلاين" data-search="مشغل القرآن الكريم الرقمي (quran player) مشغل القرآن الكريم الرقمي (quran player) تطبيق ويب متجاوب للاستماع للقرآن الكريم كاملاً مشغل متطور وعصري للقرآن الكريم، يتيح الاستماع لكبار القراء بتلاوات خاشعة ونقية مع ميزة حفظ موضع الاستماع، قوائم تشغيل متسلسلة للسور، وتصميم متجاوب يعمل بسلاسة على كافة الأجهزة. مشغل متطور وعصري للقرآن الكريم، يتيح الاستماع لكبار القراء بتلاوات خاشعة ونقية مع ميزة حفظ موضع الاستماع، قوائم تشغيل متسلسلة للسور، وتصميم متجاوب يعمل بسلاسة على كافة الأجهزة. تطبيقات القرآن الكريم تطبيقات القرآن الكريم مشروع حي أونلاين" id="quran-player">
         <article class="card interactive-card">
           <div class="card-body">
@@ -307,6 +321,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="stack-sm">
+          <img src="assets/amer_profile-320.webp" width="72" height="72" loading="lazy" style="border-radius:50%" alt="عامر الحلحلي">
           <strong style="font-family: var(--font-display); font-size: var(--text-lg);" data-i18n="brand.footerTitle">م. عامر الحلحلي (AL3MER)</strong>
           <p class="small" data-i18n="brand.footerDesc">مهندس معماري أول ومدير مشاريع ومدير المكتب الفني • عضو الهيئة السعودية للمهندسين (422384) ونقابة المهندسين اليمنيين.</p>
           <p class="small muted"><a href="tel:+966504667646" class="mono" style="direction:ltr;unicode-bidi:isolate;">+966 504667646</a> • <a href="mailto:alhlhli@gmail.com">alhlhli@gmail.com</a></p>
@@ -344,7 +359,7 @@
     <a href="engineering.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-building"></use></svg><span data-i18n="bnav.engineering">المشاريع</span></a>
     <a href="lisps.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-compass"></use></svg><span data-i18n="bnav.lisps">الليسبات</span></a>
     <a href="programs.html" class="bottom-nav-item"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg><span data-i18n="bnav.programs">البرامج</span></a>
-    <button type="button" class="bottom-nav-item" popovertarget="mobile-nav-popover" aria-label="المزيد من الأقسام"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg><span data-i18n="bnav.more">المزيد</span></button>
+    <button type="button" class="bottom-nav-item" popovertarget="mobile-nav-popover" aria-label="قائمة الأقسام"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg><span data-i18n="nav.menu">القائمة</span></button>
   </nav>
 
   <div class="floating-contact">

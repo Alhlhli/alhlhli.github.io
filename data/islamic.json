@@ -1,5 +1,28 @@
 [
   {
+    "id": "gh-the-teacher-quran",
+    "title": "المصحف المعلّم",
+    "name": "المصحف المعلّم",
+    "description": "استمع إلى تلاوات تسعة مشايخ وتابع الآيات بالتزامن مع القراءة في سور القرآن الكريم الـ114.",
+    "summary": "استمع إلى تلاوات تسعة مشايخ وتابع الآيات بالتزامن مع القراءة في سور القرآن الكريم الـ114.",
+    "category": "تطبيقات القرآن الكريم",
+    "tech": "JavaScript",
+    "tags": [
+      "تطبيقات القرآن الكريم",
+      "The-teacher-Quran",
+      "JavaScript",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/The-teacher-Quran",
+    "updatedAt": "2026-10-18",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "تطبيق ويب",
+    "liveUrl": "https://alhlhli.github.io/The-teacher-Quran/",
+    "subtitle": "تلاوة متزامنة مع نص الآيات"
+  },
+  {
     "id": "quran-player",
     "name": "مشغل القرآن الكريم الرقمي (Quran Player)",
     "title": "مشغل القرآن الكريم الرقمي (Quran Player)",

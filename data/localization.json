@@ -1,5 +1,157 @@
 [
   {
+    "id": "loc-argus",
+    "title": "تعريب Argus",
+    "name": "تعريب Argus",
+    "category": "أدوات ويندوز",
+    "description": "ترجمة واجهة مدير المهام لمتابعة العمليات واستهلاك موارد النظام بالعربية.",
+    "summary": "ترجمة واجهة مدير المهام لمتابعة العمليات واستهلاك موارد النظام بالعربية.",
+    "originalName": "Argus",
+    "version": "2026-12-07",
+    "tags": [
+      "Argus",
+      "أدوات ويندوز",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/Argus/commit/af184c55c79e47059a80d2b130b09b06069ac88e",
+    "githubUrl": "https://github.com/Alhlhli/Argus",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "loc-hew",
+    "title": "تعريب Hew",
+    "name": "تعريب Hew",
+    "category": "النمذجة ثلاثية الأبعاد",
+    "description": "تعريب واجهة النمذجة ثلاثية الأبعاد ودعم اتجاه العرض من اليمين إلى اليسار.",
+    "summary": "تعريب واجهة النمذجة ثلاثية الأبعاد ودعم اتجاه العرض من اليمين إلى اليسار.",
+    "originalName": "Hew",
+    "version": "2026-11-06",
+    "tags": [
+      "Hew",
+      "النمذجة ثلاثية الأبعاد",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/hew/commit/256c46ebfa51dea1623a15e1e63d86283bbe7b72",
+    "githubUrl": "https://github.com/Alhlhli/hew",
+    "updatedAt": "2026-11-06"
+  },
+  {
+    "id": "loc-ingetrazo",
+    "title": "تعريب Ingetrazo",
+    "name": "تعريب Ingetrazo",
+    "category": "التصميم المعماري",
+    "description": "ترجمة أدوات الرسم والنمذجة المعمارية في ملف اللغة العربية ar.json.",
+    "summary": "ترجمة أدوات الرسم والنمذجة المعمارية في ملف اللغة العربية ar.json.",
+    "originalName": "Ingetrazo",
+    "version": "2026-10-30",
+    "tags": [
+      "Ingetrazo",
+      "التصميم المعماري",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/ingetrazo/commit/755a9110119bf5ea6d685757f90931b34a5b0f5e",
+    "githubUrl": "https://github.com/Alhlhli/ingetrazo",
+    "updatedAt": "2026-10-30"
+  },
+  {
+    "id": "loc-mpc-qt",
+    "title": "تعريب MPC-QT",
+    "name": "تعريب MPC-QT",
+    "category": "مشغلات الوسائط",
+    "description": "ترجمة واجهة مشغل الوسائط المبني على Qt وmpv إلى العربية.",
+    "summary": "ترجمة واجهة مشغل الوسائط المبني على Qt وmpv إلى العربية.",
+    "originalName": "MPC-QT",
+    "version": "2026-10-01",
+    "tags": [
+      "MPC-QT",
+      "مشغلات الوسائط",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/mpc-qt/commit/98406beca3cb11f8d58647557ce471d708366c07",
+    "githubUrl": "https://github.com/Alhlhli/mpc-qt",
+    "updatedAt": "2026-10-01"
+  },
+  {
+    "id": "loc-windirstat",
+    "title": "تعريب WinDirStat",
+    "name": "تعريب WinDirStat",
+    "category": "أدوات ويندوز",
+    "description": "تعريب أداة تحليل مساحة القرص واستعراض أحجام الملفات والمجلدات.",
+    "summary": "تعريب أداة تحليل مساحة القرص واستعراض أحجام الملفات والمجلدات.",
+    "originalName": "WinDirStat",
+    "version": "2026-09-08",
+    "tags": [
+      "WinDirStat",
+      "أدوات ويندوز",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/windirstat/commit/f9d7b4eca0e5f2970e4ad3e544c82e8f360fa782",
+    "githubUrl": "https://github.com/Alhlhli/windirstat",
+    "updatedAt": "2026-09-08"
+  },
+  {
+    "id": "loc-micaforeveryone",
+    "title": "تعريب Mica For Everyone",
+    "name": "تعريب Mica For Everyone",
+    "category": "تخصيص ويندوز",
+    "description": "ترجمة إعدادات تأثيرات شريط عنوان النوافذ في ويندوز.",
+    "summary": "ترجمة إعدادات تأثيرات شريط عنوان النوافذ في ويندوز.",
+    "originalName": "Mica For Everyone",
+    "version": "2023-07-02",
+    "tags": [
+      "Mica For Everyone",
+      "تخصيص ويندوز",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/MicaForEveryone/commit/f9b00d139d048b18bf8fff5a899490d4825c0d94",
+    "githubUrl": "https://github.com/Alhlhli/MicaForEveryone",
+    "updatedAt": "2023-07-02"
+  },
+  {
+    "id": "loc-mydockfinder-for-win10-win11",
+    "title": "تعريب MyDockFinder",
+    "name": "تعريب MyDockFinder",
+    "category": "تخصيص ويندوز",
+    "description": "تحديث ترجمة واجهة شريط التطبيقات على ويندوز 10 و11.",
+    "summary": "تحديث ترجمة واجهة شريط التطبيقات على ويندوز 10 و11.",
+    "originalName": "MyDockFinder",
+    "version": "2023-07-02",
+    "tags": [
+      "MyDockFinder",
+      "تخصيص ويندوز",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/mydockfinder-for-Win10-Win11/commit/8a6843da4e76a75fafa410b3391e9b73179b75cf",
+    "githubUrl": "https://github.com/Alhlhli/mydockfinder-for-Win10-Win11",
+    "updatedAt": "2023-07-02"
+  },
+  {
+    "id": "loc-sharex",
+    "title": "تعريب ShareX",
+    "name": "تعريب ShareX",
+    "category": "التقاط الشاشة",
+    "description": "مساهمة في ترجمة ملفات واجهة التقاط الشاشة ومشاركة الصور.",
+    "summary": "مساهمة في ترجمة ملفات واجهة التقاط الشاشة ومشاركة الصور.",
+    "originalName": "ShareX",
+    "version": "2023-07-01",
+    "tags": [
+      "ShareX",
+      "التقاط الشاشة",
+      "GitHub"
+    ],
+    "badge": "مساهمة تعريب",
+    "contributionUrl": "https://github.com/Alhlhli/ShareX/commit/319fbb5ddefcf416c3497d26eb71c79f0ad6f231",
+    "githubUrl": "https://github.com/Alhlhli/ShareX",
+    "updatedAt": "2023-07-01"
+  },
+  {
     "id": "loc-pdf-xchange",
     "name": "تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل",
     "title": "تعريب برنامج PDF-XChange Editor Plus الهندسي الشامل",
@@ -282,7 +434,7 @@
     "summary": "ملفات التعريب الرسمية المعتمدة لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت.",
     "description": "ملفات التعريب الرسمية المعتمدة لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي، مع تعريب الإعدادات المسبقة ومعادل الصوت.",
     "category": "مشغلات الميديا والصوتيات",
-    "badge": "مشروع GitHub معتمد",
+    "badge": "مساهمة تعريب",
     "badgeType": "primary",
     "version": "FxSound Arabic Edition",
     "tags": [
@@ -291,8 +443,8 @@
     ],
     "image": "image/webp/fxsound.webp",
     "imageFallback": "image/fxsound.png",
-    "officialProofUrl": "https://github.com/Alhlhli/Resources",
-    "officialCredit": "مستودع التعريب الرسمي على GitHub: github.com/Alhlhli/Resources",
+    "officialProofUrl": null,
+    "officialCredit": "تصحيح عرض النص العربي واتصال الحروف في واجهة FxSound.",
     "features": [
       "مستودع رسمي مفتوح المصدر على GitHub (Alhlhli/Resources)",
       "تعريب كافة أوضاع الصوت المسبقة (أفلام، ألعاب، موسيقى، محادثات)",
@@ -304,6 +456,8 @@
     "forums": null,
     "downloadUrl": "https://t.me/pro3mer",
     "telegramUrl": "https://t.me/pro3mer",
-    "updatedAt": "2026"
+    "updatedAt": "2026-10-12",
+    "contributionUrl": "https://github.com/Alhlhli/Resources/commit/0ad7e5c62e784d5dce0bd3d0431b04eb71a3b0b5",
+    "githubUrl": "https://github.com/Alhlhli/Resources"
   }
 ]

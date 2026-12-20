@@ -46,12 +46,34 @@
   {
     "type": "page",
     "section": "صفحات الموقع",
+    "title": "البرامج المخصصة",
+    "summary": "الانتقال مباشرة إلى صفحة البرامج المخصصة",
+    "url": "custom.html",
+    "tags": [
+      "البرامج المخصصة",
+      "custom"
+    ]
+  },
+  {
+    "type": "page",
+    "section": "صفحات الموقع",
     "title": "البرامج والمشاريع",
     "summary": "الانتقال مباشرة إلى صفحة البرامج والمشاريع",
     "url": "programs.html",
     "tags": [
       "البرامج",
       "programs"
+    ]
+  },
+  {
+    "type": "page",
+    "section": "صفحات الموقع",
+    "title": "ما الجديد؟",
+    "summary": "الانتقال مباشرة إلى صفحة ما الجديد؟",
+    "url": "updates.html",
+    "tags": [
+      "ما الجديد؟",
+      "updates"
     ]
   },
   {
@@ -173,7 +195,7 @@
     "type": "engineering",
     "section": "المشاريع الهندسية",
     "title": "إعادة تأهيل وتطوير مدخل بريدة الشرقي (2023)",
-    "summary": "أمانة منطقة القصيم / مؤسسة مساكن الجزيرة • مدير المشروع • بريدة - طريق الرياض — إدارة مشروع وإعادة التصاميم لتطوير وتحديث مدخل المدينة الشرقي بتصميم عمراني وحضري متطور للأرصفة والإنارة.",
+    "summary": "أمانة منطقة القصيم / شركة مساكن الجزيرة • مدير المشروع • بريدة - طريق الرياض — إدارة مشروع وإعادة التصاميم لتطوير وتحديث مدخل المدينة الشرقي بتصميم عمراني وحضري متطور للأرصفة والإنارة.",
     "url": "engineering.html#buraydah-east-entrance-2023",
     "tags": [
       "مدير المشروع",
@@ -359,6 +381,19 @@
       "مصمم معماري وداخلي",
       "الحديدة",
       "2014"
+    ]
+  },
+  {
+    "type": "islamic",
+    "section": "صفحات إسلامية",
+    "title": "المصحف المعلّم",
+    "summary": "استمع إلى تلاوات تسعة مشايخ وتابع الآيات بالتزامن مع القراءة في سور القرآن الكريم الـ114.",
+    "url": "islamic.html#gh-the-teacher-quran",
+    "tags": [
+      "تطبيقات القرآن الكريم",
+      "The-teacher-Quran",
+      "JavaScript",
+      "GitHub"
     ]
   },
   {
@@ -1052,13 +1087,105 @@
   {
     "type": "programs",
     "section": "البرامج والمشاريع",
-    "title": "العملاق Advanced Office Manager v1.4 | الأداة الشاملة لتخصيص وتحميل وتثبيت وتفعيل Office و Windows",
-    "summary": "أداة متطورة وحصرية بنقرة واحدة تتيح تحميل وتخصيص وتثبيت حزم مايكروسوفت أوفيس وويندوز وتفعيلها تلقائياً بدون تعقيد.",
+    "title": "اللوحة الذكية • New Tab Smart",
+    "summary": "صفحة تبويب جديدة تجمع المهام ومؤقت التركيز والطقس مع مواقيت الصلاة والأذكار في لوحة واحدة.",
+    "url": "programs.html#gh-new-tab-smart",
+    "tags": [
+      "إضافات المتصفح",
+      "New-Tab-Smart",
+      "JavaScript · Manifest V3",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "مدير الخطوط • FontMaster Pro",
+    "summary": "استعرض الخطوط على ويندوز وافحصها قبل تثبيتها، وقارن أشكال الحروف لاختيار الخط المناسب للتصميم.",
+    "url": "programs.html#gh-fontmaster",
+    "tags": [
+      "الخطوط والتصميم",
+      "FontMaster",
+      "C# · Windows",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "صيانة ويندوز • System Optimizer & Disk Compressor Pro",
+    "summary": "أداة لتنظيف الملفات وصيانة النظام وضغط الملفات لتقليل المساحة المستخدمة على القرص.",
+    "url": "programs.html#gh-system-optimizer-disk-compressor-pro",
+    "tags": [
+      "صيانة النظام",
+      "System-Optimizer-Disk-Compressor-Pro",
+      "Windows",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "مركز تثبيت وتحديث البرامج • pro3mer",
+    "summary": "نزّل البرامج من مصادرها الرسمية وثبّتها أو حدّثها دفعة واحدة بعد تهيئة الجهاز، بواجهة عربية وإنجليزية.",
+    "url": "programs.html#gh-pro3mer",
+    "tags": [
+      "إدارة البرامج",
+      "pro3mer",
+      "PowerShell · Windows",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "تنظيف النظام • TempCleaner",
+    "summary": "فحص الملفات المؤقتة وتنظيفها مع إمكانية ضغط الملفات باستخدام XPRESS8K.",
+    "url": "programs.html#gh-tempcleaner",
+    "tags": [
+      "صيانة النظام",
+      "TempCleaner",
+      "Windows · XPRESS8K",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "إنشاء وقراءة رموز QR",
+    "summary": "تطبيق ويب لإنشاء رموز الاستجابة السريعة وقراءة محتواها من المتصفح.",
+    "url": "programs.html#gh-qr",
+    "tags": [
+      "أدوات الويب",
+      "QR",
+      "HTML",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "إضافات SketchUp • RBZ",
+    "summary": "أداة لنسخ محتويات حزم RBZ إلى مجلد إضافات SketchUp على ويندوز.",
+    "url": "programs.html#gh-rbz",
+    "tags": [
+      "أدوات هندسية",
+      "Rbz",
+      "Windows Batch",
+      "GitHub"
+    ]
+  },
+  {
+    "type": "programs",
+    "section": "البرامج والمشاريع",
+    "title": "إدارة أوفيس • Advanced Office Manager 2.0",
+    "summary": "اختيار تطبيقات Microsoft Office وتخصيص حزمة التثبيت وتنزيلها على ويندوز.",
     "url": "programs.html#advanced-office-manager",
     "tags": [
-      "أدوات الأنظمة والأوفيس",
-      "مطور",
-      "أداة حصرية جديدة"
+      "أدوات أوفيس",
+      "office",
+      "PowerShell · Windows",
+      "GitHub"
     ]
   },
   {
@@ -1340,30 +1467,6 @@
   {
     "type": "programs",
     "section": "البرامج والمشاريع",
-    "title": "تعريب برنامج مضخم الصوت الشهير FxSound",
-    "summary": "ملفات التعريب الرسمية لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي.",
-    "url": "programs.html#fxsound-arabic",
-    "tags": [
-      "تعريب البرمجيات",
-      "مطور",
-      "مشروع GitHub"
-    ]
-  },
-  {
-    "type": "programs",
-    "section": "البرامج والمشاريع",
-    "title": "تعريب مشغل الوسائط Media Player Classic Qute Theater (mpc-qt)",
-    "summary": "تعريب كامل لمشغل الفيديو القوي mpc-qt المبني على مكتبات Qt و MPV.",
-    "url": "programs.html#mpc-qt-arabic",
-    "tags": [
-      "تعريب وتطوير البرمجيات",
-      "مطور",
-      "مشروع GitHub"
-    ]
-  },
-  {
-    "type": "programs",
-    "section": "البرامج والمشاريع",
     "title": "برنامج PassFab for RAR لاستعادة كلمات مرور ملفات RAR",
     "summary": "أداة متخصصة وقوية لاسترجاع كلمات السر المفقودة لملفات الأرشيف المضغوطة RAR باستخدام خوارزميات تسريع متقدمة.",
     "url": "programs.html#passfab-for-rar",
@@ -1491,6 +1594,110 @@
       "حزم الأوفيس والإنتاجية",
       "شرح",
       "تنزيل وتثبيت أوفلاين"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب Argus",
+    "summary": "ترجمة واجهة مدير المهام لمتابعة العمليات واستهلاك موارد النظام بالعربية.",
+    "url": "localization.html#loc-argus",
+    "tags": [
+      "Argus",
+      "أدوات ويندوز",
+      "GitHub",
+      "Argus"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب Hew",
+    "summary": "تعريب واجهة النمذجة ثلاثية الأبعاد ودعم اتجاه العرض من اليمين إلى اليسار.",
+    "url": "localization.html#loc-hew",
+    "tags": [
+      "Hew",
+      "النمذجة ثلاثية الأبعاد",
+      "GitHub",
+      "Hew"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب Ingetrazo",
+    "summary": "ترجمة أدوات الرسم والنمذجة المعمارية في ملف اللغة العربية ar.json.",
+    "url": "localization.html#loc-ingetrazo",
+    "tags": [
+      "Ingetrazo",
+      "التصميم المعماري",
+      "GitHub",
+      "Ingetrazo"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب MPC-QT",
+    "summary": "ترجمة واجهة مشغل الوسائط المبني على Qt وmpv إلى العربية.",
+    "url": "localization.html#loc-mpc-qt",
+    "tags": [
+      "MPC-QT",
+      "مشغلات الوسائط",
+      "GitHub",
+      "MPC-QT"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب WinDirStat",
+    "summary": "تعريب أداة تحليل مساحة القرص واستعراض أحجام الملفات والمجلدات.",
+    "url": "localization.html#loc-windirstat",
+    "tags": [
+      "WinDirStat",
+      "أدوات ويندوز",
+      "GitHub",
+      "WinDirStat"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب Mica For Everyone",
+    "summary": "ترجمة إعدادات تأثيرات شريط عنوان النوافذ في ويندوز.",
+    "url": "localization.html#loc-micaforeveryone",
+    "tags": [
+      "Mica For Everyone",
+      "تخصيص ويندوز",
+      "GitHub",
+      "Mica For Everyone"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب MyDockFinder",
+    "summary": "تحديث ترجمة واجهة شريط التطبيقات على ويندوز 10 و11.",
+    "url": "localization.html#loc-mydockfinder-for-win10-win11",
+    "tags": [
+      "MyDockFinder",
+      "تخصيص ويندوز",
+      "GitHub",
+      "MyDockFinder"
+    ]
+  },
+  {
+    "type": "localization",
+    "section": "تعريب البرامج",
+    "title": "تعريب ShareX",
+    "summary": "مساهمة في ترجمة ملفات واجهة التقاط الشاشة ومشاركة الصور.",
+    "url": "localization.html#loc-sharex",
+    "tags": [
+      "ShareX",
+      "التقاط الشاشة",
+      "GitHub",
+      "ShareX"
     ]
   },
   {

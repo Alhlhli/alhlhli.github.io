@@ -127,7 +127,7 @@ export function renderCard(type, item, { imgDims = () => ({ w: 640, h: 360 }) } 
         <article class="card interactive-card">
           ${item.image ? `<a class="card-media project-photo" href="${escapeHtml(item.image)}" data-open-image="${escapeHtml(item.image)}" data-image-title="${escapeHtml(item.imageNote)}" data-image-proof="${escapeHtml(item.imageSource)}">
             <img src="${escapeHtml(item.thumbnail || item.image)}" alt="${escapeHtml(item.imageNote)}" width="640" height="400" loading="lazy" decoding="async">
-            <span>${iconSvg('search')} مساكن الجزيرة</span>
+            <span>${iconSvg('image')} مساكن الجزيرة</span>
           </a>` : ''}
           <div class="card-body">
             <div class="card-top">
@@ -205,7 +205,7 @@ export function renderCard(type, item, { imgDims = () => ({ w: 640, h: 360 }) } 
     const isCreated = item.programType === 'created';
     const d = imgDims(item.image, 640, 360);
     return `
-      <div class="card-slot" data-item data-type="${escapeHtml(item.programType || '')}" data-tags="${tagsAttr}" data-search="${searchBlob}" id="${escapeHtml(item.id)}">
+      <div class="card-slot" data-item data-github="${Boolean(item.githubUrl || item.contributionUrl)}" data-type="${escapeHtml(item.programType || '')}" data-tags="${tagsAttr}" data-search="${searchBlob}" id="${escapeHtml(item.id)}">
         <article class="card interactive-card">
           ${item.image ? `<a href="${escapeHtml(item.image)}" class="card-media" data-open-image="${escapeHtml(item.image)}" data-image-title="${escapeHtml(item.title)}" data-image-proof="${escapeHtml(item.githubUrl || item.forumUrl || '')}"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" width="${d.w}" height="${d.h}" loading="lazy"></a>` : ''}
           <div class="card-body">
@@ -220,7 +220,7 @@ export function renderCard(type, item, { imgDims = () => ({ w: 640, h: 360 }) } 
             <div class="card-actions">
               ${item.githubUrl ? `<a href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">${iconSvg('github')}<span>GitHub</span></a>` : ''}
               ${renderForumPopover(item, `pop-prog-${item.id}`)}
-              <a href="${escapeHtml(item.telegramUrl || 'https://t.me/pro3mer')}" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm">${iconSvg('telegram')}<span data-i18n="card.dlTg">التحميل عبر تليجرام</span></a>
+              ${item.telegramUrl ? `<a href="${escapeHtml(item.telegramUrl || 'https://t.me/pro3mer')}" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm">${iconSvg('telegram')}<span data-i18n="card.dlTg">التحميل عبر تليجرام</span></a>` : ''}
             </div>
           </div>
         </article>
@@ -230,7 +230,7 @@ export function renderCard(type, item, { imgDims = () => ({ w: 640, h: 360 }) } 
   if (type === 'localization') {
     const d = imgDims(item.image, 640, 360);
     return `
-      <div class="card-slot" data-item data-tags="${tagsAttr}" data-search="${searchBlob}" id="${escapeHtml(item.id)}">
+      <div class="card-slot" data-item data-github="${Boolean(item.contributionUrl)}" data-tags="${tagsAttr}" data-search="${searchBlob}" id="${escapeHtml(item.id)}">
         <article class="card interactive-card">
           ${item.image ? `<a href="${escapeHtml(item.image)}" class="card-media" data-open-image="${escapeHtml(item.image)}" data-image-title="${escapeHtml(item.title)}" data-image-proof="${escapeHtml(item.officialProofUrl || '')}"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" width="${d.w}" height="${d.h}" loading="lazy"></a>` : ''}
           <div class="card-body">
@@ -244,9 +244,11 @@ export function renderCard(type, item, { imgDims = () => ({ w: 640, h: 360 }) } 
             <p class="card-desc">${escapeHtml(item.description)}</p>
             ${item.features?.length ? `<ul class="card-features">${item.features.slice(0, 3).map((f) => `<li>${iconSvg('check')}<span>${escapeHtml(f)}</span></li>`).join('')}</ul>` : ''}
             <div class="card-actions">
+              ${item.githubUrl ? `<a href="${escapeHtml(item.githubUrl)}" class="btn btn-sm" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''}
+              ${item.contributionUrl ? `<a href="${escapeHtml(item.contributionUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${iconSvg('github')}<span data-i18n="loc.change">مساهمة التعريب</span></a>` : ''}
               ${item.officialProofUrl ? `<a href="${escapeHtml(item.officialProofUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${iconSvg('award')}<span data-i18n="card.proof">إثبات رسمي</span></a>` : ''}
               ${renderForumPopover(item, `pop-loc-${item.id}`)}
-              <a href="${escapeHtml(item.telegramUrl || 'https://t.me/pro3mer')}" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm">${iconSvg('telegram')}<span data-i18n="card.dlLoc">تحميل التعريب</span></a>
+              ${item.telegramUrl ? `<a href="${escapeHtml(item.telegramUrl || 'https://t.me/pro3mer')}" target="_blank" rel="noopener noreferrer" class="btn btn-telegram btn-sm">${iconSvg('telegram')}<span data-i18n="card.dlLoc">تحميل التعريب</span></a>` : ''}
             </div>
           </div>
         </article>

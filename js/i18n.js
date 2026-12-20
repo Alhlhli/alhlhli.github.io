@@ -7,16 +7,24 @@
 export const LANG_KEY = 'alhlhli-lang';
 
 const EN_DICT = {
+  'nav.custom': 'Custom software',
+  'nav.updates': 'What’s new?',
+  'nav.menu': 'Menu',
+  'loc.change': 'Translation commit',
+  'custom.lead': 'Tools I developed or customized, with links to the source or project notes.',
+  'updates.lead': 'Explore new projects, Arabic translations and improvements to the site.',
+  'updates.all': 'All updates',
+  'updates.website': 'Site updates',
+  'updates.open': 'All updates',
+  'custom.search': 'Search custom software…',
   'updates.title': 'What’s new?',
   'updates.photos': 'Project photos',
   'updates.zoom': 'Enlarge photos from Masaken Al Jazeera',
   'updates.model': 'Interactive architectural model',
   'updates.drag': 'Separate the floors and drag to rotate',
-  'updates.forum': 'Updated ABSBA links',
-  'updates.read': 'Read tutorials at the new forum address',
   'studio.status': 'Available for projects and collaborations',
   'studio.role': 'Architect & digital tool developer',
-  'studio.bio': 'I manage projects and the technical office at Masaken Al Jazeera Contracting. I build AutoCAD tools and software that help engineers work faster and more accurately.',
+  'studio.bio': 'I manage projects and the technical office at Masaken Al Jazeera Contracting Company. I build AutoCAD tools and software that help engineers work faster and more accurately.',
   'studio.work': 'Explore my projects',
   'studio.contact': 'Get in touch',
   'studio.paths': 'Explore the site',
@@ -39,14 +47,11 @@ const EN_DICT = {
   'nav.telegram': 'Telegram',
   'nav.articles': 'Articles',
   'nav.youtube': 'YouTube',
-  'nav.more': 'More',
-  'nav.moreTitle': 'Additional Sections',
   'nav.mobileTitle': 'All Site Sections',
   'bnav.index': 'Home',
   'bnav.engineering': 'Projects',
   'bnav.lisps': 'LISPs',
   'bnav.programs': 'Software',
-  'bnav.more': 'More',
 
   // Theme & Controls
   'theme.dark': 'Dark',
@@ -94,20 +99,10 @@ const EN_DICT = {
   'contact.gh': 'GitHub: alhlhli',
 
   // Home Hero
-  'hero.kicker': 'Saudi Council of Engineers (422384) • Yemeni Engineers Syndicate',
   'hero.name': 'Eng. Amer Al-Hlhli',
-  'hero.subtitle': 'Architecture & Technical Office Management — and digital tools that save hours of work',
-  'hero.lead': 'Welcome to my personal portfolio and digital hub. I am a Senior Architect, Project Manager, and Technical Office Director at Masaken Al-Jazeera Contracting, and I build AutoLISP routines, optimized Windows editions, Arabic software localizations, and open-source Quran web apps.',
-  'hero.status': 'Available for engineering & AutoLISP projects',
-  'hero.wa': 'WhatsApp: @alhlhli',
-  'hero.tg': 'Software: @pro3mer',
-  'hero.search': 'Search the entire site',
-  'hero.yt': 'YouTube: @hlhli',
-  'hero.specialtyLabel': 'Specialty:',
 
   // Home Stats
   'stats.heading': 'Published Content & Work Summary',
-  'stats.sub': 'Real counts directly indexed from the site sections and official channels.',
   'stat.engineering': 'Architectural & engineering projects',
   'stat.lisps': 'AutoCAD LISP tools',
   'stat.programs': 'Programs, tools & tech repos',
@@ -118,8 +113,6 @@ const EN_DICT = {
   'stat.youtube': 'YouTube tutorials & videos',
 
   // Home 4 Paths
-  'paths.heading': 'What are you looking for?',
-  'paths.sub': 'Choose the path closest to your goal to jump straight in.',
   'path.eng.title': 'Architecture & Projects',
   'path.eng.desc': 'Record of 21 architectural & management projects with Masaken Al-Jazeera and public/private clients.',
   'path.eng.cta': 'Browse Projects',
@@ -127,7 +120,7 @@ const EN_DICT = {
   'path.lisp.desc': '39 ready-to-download AutoLISP tools with command shortcuts and the ADDON-AUTOCAD suite.',
   'path.lisp.cta': 'Open LISP Library',
   'path.tech.title': 'Windows, Tools & Arabic',
-  'path.tech.desc': 'Lightweight Windows 10/11 builds, 37 tools & GitHub repos, and 9 Arabic localizations.',
+  'path.tech.desc': 'Lightweight Windows 10/11 builds, 42 tools & GitHub repos, and 17 Arabic localizations.',
   'path.tech.cta': 'Explore Tools',
   'path.isl.title': 'Islamic Platforms',
   'path.isl.desc': 'Quran Player, 24/7 Quran Radio, Quran Database, and Mihrab Ramadan web apps.',
@@ -135,9 +128,8 @@ const EN_DICT = {
 
   // Home Bento Grid
   'bento.heading': 'More Sections & Digital Libraries',
-  'bento.sub': 'An adaptive Bento grid powered by Container Queries that rearranges cards to fit mobile and desktop.',
   'bento.loc.badge': 'Verified Localization',
-  'bento.loc.count': '9 Apps',
+  'bento.loc.count': '17 Apps',
   'bento.loc.title': 'Global Software Arabic Localization Library',
   'bento.loc.desc': 'Accurate Arabic localization for PDF-XChange, Foxit PhantomPDF, Lumion, D5 Render, Camtasia, 7-Zip, MPC-BE, DuckLock, and FxSound.',
   'bento.loc.cta': 'Open Localization Library',
@@ -170,7 +162,7 @@ const EN_DICT = {
   // Sub-page Titles / Leads / Badges / Callouts
   'eng.badge': 'Saudi Council of Engineers: 422384',
   'eng.title': 'Engineering Projects & Technical Office Management',
-  'eng.lead': 'Documented record of 21 architectural and engineering projects in Saudi Arabia and Yemen in collaboration with Masaken Al-Jazeera Contracting and public/private entities.',
+  'eng.lead': 'Documented record of 21 architectural and engineering projects in Saudi Arabia and Yemen in collaboration with Masaken Al-Jazeera Contracting Company and public/private entities.',
   'eng.eduTitle': 'Academic Qualifications',
   'eng.memTitle': 'Professional Memberships',
   'eng.searchPh': 'Search by project name, client, or city...',
@@ -199,7 +191,7 @@ const EN_DICT = {
   'win.searchPh': 'Search by edition or version (26H1, Windows 11, Engineers, Tiny, Strelec)...',
   'win.empty': 'No matching Windows editions found.',
 
-  'prog.badge': '37 Programs, Tools & Repos',
+  'prog.badge': '42 Programs, Tools & Repos',
   'prog.title': 'Silent Software, Tools & GitHub Projects',
   'prog.lead': 'Software tools I developed, repackaged as silent installers, or documented to streamline work for Arab engineers and power users.',
   'prog.calloutTitle': 'Looking specifically for Arabic-localized global apps?',
@@ -208,7 +200,7 @@ const EN_DICT = {
   'prog.searchPh': 'Search by app name or technology (pro3mer, AutoCAD, Foxit, AOM, TempCleaner)...',
   'prog.empty': 'No matching software found.',
 
-  'loc.badge': '9 Localized Apps',
+  'loc.badge': '17 Localized Apps',
   'loc.title': 'Arabic Software Localization Library',
   'loc.lead': 'Arabic interface localizations for leading rendering, PDF, video editing, compression, and audio tools with accurate engineering terminology.',
   'loc.searchPh': 'Search localized apps (PDF-XChange, Lumion, D5, Camtasia, 7-Zip, MPC-BE)...',
@@ -268,7 +260,6 @@ const EN_DICT = {
   'card.joinChannel': 'Open Channel',
   'card.joinYt': 'Subscribe on YouTube',
   'card.joinQuran': 'Join Quran Channel',
-  'card.imgPending': '[Pending — Project Photo]',
 
   // Toasts
   'toast.dark': 'Dark theme enabled',

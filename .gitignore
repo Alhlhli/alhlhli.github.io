@@ -1,0 +1,5 @@
+# Ignored directories and files for deployment
+temp/
+*.tmp
+.DS_Store
+Thumbs.db

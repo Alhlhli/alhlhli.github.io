@@ -1,20 +1,168 @@
 [
   {
-    "id": "advanced-office-manager",
-    "name": "العملاق Advanced Office Manager v1.4 | الأداة الشاملة لتخصيص وتحميل وتثبيت وتفعيل Office و Windows",
-    "title": "العملاق Advanced Office Manager v1.4 | الأداة الشاملة لتخصيص وتحميل وتثبيت وتفعيل Office و Windows",
-    "summary": "أداة متطورة وحصرية بنقرة واحدة تتيح تحميل وتخصيص وتثبيت حزم مايكروسوفت أوفيس وويندوز وتفعيلها تلقائياً بدون تعقيد.",
-    "description": "أداة متطورة وحصرية بنقرة واحدة تتيح تحميل وتخصيص وتثبيت حزم مايكروسوفت أوفيس وويندوز وتفعيلها تلقائياً بدون تعقيد.",
-    "category": "أدوات الأنظمة والأوفيس",
-    "programType": "created",
-    "typeLabel": "إنشاء وتطوير م/عامر",
-    "tech": "PowerShell & Windows Batch Scripting",
-    "badge": "أداة حصرية جديدة",
-    "version": "v1.4",
+    "id": "gh-new-tab-smart",
+    "title": "اللوحة الذكية • New Tab Smart",
+    "name": "اللوحة الذكية • New Tab Smart",
+    "description": "صفحة تبويب جديدة تجمع المهام ومؤقت التركيز والطقس مع مواقيت الصلاة والأذكار في لوحة واحدة.",
+    "summary": "صفحة تبويب جديدة تجمع المهام ومؤقت التركيز والطقس مع مواقيت الصلاة والأذكار في لوحة واحدة.",
+    "category": "إضافات المتصفح",
+    "tech": "JavaScript · Manifest V3",
     "tags": [
-      "أدوات الأنظمة والأوفيس",
-      "مطور",
-      "أداة حصرية جديدة"
+      "إضافات المتصفح",
+      "New-Tab-Smart",
+      "JavaScript · Manifest V3",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/New-Tab-Smart",
+    "updatedAt": "2026-10-21",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "إضافات المتصفح"
+  },
+  {
+    "id": "gh-fontmaster",
+    "title": "مدير الخطوط • FontMaster Pro",
+    "name": "مدير الخطوط • FontMaster Pro",
+    "description": "استعرض الخطوط على ويندوز وافحصها قبل تثبيتها، وقارن أشكال الحروف لاختيار الخط المناسب للتصميم.",
+    "summary": "استعرض الخطوط على ويندوز وافحصها قبل تثبيتها، وقارن أشكال الحروف لاختيار الخط المناسب للتصميم.",
+    "category": "الخطوط والتصميم",
+    "tech": "C# · Windows",
+    "tags": [
+      "الخطوط والتصميم",
+      "FontMaster",
+      "C# · Windows",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/FontMaster",
+    "updatedAt": "2026-10-11",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "الخطوط والتصميم"
+  },
+  {
+    "id": "gh-system-optimizer-disk-compressor-pro",
+    "title": "صيانة ويندوز • System Optimizer & Disk Compressor Pro",
+    "name": "صيانة ويندوز • System Optimizer & Disk Compressor Pro",
+    "description": "أداة لتنظيف الملفات وصيانة النظام وضغط الملفات لتقليل المساحة المستخدمة على القرص.",
+    "summary": "أداة لتنظيف الملفات وصيانة النظام وضغط الملفات لتقليل المساحة المستخدمة على القرص.",
+    "category": "صيانة النظام",
+    "tech": "Windows",
+    "tags": [
+      "صيانة النظام",
+      "System-Optimizer-Disk-Compressor-Pro",
+      "Windows",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/System-Optimizer-Disk-Compressor-Pro",
+    "updatedAt": "2026-10-11",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "صيانة النظام"
+  },
+  {
+    "id": "gh-pro3mer",
+    "title": "مركز تثبيت وتحديث البرامج • pro3mer",
+    "name": "مركز تثبيت وتحديث البرامج • pro3mer",
+    "description": "نزّل البرامج من مصادرها الرسمية وثبّتها أو حدّثها دفعة واحدة بعد تهيئة الجهاز، بواجهة عربية وإنجليزية.",
+    "summary": "نزّل البرامج من مصادرها الرسمية وثبّتها أو حدّثها دفعة واحدة بعد تهيئة الجهاز، بواجهة عربية وإنجليزية.",
+    "category": "إدارة البرامج",
+    "tech": "PowerShell · Windows",
+    "tags": [
+      "إدارة البرامج",
+      "pro3mer",
+      "PowerShell · Windows",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/pro3mer",
+    "updatedAt": "2026-09-09",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "إدارة البرامج"
+  },
+  {
+    "id": "gh-tempcleaner",
+    "title": "تنظيف النظام • TempCleaner",
+    "name": "تنظيف النظام • TempCleaner",
+    "description": "فحص الملفات المؤقتة وتنظيفها مع إمكانية ضغط الملفات باستخدام XPRESS8K.",
+    "summary": "فحص الملفات المؤقتة وتنظيفها مع إمكانية ضغط الملفات باستخدام XPRESS8K.",
+    "category": "صيانة النظام",
+    "tech": "Windows · XPRESS8K",
+    "tags": [
+      "صيانة النظام",
+      "TempCleaner",
+      "Windows · XPRESS8K",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/TempCleaner",
+    "updatedAt": "2026-09-21",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "صيانة النظام"
+  },
+  {
+    "id": "gh-qr",
+    "title": "إنشاء وقراءة رموز QR",
+    "name": "إنشاء وقراءة رموز QR",
+    "description": "تطبيق ويب لإنشاء رموز الاستجابة السريعة وقراءة محتواها من المتصفح.",
+    "summary": "تطبيق ويب لإنشاء رموز الاستجابة السريعة وقراءة محتواها من المتصفح.",
+    "category": "أدوات الويب",
+    "tech": "HTML",
+    "tags": [
+      "أدوات الويب",
+      "QR",
+      "HTML",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/QR",
+    "updatedAt": "2025-10-31",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "أدوات الويب"
+  },
+  {
+    "id": "gh-rbz",
+    "title": "إضافات SketchUp • RBZ",
+    "name": "إضافات SketchUp • RBZ",
+    "description": "أداة لنسخ محتويات حزم RBZ إلى مجلد إضافات SketchUp على ويندوز.",
+    "summary": "أداة لنسخ محتويات حزم RBZ إلى مجلد إضافات SketchUp على ويندوز.",
+    "category": "أدوات هندسية",
+    "tech": "Windows Batch",
+    "tags": [
+      "أدوات هندسية",
+      "Rbz",
+      "Windows Batch",
+      "GitHub"
+    ],
+    "githubUrl": "https://github.com/Alhlhli/Rbz",
+    "updatedAt": "2024-06-30",
+    "source": "github",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "badge": "أدوات هندسية"
+  },
+  {
+    "id": "advanced-office-manager",
+    "name": "إدارة أوفيس • Advanced Office Manager 2.0",
+    "title": "إدارة أوفيس • Advanced Office Manager 2.0",
+    "summary": "اختيار تطبيقات Microsoft Office وتخصيص حزمة التثبيت وتنزيلها على ويندوز.",
+    "description": "اختيار تطبيقات Microsoft Office وتخصيص حزمة التثبيت وتنزيلها على ويندوز.",
+    "category": "أدوات أوفيس",
+    "programType": "created",
+    "typeLabel": "تطوير عامر الحلحلي",
+    "tech": "PowerShell · Windows",
+    "badge": "أدوات أوفيس",
+    "version": "2.0",
+    "tags": [
+      "أدوات أوفيس",
+      "office",
+      "PowerShell · Windows",
+      "GitHub"
     ],
     "image": "image/webp/advanced-office-manager.webp",
     "imageFallback": "image/advanced-office-manager.png",
@@ -23,15 +171,15 @@
       "تفعيل رقمي مدمج لويندوز وأوفيس بنقرة واحدة",
       "واجهة سريعة وخفيفة وتحديثات مباشرة"
     ],
-    "source": "forum",
-    "githubUrl": null,
+    "source": "github",
+    "githubUrl": "https://github.com/Alhlhli/office",
     "forumUrl": "https://sharjahsoft.com/threads/252852/",
     "forums": {
       "sharjah": "https://sharjahsoft.com/threads/252852/"
     },
     "downloadUrl": "https://sharjahsoft.com/threads/252852/",
     "telegramUrl": "https://t.me/pro3mer",
-    "updatedAt": "2026"
+    "updatedAt": "2026-09-17"
   },
   {
     "id": "mas-cmd-activator",
@@ -830,73 +978,6 @@
       "absba": "https://forum.absba.cc/threads/32808/"
     },
     "downloadUrl": "https://github.com/Alhlhli/AWO",
-    "telegramUrl": "https://t.me/pro3mer",
-    "updatedAt": "2026"
-  },
-  {
-    "id": "fxsound-arabic",
-    "name": "تعريب برنامج مضخم الصوت الشهير FxSound",
-    "title": "تعريب برنامج مضخم الصوت الشهير FxSound",
-    "summary": "ملفات التعريب الرسمية لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي.",
-    "description": "ملفات التعريب الرسمية لبرنامج FxSound لرفع وتضخيم وتحسين جودة الصوت في أجهزة الكمبيوتر للمستخدم العربي.",
-    "category": "تعريب البرمجيات",
-    "programType": "created",
-    "typeLabel": "تعريب وتطوير م/عامر",
-    "tech": "Localization (Resources)",
-    "badge": "مشروع GitHub",
-    "version": "مستقر",
-    "tags": [
-      "تعريب البرمجيات",
-      "مطور",
-      "مشروع GitHub"
-    ],
-    "image": "image/webp/fxsound.webp",
-    "imageFallback": "image/fxsound.png",
-    "features": [
-      "تعريب دقيق لكافة الخيارات والمؤثرات الصوتية",
-      "واجهة منسقة ومريحة للمستخدم العربي"
-    ],
-    "source": "github",
-    "githubUrl": "https://github.com/Alhlhli/Resources",
-    "forumUrl": null,
-    "forums": {
-      "sharjah": "https://sharjahsoft.com/threads/246422/"
-    },
-    "downloadUrl": "https://github.com/Alhlhli/Resources",
-    "telegramUrl": "https://t.me/pro3mer",
-    "updatedAt": "2026"
-  },
-  {
-    "id": "mpc-qt-arabic",
-    "name": "تعريب مشغل الوسائط Media Player Classic Qute Theater (mpc-qt)",
-    "title": "تعريب مشغل الوسائط Media Player Classic Qute Theater (mpc-qt)",
-    "summary": "تعريب كامل لمشغل الفيديو القوي mpc-qt المبني على مكتبات Qt و MPV.",
-    "description": "تعريب كامل لمشغل الفيديو القوي mpc-qt المبني على مكتبات Qt و MPV.",
-    "category": "تعريب وتطوير البرمجيات",
-    "programType": "created",
-    "typeLabel": "تعريب وتطوير م/عامر",
-    "tech": "C++ & Qt Localization",
-    "badge": "مشروع GitHub",
-    "version": "مستقر",
-    "tags": [
-      "تعريب وتطوير البرمجيات",
-      "مطور",
-      "مشروع GitHub"
-    ],
-    "image": "image/webp/mpc-be.webp",
-    "imageFallback": "image/mpc-be.png",
-    "features": [
-      "دعم فك ترميز العتاد وتشغيل فيديوهات 4K بسلاسة",
-      "قوائم عربية متناسقة"
-    ],
-    "source": "github",
-    "githubUrl": "https://github.com/Alhlhli/mpc-qt",
-    "forumUrl": null,
-    "forums": {
-      "sharjah": "https://sharjahsoft.com/threads/179201/",
-      "zyzoom": "https://zyzoom.net/threads/427595/"
-    },
-    "downloadUrl": "https://github.com/Alhlhli/mpc-qt",
     "telegramUrl": "https://t.me/pro3mer",
     "updatedAt": "2026"
   },
