@@ -65,3 +65,19 @@ git push -u origin main
 - **قناة البرامج (تليجرام):** [https://t.me/pro3mer](https://t.me/pro3mer)
 - **يوتيوب:** [https://www.youtube.com/@hlhli](https://www.youtube.com/@hlhli)
 - **GitHub:** [https://github.com/alhlhli](https://github.com/alhlhli)
+
+
+## المزامنة والنشر
+
+يعمل المسار `.github/workflows/site.yml` عند تحديث main وكل ست ساعات، ويمكن تشغيله يدويًا من Actions. يفحص المستودعات العامة للحساب Alhlhli ويستثني المستودعات الفارغة وصفحة الحساب والموقع. يحتفظ بالبطاقات اليدوية، ويحدّث السجلات الآلية بحسب رقم المستودع. يتحقق من مساهمات الحساب في ملفات اللغة العربية على الفرع الافتراضي للمشاريع المتفرعة ويربط البطاقة بالتعديل.
+
+للاختبار محليًا استخدم Node.js 22 أو أحدث وشغّل الأوامر التالية من جذر المستودع.
+
+```sh
+node --test scripts/sync.test.mjs
+node scripts/sync-github.mjs
+node scripts/build-site.mjs
+node scripts/verify.mjs --local
+```
+
+يتولى GitHub Pages نشر المجلد الناتج من Actions. تُحفظ ترجمات الواجهة في js/i18n.js والمحتوى في js/content-en.js. يولّد البناء js/generated.js للأعداد والبطاقات الآلية، ويستخدم وصفًا بديلًا بلغة الواجهة عند غياب وصف المستودع بتلك اللغة.

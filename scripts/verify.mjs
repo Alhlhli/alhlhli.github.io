@@ -10,6 +10,7 @@ const HTML_FILES = [
 const CSS_FILES = ['css/tokens.css', 'css/base.css', 'css/components.css', 'css/studio.css'];
 const JS_FILES = [
   'js/villa.js', 'js/templates.js', 'js/main.js', 'js/i18n.js', 'js/catalog.js', 'js/search.js',
+  'js/generated.js', 'js/content-en.js', 'scripts/sync-github.mjs', 'scripts/sync.test.mjs',
   'scripts/fetch-fonts.mjs', 'scripts/build-site.mjs', 'scripts/verify.mjs'
 ];
 const DEAD_FILES = [
@@ -193,6 +194,7 @@ for (const token of ['422384', '966504667646', 'alhlhli@gmail.com', '@pro3mer', 
 
 console.log('\n--- 7. W3C Nu HTML Validator (quick check, graceful on 503) ---');
 let w3cUnavailable = false;
+if (!process.argv.includes('--local'))
 for (const file of HTML_FILES) {
   const body = fs.readFileSync(path.join(ROOT, file), 'utf8');
   try {

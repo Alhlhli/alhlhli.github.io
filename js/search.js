@@ -4,7 +4,7 @@
  */
 
 import { escapeHtml } from './templates.js';
-import { getLang, t } from './i18n.js';
+import { english, getLang, t } from './i18n.js';
 
 export function initGlobalSearch() {
   const dialog = document.getElementById('site-search-dialog');
@@ -23,9 +23,11 @@ export function initGlobalSearch() {
     if (indexData || loadError) return;
     if (countEl) countEl.textContent = t('search.loading', 'جارٍ تحميل الفهرس...');
     try {
-      const res = await fetch('data/search-index.json', { cache: 'force-cache' });
+      const res = await fetch('data/search-index.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      indexData = await res.json();
+      indexData = (await res.json()).map(item=>({...item,en:{
+        title:english(item.title),summary:english(item.summary||''),section:english(item.section)
+      }}));
       renderResults(input.value);
     } catch {
       loadError = true;
@@ -47,11 +49,11 @@ export function initGlobalSearch() {
     const matches = q
       ? indexData.filter((item) => {
           const hay = `${item.title} ${item.summary} ${item.section} ${(item.tags || []).join(' ')}`.toLowerCase();
-          return hay.includes(q);
+          return hay.includes(q) || Object.values(item.en).join(' ').toLowerCase().includes(q);
         })
       : indexData.filter((item) => item.type === 'page');
 
-    const shown = matches.slice(0, 24);
+    const shown = matches.slice(0, 24).map(item=>getLang()==='en'?{...item,...item.en}:item);
     if (countEl) {
       countEl.textContent = getLang() === 'en'
         ? (q ? `Showing ${shown.length} of ${matches.length} results` : 'Quick site sections — type to search everything')

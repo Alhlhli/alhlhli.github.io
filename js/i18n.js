@@ -4,6 +4,47 @@
  * Supports scoped translation via applyDictionary(lang, root) for hydrated JSON grids.
  */
 
+import content from './content-en.js';
+import generated from './generated.js';
+const {totals,added}=generated;
+const originalText=new WeakMap();
+const originalAttrs=new WeakMap();
+export function english(raw) {
+  const text=raw.trim();
+  if(!/[ء-ي]/.test(text)) return raw;
+  const count=text.match(/^كافة البرامج \((\d+)\)$/);
+  const translation=count ? 'All programs ('+count[1]+')' : added[text] || content[text];
+  return translation ? raw.replace(text,()=>translation) : raw;
+}
+
+export function translateContent(root,lang=getLang()) {
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+  while(walker.nextNode()){
+    const node=walker.currentNode;
+    if(node.parentElement.closest('script,style,[data-i18n],[data-lang-toggle],code,[data-count-target],#catalog-count')) continue;
+    if(originalText.has(node)) {
+      if(lang==='ar') {node.data=originalText.get(node);originalText.delete(node);}
+    } else if(lang==='en' && /[ء-ي]/.test(node.data)){
+      const en=english(node.data);
+      if(en!==node.data){originalText.set(node,node.data);node.data=en;}
+    }
+  }
+  for(const el of root.querySelectorAll('[aria-label],[alt],[title],[placeholder]')){
+    if(el.matches('[data-lang-toggle],[data-theme-toggle],#theme-toggle')) continue;
+    const saved=originalAttrs.get(el)||{};
+    for(const attr of ['title','aria-label','alt','placeholder']){
+      if(attr==='placeholder' && el.hasAttribute('data-i18n-placeholder')) continue;
+      const value=el.getAttribute(attr);
+      if(lang==='ar' && saved[attr]) el.setAttribute(attr,saved[attr]);
+      if(lang==='en' && value && /[ء-ي]/.test(value)){
+        saved[attr]=value;el.setAttribute(attr,english(value));
+      }
+    }
+    if(lang==='en') originalAttrs.set(el,saved);
+    else originalAttrs.delete(el);
+  }
+}
+
 export const LANG_KEY = 'alhlhli-lang';
 
 const EN_DICT = {
@@ -120,7 +161,7 @@ const EN_DICT = {
   'path.lisp.desc': '39 ready-to-download AutoLISP tools with command shortcuts and the ADDON-AUTOCAD suite.',
   'path.lisp.cta': 'Open LISP Library',
   'path.tech.title': 'Windows, Tools & Arabic',
-  'path.tech.desc': 'Lightweight Windows 10/11 builds, 42 tools & GitHub repos, and 17 Arabic localizations.',
+  'path.tech.desc': `Lightweight Windows 10/11 builds, ${totals.programs} tools & GitHub repos, and ${totals.localization} Arabic localizations.`,
   'path.tech.cta': 'Explore Tools',
   'path.isl.title': 'Islamic Platforms',
   'path.isl.desc': 'Quran Player, 24/7 Quran Radio, Quran Database, and Mihrab Ramadan web apps.',
@@ -129,7 +170,7 @@ const EN_DICT = {
   // Home Bento Grid
   'bento.heading': 'More Sections & Digital Libraries',
   'bento.loc.badge': 'Verified Localization',
-  'bento.loc.count': '17 Apps',
+  'bento.loc.count': `${totals.localization} Apps`,
   'bento.loc.title': 'Global Software Arabic Localization Library',
   'bento.loc.desc': 'Accurate Arabic localization for PDF-XChange, Foxit PhantomPDF, Lumion, D5 Render, Camtasia, 7-Zip, MPC-BE, DuckLock, and FxSound.',
   'bento.loc.cta': 'Open Localization Library',
@@ -191,7 +232,7 @@ const EN_DICT = {
   'win.searchPh': 'Search by edition or version (26H1, Windows 11, Engineers, Tiny, Strelec)...',
   'win.empty': 'No matching Windows editions found.',
 
-  'prog.badge': '42 Programs, Tools & Repos',
+  'prog.badge': `${totals.programs} Programs, Tools & Repos`,
   'prog.title': 'Silent Software, Tools & GitHub Projects',
   'prog.lead': 'Software tools I developed, repackaged as silent installers, or documented to streamline work for Arab engineers and power users.',
   'prog.calloutTitle': 'Looking specifically for Arabic-localized global apps?',
@@ -200,7 +241,7 @@ const EN_DICT = {
   'prog.searchPh': 'Search by app name or technology (pro3mer, AutoCAD, Foxit, AOM, TempCleaner)...',
   'prog.empty': 'No matching software found.',
 
-  'loc.badge': '17 Localized Apps',
+  'loc.badge': `${totals.localization} Localized Apps`,
   'loc.title': 'Arabic Software Localization Library',
   'loc.lead': 'Arabic interface localizations for leading rendering, PDF, video editing, compression, and audio tools with accurate engineering terminology.',
   'loc.searchPh': 'Search localized apps (PDF-XChange, Lumion, D5, Camtasia, 7-Zip, MPC-BE)...',
@@ -271,6 +312,8 @@ const EN_DICT = {
 };
 
 const PAGE_TITLES_EN = {
+  custom: 'Custom Software | Eng. Amer Al-Hlhli',
+  updates: 'What’s New | Eng. Amer Al-Hlhli',
   index: 'Eng. Amer Al-Hlhli | AL3MER — Architecture, AutoLISP & Digital Tools',
   engineering: 'Engineering Projects & Technical Office | Eng. Amer Al-Hlhli',
   islamic: 'Islamic Platforms & Quran Web Apps | Eng. Amer Al-Hlhli',
@@ -323,6 +366,7 @@ export function applyDictionary(lang, root = document) {
     el.setAttribute('placeholder', (lang === 'en' && EN_DICT[key]) ? EN_DICT[key] : el.dataset.i18nPhAr);
   });
 
+  translateContent(root===document?document.body:root,lang);
   if (root === document) {
     document.querySelectorAll('[data-lang-toggle]').forEach((btn) => {
       const label = btn.querySelector('.lang-label') || btn;

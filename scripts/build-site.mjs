@@ -18,7 +18,24 @@ const youtube = readJson('data/youtube.json');
 const imgMeta = readJson('data/image-meta.json');
 
 const BASE_URL = 'https://alhlhli.github.io/';
-const TODAY = '2026-12-20';
+const before=fs.readFileSync('data/site.json','utf8');
+const totals = {programs:programs.length,localization:localization.length,islamic:islamic.length,
+  engineering:engineering.length,lisps:lisps.length,windows:windows.length,telegram:telegram.length,youtube:youtube.videos.length};
+for(const stat of site.stats) stat.value=totals[stat.href.split('.')[0]] ?? stat.value;
+fs.writeFileSync('data/site.json',JSON.stringify(site,null,2)+'\n');
+const added = {};
+for(const row of [...programs,...localization]) {
+  if(!row.autoSync) continue;
+  added[row.title]=row.english.title;
+  added[row.description]=row.english.description;
+}
+fs.writeFileSync('js/generated.js','export default '+JSON.stringify({totals,added},null,2)+';\n');
+const changes = [
+  ...programs.filter(i=>i.source==='github' && i.updatedAt.length===10).map(i=>['programs',i]),
+  ...islamic.filter(i=>i.updatedAt.length===10).map(i=>['islamic',i]),
+  ...localization.filter(i=>i.contributionUrl).map(i=>['localization',i])
+].sort((a,b)=>b[1].updatedAt.localeCompare(a[1].updatedAt));
+const TODAY = new Date().toISOString().slice(0,10);
 
 const imgDims = (src, fw = 640, fh = 400) => {
   const meta = imgMeta[src];
@@ -398,6 +415,9 @@ fs.writeFileSync(path.join(ROOT, 'index.html'), buildLayout({
 
   <section class="container updates" id="updates">
     <div class="section-head"><h2 data-i18n="updates.title">ما الجديد؟</h2><a class="btn btn-sm" href="updates.html" data-i18n="updates.open">كل التحديثات</a></div>
+    <div class="update-list">
+      ${changes.slice(0,3).map(([type,item])=>`<a href="${type}.html#${esc(item.id)}"><strong>${esc(item.title)}</strong><span>${esc(item.description)}</span></a>`).join('')}
+    </div>
     <div class="update-list">
       <a href="engineering.html"><strong data-i18n="updates.photos">صور المشاريع الهندسية</strong><span data-i18n="updates.zoom">استعرض صور مساكن الجزيرة وكبّرها بنقرة</span></a>
       <a href="#hero-title" data-explode><strong data-i18n="updates.model">جولة في المجسّم المعماري</strong><span data-i18n="updates.drag">افصل الطوابق واسحب لتغيير زاوية العرض</span></a>
@@ -1151,11 +1171,6 @@ collectionPage('custom','البرامج المخصصة','أدوات طوّرته
   <div class="catalog-grid" data-custom data-catalog="programs" data-json="data/programs.json">${custom.map(item=>card('programs',item)).join('')}</div>
   <div id="catalog-empty" class="empty-state" hidden data-i18n="prog.empty">لم يتم العثور على برامج تطابق البحث الحالي.</div>`);
 
-const changes = [
-  ...programs.filter(i=>i.source==='github' && i.updatedAt.length===10).map(i=>['programs',i]),
-  ...islamic.filter(i=>i.updatedAt.length===10).map(i=>['islamic',i]),
-  ...localization.filter(i=>i.contributionUrl).map(i=>['localization',i])
-].sort((a,b)=>b[1].updatedAt.localeCompare(a[1].updatedAt));
 const groups = {all:'الكل',programs:'البرامج',islamic:'المنصات الإسلامية',localization:'تعريب البرامج',website:'تحديثات الموقع'};
 collectionPage('updates','ما الجديد؟','تابع المشاريع الجديدة ومساهمات التعريب وتحسينات الموقع.', `
   <div class="filter-bar" id="update-filters">${Object.entries(groups).map(([key,title])=>`
@@ -1278,11 +1293,14 @@ const pages = [
   { path: 'youtube.html', priority: '0.8' }
 ];
 
+const oldMap = fs.existsSync('sitemap.xml') ? fs.readFileSync('sitemap.xml','utf8') : '';
+const previousDate = oldMap.match(/<lastmod>([^<]+)/)?.[1];
+const changed = !previousDate || before.trim()!==JSON.stringify(site,null,2);
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map((p) => `  <url>
     <loc>${BASE_URL}${p.path}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${changed?TODAY:previousDate}</lastmod>
     <priority>${p.priority}</priority>
   </url>`).join('\n')}
 </urlset>

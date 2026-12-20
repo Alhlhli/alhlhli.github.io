@@ -4,7 +4,7 @@
  */
 
 import { escapeHtml, iconSvg, renderMarkdown, renderCard } from './templates.js';
-import { applyDictionary, getLang, t } from './i18n.js';
+import { translateContent, applyDictionary, getLang, t } from './i18n.js';
 
 export function initCatalog() {
   const grids = document.querySelectorAll('[data-catalog]');
@@ -23,11 +23,12 @@ export function initCatalog() {
 
   function openDialog(title, bodyHtml, footerHtml = '') {
     if (!dialog || !dialogTitle || !dialogBody) return;
-    dialogTitle.textContent = title;
+    dialogTitle.removeAttribute('data-i18n'); dialogTitle.textContent = title;
     dialogBody.innerHTML = bodyHtml;
     if (dialogFooter) {
       dialogFooter.innerHTML = footerHtml || `<button type="button" class="btn btn-sm" data-close-dialog>${escapeHtml(t('dialog.close', 'إغلاق'))}</button>`;
     }
+    translateContent(dialog);
     if (!dialog.open) dialog.showModal();
   }
 
@@ -58,7 +59,7 @@ export function initCatalog() {
           ? typeAttr === activeFilter
           : tokens.some((tok) => tagsText.includes(tok) || searchText.includes(tok));
 
-      const qOk = !q || searchText.includes(q);
+      const qOk = !q || searchText.includes(q) || el.textContent.toLowerCase().includes(q);
       const show = catOk && qOk;
       el.hidden = !show;
       if (show) visible += 1;
@@ -209,3 +210,4 @@ export function initCatalog() {
 
   applyFilters();
 }
+
