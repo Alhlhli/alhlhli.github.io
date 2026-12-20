@@ -126,7 +126,7 @@ export function renderCard(type, item, { imgDims = () => ({ w: 640, h: 360 }) } 
       <div class="card-slot" data-item data-tags="${tagsAttr}" data-search="${searchBlob}" id="${escapeHtml(item.id)}">
         <article class="card interactive-card">
           ${item.image ? `<a class="card-media project-photo" href="${escapeHtml(item.image)}" data-open-image="${escapeHtml(item.image)}" data-image-title="${escapeHtml(item.imageNote)}" data-image-proof="${escapeHtml(item.imageSource)}">
-            <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.imageNote)}" width="640" height="400" loading="lazy">
+            <img src="${escapeHtml(item.thumbnail || item.image)}" alt="${escapeHtml(item.imageNote)}" width="640" height="400" loading="lazy" decoding="async">
             <span>${iconSvg('search')} مساكن الجزيرة</span>
           </a>` : ''}
           <div class="card-body">
